@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japanese Grammar Drill</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+  <aside id="sidebar">
+    <h1>日本語文法</h1>
+    <nav id="main-nav">
+      <button data-view="browse" class="active">Browse</button>
+      <button data-view="review">Review</button>
+      <button data-view="quiz">Quiz</button>
+      <button data-view="progress">Progress</button>
+    </nav>
+    <div id="browse-tree" class="browse-tree"></div>
+    <div class="sidebar-actions">
+      <button class="iconbtn" id="btn-export" title="Export progress backup">Export</button>
+      <button class="iconbtn" id="btn-import" title="Import progress backup">Import</button>
+      <input type="file" id="file-import" accept=".db" style="display:none">
+    </div>
+  </aside>
+
+  <main>
+    <div id="loading" class="empty">Loading database…</div>
+
+    <section id="view-browse" class="view">
+      <div id="browse-content"></div>
+    </section>
+
+    <section id="view-review" class="view">
+      <div id="review-content"></div>
+    </section>
+
+    <section id="view-quiz" class="view">
+      <div id="quiz-content"></div>
+    </section>
+
+    <section id="view-progress" class="view">
+      <div id="progress-content"></div>
+    </section>
+  </main>
+</div>
+
+<script src="vendor/sql-wasm.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

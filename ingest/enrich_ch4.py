@@ -1,0 +1,108 @@
+import json
+
+ENRICH = {
+    "4.1.1": (None, "Adults use polite language (丁寧語) with people of higher rank or unfamiliar people; vocabulary mostly stays the same, only the sentence ending changes.", "introduces the politeness register system"),
+    "4.1.2": ("ru-verb: drop る; u-verb: u-vowel→i-vowel; する→し; くる→き", "The verb stem (masu-stem): basis for many conjugations; can act as a noun, and stem+に+行く／来る means 'go/come to do X'.", None),
+    "4.1.3": ("Verb stem + ます (plain) ／ ません (negative) ／ ました (past) ／ ませんでした (past-negative)", "Polite conjugation of verbs; must always be sentence-final.", "polite"),
+    "4.1.4": ("Noun/na-Adj/i-Adj + です／でした (i-Adj negative: 〜くないです; more 'official': 〜くありません)", "Polite ending for non-verb predicates; the declarative だ must be dropped before です.", "polite"),
+    "4.1.5": (None, "です and だ are not a simple casual/polite pair: だ marks a relative clause and cannot be used in questions; です only ends a sentence and can be used in questions.", None),
+    "4.2.1": (None, "Words for 'I' (私/わたし, 私/わたくし, 僕, 俺, あたし, わし, one's own name) vary by gender, formality, and age.", "varies by word — see vocabulary list"),
+    "4.2.2": ("Name(+last name) + さん／くん／ちゃん, or title (先生, 社長, etc.)", "Address others by name+title or name+さん rather than 'you'; くん for males of equal/lower status, ちゃん endearing for females.", "さん neutral polite; くん／ちゃん casual/endearing"),
+    "4.2.3": (None, "Avoid あなた the way English uses 'you'; usually omit the pronoun and rely on context. あなた／君／お前／あんた／てめえ／貴様 range from neutral to extremely rude.", "ranges from neutral to very rude"),
+    "4.2.4": ("彼 (he / boyfriend); 彼女 (she / girlfriend)", "彼/彼女 mean both the pronoun and 'boyfriend/girlfriend'; disambiguated by context.", "neutral"),
+    "4.2.5": (None, "Own family is referred to plainly (母,父,妻,夫,姉,兄,妹,弟); someone else's family is referred to with polite forms (お母さん,お父さん,奥さん,ご主人,お姉さん,お兄さん, etc.).", "plain for own family; polite for someone else's family"),
+    "4.3.1": ("Polite sentence (no だ) + か", "Question marker か, attached to indicate a question in polite speech; cannot combine with だ.", "polite"),
+    "4.3.2": ("Plain sentence + か (rhetorical/considering) vs rising intonation／explanatory の (real question)", "か in casual speech rarely forms a real question — it sounds rough or rhetorical; actual casual questions use の or just rising intonation.", "casual; か here sounds rough"),
+    "4.3.3": ("Clause + か (+ どうか) + Verb", "Embeds a yes/no or wh-question inside a larger sentence ('whether/what...').", None),
+    "4.3.4": ("Question word + か (someone/something/etc.) ／ + も in negative (nobody/nothing) or as-is (always/everywhere) ／ + でも (anybody/anything/any-)", "Combining question words (誰,何,どこ,いつ,どれ) with か／も／でも turns them into indefinite, negative-inclusive, or universal pronouns.", None),
+    "4.4.1": ("Noun/na-Adj + で; i-Adj/negative stem + くて (chain; last item keeps full conjugation)", "Chains multiple nouns/adjectives describing the same subject ('He is X, Y, and Z').", None),
+    "4.4.2": ("Verb past tense with た→て／だ→で (te-form); negative い→くて", "Chains a sequence of actions ('did X, then Y, then Z'); tense is set by the final verb.", None),
+    "4.4.3": ("[Reason] + から／ので + [Result] (state-of-being needs だ before から; な before ので for na-adj/noun)", "から states the reason explicitly; ので is softer and more polite, simply connecting with an explanatory tone.", "ので softer/more polite than から"),
+    "4.4.4": ("[Sentence 2] + のに + [Sentence 1]", "'Despite the fact that...'; same construction as ので but with reversed order and contrastive meaning.", None),
+    "4.4.5": ("[Sentence 1] + が／けど + [Sentence 2] (state-of-being needs だ)", "Connects two sentences expressing contradiction, or just as a general connector ('but'/'and').", "が more polite/softer than けど; けれど／けれども more formal"),
+    "4.4.6": ("Clause + し (repeated per reason; だ required for noun/na-adj state-of-being)", "Lists multiple reasons, implying there may be others (parallel to や for nouns).", None),
+    "4.4.7": ("Verb past + り (repeated per item) + する; state-of-being: past + り + する", "Lists example actions/states from a larger unspecified set ('do things like...'); tense/polarity controlled by the final する.", None),
+    "4.5.1": ("Verb te-form + いる", "Progressive/continuing action ('is doing'); the result conjugates as a ru-verb. い is often dropped in casual speech.", "casual speech often drops the い"),
+    "4.5.2": (None, "Some verbs (知る,分かる, motion verbs 行く/来る) in 〜ている describe a resultant state rather than an ongoing action — disambiguated by context.", None),
+    "4.5.3": ("Verb te-form + ある", "Describes a completed action / resultant state, often in preparation for something else; commonly takes は／も instead of を.", None),
+    "4.5.4": ("Verb te-form + おく (casual: 〜とく)", "Does/will do something now in preparation for the future.", "とく is a casual abbreviation"),
+    "4.5.5": ("Verb te-form + 行く／来る", "Shows an action oriented toward or away from a place or point in time (持っていく 'take', 持ってくる 'bring'; also used for change progressing toward/up to the present).", None),
+    "4.6.1": (None, "Ability ('can') is expressed by conjugating the verb itself, not with a separate word like 'can'; all potential forms become ru-verbs.", None),
+    "4.6.2": ("ru-verb: る→られる (colloquial: れる); u-verb: u-vowel→e-vowel+る; する→できる; くる→こられる", "Potential form: expresses the ability to do the verb.", "れる shortened form is considered slang"),
+    "4.6.3": ("Noun + が／は + Potential verb (never を)", "Potential verbs describe a state, not an action done to an object, so the direct object を cannot be used.", None),
+    "4.6.4": ("Noun + が + 見える／聞こえる", "Dedicated verbs for 'visible'/'audible' (passive ability to perceive), distinct from the regular potential of 見る/聞く (being given the opportunity to see/hear).", None),
+    "4.6.5": ("ある + 得る → あり得る (negative: ありえない)", "Expresses that something is or isn't possible ('could exist').", None),
+    "4.7.1": ("Noun/na-Adj + になる (become) ／ + にする (decide on)", "になる = 'to become X'; にする = 'to decide on/choose X' (e.g. ordering food).", None),
+    "4.7.2": ("i-Adj stem + くなる", "'To become [i-adjective]'.", None),
+    "4.7.3": ("Verb + ようになる (change in ability/habit) ／ + ようにする (make an effort to...)", "Generic nouns こと／よう let verbs combine with なる/する, since verbs can't directly take に.", None),
+    "4.8.1": (None, "Japanese has four conditional forms (と, なら, ば, たら), each with different nuance, unlike English's single 'if'.", None),
+    "4.8.2": ("[Condition] + と + [Result] (state-of-being: + だと)", "'If X, then Y' as an inevitable, natural consequence.", None),
+    "4.8.3": ("[Assumed context] + なら(ば) + [Result] (no だ attached)", "'If given that context...'; responds to an assumed context rather than stating a hypothetical.", "ならば more formal than なら"),
+    "4.8.4": ("Verb/i-Adj: u-vowel→e-vowel+ば (negative/i-Adj: stem+ければ); Noun/na-Adj: + であれば", "Plain, general 'if' conditional with no special nuance.", None),
+    "4.8.5": ("Past tense + ら", "General conditional focusing on the result rather than the condition; also used for an unexpected discovered result ('when I did X, it turned out Y').", "たらば more formal than たら"),
+    "4.8.6": ("もし + [any conditional clause]", "Adds a sense of uncertainty/tentativeness to a conditional ('if by any chance...'); does not form a conditional by itself.", None),
+    "4.9.1": (None, "Intro to expressing obligation ('must') and prohibition ('must not').", None),
+    "4.9.2": ("Verb te-form + は + だめ／いけない／ならない", "'Must not [verb]'; だめ is casual, いけない/ならない conjugate like i-adjectives but aren't adjectives; ならない leans toward general rules/policies.", "だめ casual; いけない／ならない more neutral"),
+    "4.9.3": ("Negative te-form + は + だめ／いけない／ならない; or Negative + と／ば + だめ／いけない／ならない", "'Must [verb]', expressed as a double negative: 'if you don't do X, it's no good'.", "なければ／なくては rarely used in speech; と-conditional shortcut more common"),
+    "4.9.4": ("なくて→なくちゃ; なければ→なきゃ (だめ／いけない／ならない can be dropped entirely); negative te-form ては→ちゃ／では→じゃ + だめ", "Casual abbreviations for 'must [verb]' / 'must not [verb]'.", "casual; なくちゃ sounds cutesy/childish"),
+    "4.9.5": ("Verb te-form + も + いい／大丈夫／構わない", "'It's ok (even) if you do/don't X'; casual てもいい often shortens to ていい.", None),
+    "4.10.1": (None, "Intro to expressing want (たい) and making suggestions (volitional, ば/たら+どう).", None),
+    "4.10.2": ("Verb stem + たい (conjugates as an i-adjective)", "'Want to [verb]'; first-person only, except in questions, since you can't know someone else's desires.", None),
+    "4.10.3": ("Noun + が欲しい; Verb te-form + ほしい", "'Want [noun]' / 'want [verb] done' — 欲しい is an i-adjective, unlike the English verb 'want'.", None),
+    "4.10.4": ("ru-verb: る→よう; u-verb: u-vowel→o-vowel+う; する→しよう; くる→こよう", "'Let's [verb]' / 'shall we [verb]?' — casual volitional form, expressing will/intent to act.", "casual"),
+    "4.10.5": ("Verb stem + ましょう", "Polite version of the volitional form, 'let's [verb]'.", "polite"),
+    "4.10.6": ("Conditional (ば／たら) + どう", "'How about doing X?' — a way of making a suggestion.", None),
+    "4.11.1": ("Clause + と + Verb", "Encapsulates a relative clause into a quotable unit so a verb (say/think/hear, etc.) can act on it.", None),
+    "4.11.2": ("Clause (+ だ for state-of-being) + と + 思う／考える／言う／etc.", "Non-verbatim quote of what was said or thought ('I think that...', 'I heard that...').", None),
+    "4.11.3": ("Clause + って", "Casual contraction of と (quote/topic marker); the rest of the sentence can be omitted and inferred from context.", "casual"),
+    "4.12.1": (None, "Intro to using という to define, describe, and talk about things in general, beyond literal quoting.", None),
+    "4.12.2": ("Noun + という (+ Noun)", "'Is called/known as X' — defines or names something.", None),
+    "4.12.3": ("Clause + という + Noun; こう／そう／ああ／どう + いう", "Abstracts という further to describe or explain any clause or concept ('this/that/what kind of...').", None),
+    "4.12.4": ("Clause1 + というか + Clause2; Clause + ということ(は)", "Rephrases or redefines a statement ('or rather...'), or sums up a conclusion ('that means...').", None),
+    "4.12.5": ("Clause + って／て (casual contraction of という)", "Casual contraction dropping いう and any accompanying particles; だって expresses disagreement or excuse.", "casual slang"),
+    "4.12.6": ("ゆう (spoken substitute for いう)", "Casual pronunciation variant of いう, easier to say.", "casual/colloquial"),
+    "4.13.1": (None, "Japanese distinguishes 'trying something out' from 'attempting to do something', unlike English 'try'.", None),
+    "4.13.2": ("Verb te-form + みる", "'To try [verb]ing out' — perform an action to see the result.", None),
+    "4.13.3": ("Volitional form + とする", "'To attempt/try to [verb]' (make an effort toward doing); other verbs (思う,決める) can replace する.", None),
+    "4.14.1": (None, "Intro to あげる／くれる／もらう, the give/receive verb system tied to the speaker's point of view.", None),
+    "4.14.2": ("Noun + を + あげる; Verb te-form + あげる (やる for pets/animals)", "'To give', from the speaker's/giver's point of view (giving to others, or doing a favor for someone else).", None),
+    "4.14.3": ("Noun + を + くれる; Verb te-form + くれる", "'To give', from the receiver's point of view — someone giving to the speaker; the opposite of あげる.", None),
+    "4.14.4": ("Noun + を + もらう (から／に marks the source); Verb te-form + もらう", "'To receive', from the receiver's point of view; only one form regardless of person.", None),
+    "4.14.5": ("Verb te-form + くれる？／もらえる？ (negative form softens the request); negative te-form + で + くれる for 'please don't'", "Makes a polite request by phrasing the favor as a question.", None),
+    "4.15.1": (None, "Intro to making requests/commands: ください, なさい, and the command form.", None),
+    "4.15.2": ("Noun + を + ください; Verb te-form + ください (casual: drop ください; firmer: te-form + くれ)", "Polite direct request: 'please give me X' / 'please do X'.", "polite (honorific conjugation of くださる)"),
+    "4.15.3": ("Noun + を + ちょうだい; Verb te-form + ちょうだい", "Casual alternative to ください, with a slightly feminine/childish nuance.", "casual, feminine/childish"),
+    "4.15.4": ("Verb stem + なさい (casual: drop さい)", "Firm but polite command; a special conjugation of する, used only with positive verbs.", "firm/commanding but still polite"),
+    "4.15.5": ("ru-verb: る→ろ; u-verb: u-vowel→e-vowel; する→しろ; くる→こい; くれる→くれ", "Blunt imperative command form, rarely used in real speech outside fiction.", "very blunt/coarse, mostly fictional"),
+    "4.15.6": ("Plain verb + な", "Blunt negative command, 'don't [verb]!'", "blunt/coarse"),
+    "4.16.1": (None, "Japanese numbers group in units of four (万,億,兆); 4/7/9 have alternate readings, with よん/なな preferred over し/しち past 10.", None),
+    "4.16.2": ("Number + counter (年,月,日,時,分,秒,間,人,本,枚,冊,匹,歳,個,回,ヶ所,つ, etc.)", "Counters are required for dates, time, and counting objects; each counter has its own sound changes.", None),
+    "4.16.3": ("Counter + 目", "Turns a cardinal counter into an ordinal ('the Nth').", None),
+    "4.17.1": (None, "Slang mainly works by shortening words or slurring sounds together to reduce mouth movement.", "casual/slang"),
+    "4.17.2": (None, "Casual speech breaks sentences into fragments (verb or topic blurted first, rest added as an afterthought); particles are often dropped.", "casual"),
+    "4.17.3": ("Sentence + じゃん (+か)", "Casual confirmation of the positive, shortened from じゃない used rhetorically ('right?').", "casual/slang, gender-neutral"),
+    "4.17.4": ("Clause + つ／つう", "Very slangy slurred contraction of という; sounds rough and tough.", "rough slang, mostly male"),
+    "4.17.5": ("Sentence + ってば／ったら", "Shows exasperation at having to repeat oneself; from といえば／といったら.", "casual, exasperated tone"),
+    "4.17.6": ("なんか (filler, anywhere in the sentence)", "Casual contraction of 何か ('something'); also used as a meaningless filler word, like English 'like'.", "casual"),
+    "4.17.7": ("Verb stem + やがる", "Shows hatred/contempt for someone doing an action; extremely strong, mostly seen in fiction.", "very rough/derogatory, mostly fictional"),
+    "4.18.1": ("Sentence + さ／な(＋か)", "さ is a casual filler like English 'like'; な is a rougher version of ね; な＋か expresses wondering/considering.", "casual; な leans masculine"),
+    "4.18.2": ("Sentence + かい (yes/no question) ／ だい (open-ended question)", "Strongly masculine question-forming sentence endings.", "masculine, somewhat old-fashioned"),
+    "4.18.3": ("Sentence + わ (feminine, ≈よ) ／ かしら (feminine, ≈かな) ／ ぞ／ぜ (masculine, ≈よ)", "Sentence-ending particles that mark feminine or masculine speech with extra emphasis.", "gendered, casual/emphatic"),
+    "4.18.4": (None, "Recap dialogue combining many of the chapter's grammar points.", None),
+}
+
+path = "out/04-essential-grammar.json"
+data = json.load(open(path, encoding="utf-8"))
+for s in data:
+    sec = s["section"]
+    pattern, meaning, formality = ENRICH.get(sec, (None, None, None))
+    s["pattern"] = pattern
+    s["meaning"] = meaning
+    s["formality"] = formality
+
+leaf_missing = [s["section"] for s in data if s["section"].count(".") == 2 and s["section"] not in ENRICH]
+print("leaf sections not covered:", leaf_missing)
+
+with open(path, "w", encoding="utf-8") as f:
+    json.dump(data, f, ensure_ascii=False, indent=2)
+print("wrote", path)

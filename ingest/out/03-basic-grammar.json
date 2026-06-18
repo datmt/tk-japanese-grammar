@@ -1,0 +1,2113 @@
+[
+  {
+    "section": "3.1",
+    "title": "Basic Grammatical Structures",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "Now that we have learned how to write Japanese, we can begin going over the basic gram-\nmatical structure of the language. This section primarily covers all the parts of speech: nouns,\nadjectives, verbs, and adverbs. It will also describe how to integrate the various parts of speech\ninto a coherent sentence by using particles. By the end of this section, you should have an\nunderstanding of how basic sentences are constructed.",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "3.2",
+    "title": "Expressing State-of-Being",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "3.2.1",
+    "title": "Declaring something is so and so using 「だ」",
+    "vocab": [
+      {
+        "raw": "人【ひと】- person",
+        "note": null
+      },
+      {
+        "raw": "学生【がく・せい】- student",
+        "note": null
+      },
+      {
+        "raw": "元気【げん・き】- healthy; lively",
+        "note": "Used as a greeting to indicate whether one is well"
+      }
+    ],
+    "examples": [
+      {
+        "jp": "人だ。",
+        "en": "Is person."
+      },
+      {
+        "jp": "学生だ。",
+        "en": "Is student."
+      },
+      {
+        "jp": "元気だ。",
+        "en": "Is well."
+      }
+    ],
+    "note": ". 「だ」!\n  A state-of-being can be implied without using",
+    "prose": "One of the trickiest part of Japanese is that there is no verb for the state-of-being like the verb\n\"to be\" in English. You can, however, declare what something is by attaching the Hiragana\ncharacter 「だ」 to a noun or na-adjective only. (We will learn about na-adjectives in the\nsection on adjectives later.)\n\n   Declaring that something is so using 「だ」\n\n      • Attach 「だ」 to the noun or na-adjective .\n        Example: 人＋だ＝人だ\n\nSeems easy enough. Here's the real kicker though.\n\nYou can say you're doing well or someone is a student without using 「だ」 at all. For example,\nbelow is an example of a very typical greeting among friends. Also notice how the subject isn't\neven specified when it's obvious from the context.\n\nTypical casual greeting\n\nＡ：元気？\nA: (Are you) well?\n\nＢ：元気。\nB: (I'm) well.\n\nSo you may be wondering, \"What's the point of using 「だ」?\" Well, the main difference is that a\ndeclarative statement makes the sentence sound more emphatic and forceful in order to make\nit more... well declarative. Therefore, it is more common to hear men use 「だ」 at the end of\nsentences.\n\nThe declarative 「だ」 is also needed in various grammatical structures where a state-of-being\nmust be explicitly declared. There are also times when you cannot attach it. It's all quite a pain\nin the butt really but you don't have to worry about it yet.",
+    "pattern": "Noun/Na-Adj + だ",
+    "meaning": "Declarative state-of-being: 'is X'. Can be omitted in casual speech when context is clear.",
+    "formality": "plain, emphatic/masculine-leaning when stated"
+  },
+  {
+    "section": "3.2.2",
+    "title": "Conjugating to the negative state-of-being",
+    "vocab": [
+      {
+        "raw": "学生【がく・せい】- student",
+        "note": null
+      },
+      {
+        "raw": "友達【とも・だち】- friend",
+        "note": null
+      },
+      {
+        "raw": "元気【げん・き】- healthy; lively",
+        "note": "Used as a greeting to indicate whether one is well"
+      }
+    ],
+    "examples": [
+      {
+        "jp": "学生じゃない。",
+        "en": "Is not student."
+      },
+      {
+        "jp": "友達じゃない。",
+        "en": "Is not friend."
+      },
+      {
+        "jp": "元気じゃない。",
+        "en": "Is not well."
+      }
+    ],
+    "note": null,
+    "prose": "In Japanese, negative and past tense are all expressed by conjugation. We can conjugate a\nnoun or adjective to either its negative or past tense to say that something is not [X] or that\nsomething was [X]. This may be a bit hard to grasp at first but none of these state-of-being\nconjugations make anything declarative like 「だ」 does. We'll learn how to make these tenses\ndeclarative by attaching 「だ」 to the end of the sentence in a later lesson.\n\nFirst, for the negative, attach 「じゃない」 to the noun or na-adjective.\n\n  Conjugation rules for the negative state-of-being\n\n     • Attach 「じゃない」 to the noun or na-adjective\n                                         .\n       Example: 学生＋じゃない＝学生じゃない",
+    "pattern": "Noun/Na-Adj + じゃない",
+    "meaning": "Negative state-of-being: 'is not X'.",
+    "formality": "plain/casual (じゃ is casual contraction of では)"
+  },
+  {
+    "section": "3.2.3",
+    "title": "Conjugating to the past state-of-being",
+    "vocab": [
+      {
+        "raw": "学生【がく・せい】- student",
+        "note": null
+      },
+      {
+        "raw": "友達【とも・だち】- friend",
+        "note": null
+      },
+      {
+        "raw": "元気【げん・き】- healthy; lively",
+        "note": "Used as a greeting to indicate whether one is well"
+      },
+      {
+        "raw": "Past state-of-being: Attach 「だった」 to the noun or na-adjective Example: 友達＋だっ",
+        "note": null
+      },
+      {
+        "raw": "Negative past state-of-being: Conjugate the noun or na-adjective to the negative first",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "学生だった。",
+        "en": "Was student."
+      },
+      {
+        "jp": "友達じゃなかった。",
+        "en": "Was not friend."
+      },
+      {
+        "jp": "元気じゃなかった。",
+        "en": "Was not well."
+      }
+    ],
+    "note": null,
+    "prose": "",
+    "pattern": "Noun/Na-Adj + だった (past) / じゃなかった (negative past)",
+    "meaning": "Past and negative-past state-of-being: 'was X' / 'was not X'.",
+    "formality": "plain"
+  },
+  {
+    "section": "3.2.4",
+    "title": "Conjugation summary",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "We've now learned how to express state-of-being in all four tenses. Next we will learn some\n particles, which will allow us assign roles to words. Here is a summary chart of the conjugations\n we learned in this section.\n\n                                   Summary of state-of-being\n                          Positive                      Negative\n           Non-Past        学生 (だ)       Is student 学生じゃない Is not student\n             Past         学生だった Was student 学生じゃなかった Was not student",
+    "pattern": null,
+    "meaning": "Summary recap of the four state-of-being conjugations (non-past/past x positive/negative).",
+    "formality": null
+  },
+  {
+    "section": "3.3",
+    "title": "Introduction to Particles （は、も、が）",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "3.3.1",
+    "title": "Defining grammatical functions with particles",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "We want to now make good use of what we learned in the last lesson by associating a noun with\nanother noun. This is done with something called particles. Particles are one or more Hiragana\ncharacters that attach to the end of a word to define the grammatical function of that word in the\nsentence. Using the correct particles is very important because the meaning of a sentence can\ncompletely change just by changing the particles. For example, the sentence \"Eat fish.\" can\nbecome \"The fish eats.\" simply by changing one particle.",
+    "pattern": null,
+    "meaning": "Intro concept: particles attach to words to mark their grammatical function in a sentence.",
+    "formality": null
+  },
+  {
+    "section": "3.3.2",
+    "title": "The 「は」 topic particle",
+    "vocab": [
+      {
+        "raw": "学生【がく・せい】- student",
+        "note": null
+      },
+      {
+        "raw": "うん - yes (casual)",
+        "note": null
+      },
+      {
+        "raw": "明日【あした】- tomorrow",
+        "note": null
+      },
+      {
+        "raw": "ううん - no (casual)",
+        "note": null
+      },
+      {
+        "raw": "今日【きょう】- today",
+        "note": null
+      },
+      {
+        "raw": "試験【しけん】- exam",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "ボブ：アリスは学生？\nアリス：うん、学生。",
+        "en": "Bob: Is Alice (you) student?\nAlice: Yeah, (I) am."
+      },
+      {
+        "jp": "ボブ：ジョンは明日？\nアリス：ううん、明日じゃない。",
+        "en": "Bob: John is tomorrow?\nAlice: No, not tomorrow."
+      },
+      {
+        "jp": "アリス：今日は試験だ。\nボブ：ジョンは？\nアリス：ジョンは明日。",
+        "en": "Alice: Today is exam.\nBob: What about John?\nAlice: John is tomorrow. (As for John, the exam is tomorrow.)"
+      }
+    ],
+    "note": null,
+    "prose": "The first particle we will learn is the topic particle. The topic particle identifies what it is that you're\ntalking about, essentially the topic of your sentence. Let's say a person says, \"Not student.\" This\nis a perfectly valid sentence in Japanese but it doesn't tell us much without knowing what the\nperson is talking about. The topic particle will allow us to express what our sentences are about.\nThe topic particle is the character 「は」. Now, while this character is normally pronounced as\n/ha/, it is pronounced /wa/ only when it is being used as the topic particle.\n\nHere, Bob is indicating that his question is about Alice. Notice that once the topic is established,\nAlice does not have to repeat the topic to answer the question about herself.\n\nSince we have no context, we don't have enough information to make any sense of this con-\nversation. It obviously makes no sense for John to actually be tomorrow. Given a context, as\nlong as the sentence has something to do with John and tomorrow, it can mean anything. For\ninstance, they could be talking about when John is taking an exam.\n\nThe last example shows how generic the topic of a sentence is. A topic can be referring to\nany action or object from anywhere even including other sentences. For example, in the last\nsentence from the previous example, even though the sentence is about when the exam is for\nJohn, the word \"exam\" doesn't appear anywhere in the sentence!\n\nWe'll see a more specific particle that ties more closely into the sentence at the end of this lesson\nwith the identifier particle.",
+    "pattern": "Noun + は",
+    "meaning": "Topic particle: marks what the sentence is about ('as for X'); pronounced /wa/ as a particle.",
+    "formality": "neutral"
+  },
+  {
+    "section": "3.3.3",
+    "title": "The 「も」 inclusive topic particle",
+    "vocab": [
+      {
+        "raw": "学生【がく・せい】- student",
+        "note": null
+      },
+      {
+        "raw": "うん - yes (casual)",
+        "note": null
+      },
+      {
+        "raw": "でも - but",
+        "note": null
+      },
+      {
+        "raw": "ううん - no (casual)",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "ボブ：アリスは学生？\nアリス：うん、トムも学生。",
+        "en": "Bob: Is Alice (you) student?\nAlice: Yeah, and Tom is also student."
+      },
+      {
+        "jp": "ボブ：アリスは学生？\nアリス：うん、でもトムは学生じゃない。",
+        "en": "Bob: Is Alice (you) student?\nAlice: Yeah, but Tom is not student."
+      },
+      {
+        "jp": "ボブ：アリスは学生？\nアリス：ううん、トムも学生じゃない。",
+        "en": "Bob: Is Alice (you) student?\nAlice: No, and Tom is also not student."
+      }
+    ],
+    "note": null,
+    "prose": "Another particle that is very similar to the topic particle is the inclusive topic particle. It is essen-\ntially the topic particle with the additional meaning of \"also\". Basically, it can introduce another\ntopic in addition to the current topic. The inclusive topic particle is the 「も」 character and its\nuse is best explained by an example.\n\nThe inclusion of 「も」 must be consistent with the answer. It would not make sense to say, \"I\nam a student, and Tom is also not a student.\" Instead, use the 「は」 particle to make a break\nfrom the inclusion as seen in the next example.\n\nBelow is an example of inclusion with the negative.",
+    "pattern": "Noun + も",
+    "meaning": "Inclusive topic particle: 'also'; introduces an additional topic alongside the current one.",
+    "formality": "neutral"
+  },
+  {
+    "section": "3.3.4",
+    "title": "The 「が」 identifier particle",
+    "vocab": [
+      {
+        "raw": "誰【だれ】- who",
+        "note": null
+      },
+      {
+        "raw": "学生【がく・せい】- student",
+        "note": null
+      },
+      {
+        "raw": "私【わたし】- me; myself; I",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "ボブ：誰が学生？\nアリス：ジョンが学生。",
+        "en": "Bob: Who is the one that is student?\nAlice: John is the one who is student."
+      }
+    ],
+    "note": null,
+    "prose": "Ok, so we can make a topic using the 「は」 and 「も」 particle. But what if we donʼt know\nwhat the topic is? What if I wanted to ask, “Who is the student?”What I need is some kind of\nidentifier because I don't know who the student is. If I use the topic particle, the question would\nbecome, “Is who the student?”and that doesn't make any sense because \"who\" is not an actual\nperson.\n\nThis is where the 「が」 particle comes into play. It is also referred to as the subject particle\nbut I hate that name since \"subject\" means something completely different in English grammar.\nInstead, I call it the identifier particle because the particle indicates that the speaker wants to\nidentify something unspecified.\n\nBob wants to identify who among all the possible candidates is a student. Alice responds that\nJohn is the one. Notice, Alice could also have answered with the topic particle to indicate that,\nspeaking of John, she knows that he is a student (maybe not the student). You can see the\ndifference in the next example.\n\n    1. 誰が学生？\n       Who is the one that is student?\n\n    2. 学生は誰？\n       (The) student is who?\n\n The first sentence seeks to identify a specific person for \"student\" while the second sentence is\n simply talking about the student. You cannot replace 「が」 with 「は」 in the first sentence\n because \"who\" would become the topic and the question would become, \"Is who a student?\"\n\n The two particles 「は」 and 「が」 may seem very similar only because it is impossible\n to translate them directly into English. For example, the two sentences below have the same\n English translation.*\n\n    1. 私は学生。\n       I (am) student.\n\n    2. 私が学生。\n       I (am) student.\n\n However, they only seem similar because English cannot express information about the context\n as succinctly as Japanese sometimes can. In the first sentence, since 「私」 is the topic, the\n sentence means, \"Speaking about me, I am a student\".\n\n However, the second sentence is specifying who the 「学生」 is. If we want to know who the\n student is, the 「が」 particle tells us it's 「私」. You can also think about the 「が」 particle as\n always answering a silent question. The second sentence might be answering a question, \"Who\n is the student?\" I often translate the topic particle as \"as for; about\" and the identifier particle as\n \"the one; the thing\" to illustrate the difference.\n\n    1. 私は学生。\n       As for me, (I am) student.\n\n    2. 私が学生。\n       I (am) the one (that is) student.\n\n The 「は」 and 「が」 particles are actually quite different if you think of it the right way. The\n「が」 particle identifies a specific property of something while the 「は」 particle is used only to\n bring up a new topic of conversation. This is why, in longer sentences, it is common to separate\n\nthe topic with commas to remove ambiguity about which part of the sentence the topic applies\nto.\n\n*Well technically, it's the most likely translation given the lack of context.",
+    "pattern": "Noun + が",
+    "meaning": "Identifier particle: identifies an unspecified subject, answering an implicit question (contrast with は's general topic).",
+    "formality": "neutral"
+  },
+  {
+    "section": "3.4",
+    "title": "Adjectives",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "3.4.1",
+    "title": "Properties of Adjectives",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "Now that we can connect two nouns together in various ways using particles, we want to describe our\nnouns with adjectives. An adjective can directly modify a noun that immediately follows it. It can also be\nconnected in the same way we did with nouns using particles. All adjectives fall under two categories:\nna-adjectives and i-adjectives.",
+    "pattern": null,
+    "meaning": "Intro concept: adjectives directly modify a following noun or attach via particles; split into na-adjectives and i-adjectives.",
+    "formality": null
+  },
+  {
+    "section": "3.4.2",
+    "title": "The na-adjective",
+    "vocab": [
+      {
+        "raw": "静か【しず・か】(na-adj) - quiet",
+        "note": null
+      },
+      {
+        "raw": "人【ひと】- person",
+        "note": null
+      },
+      {
+        "raw": "きれい (na-adj) - pretty; clean",
+        "note": null
+      },
+      {
+        "raw": "友達【とも・だち】- friend",
+        "note": null
+      },
+      {
+        "raw": "親切【しん・せつ】(na-adj) - kind",
+        "note": null
+      },
+      {
+        "raw": "魚【さかな】- fish",
+        "note": null
+      },
+      {
+        "raw": "好き【す・き】(na-adj) - likable; desirable",
+        "note": null
+      },
+      {
+        "raw": "肉【にく】- meat",
+        "note": null
+      },
+      {
+        "raw": "野菜【や・さい】- vegetables",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "静かな人。",
+        "en": "Quiet person."
+      },
+      {
+        "jp": "きれいな人。",
+        "en": "Pretty person."
+      }
+    ],
+    "note": null,
+    "prose": "The na-adjective is very simple to learn because it acts essentially like a noun. All the conjugation rules\nfor both nouns and na-adjectives are the same. One main difference is that a na-adjective can directly\nmodify a noun following it by sticking 「な」 between the adjective and noun. (Hence the name, na-\nadjective.)\n\nYou can also use adjectives with particles just like we did in the last lesson with nouns.\n\nExamples\n\n   1. 友達は親切。\n      Friend is kind.\n\n   2. 友達は親切な人だ。\n      Friend is kind person.\n\nAs shown by the following examples, the conjugation rules for na-adjectives are the same as nouns.\n\nExamples\n\n   1. ボブは魚が好きだ。\n      Bob likes fish.\n\n   2. ボブは魚が好きじゃない。\n      Bob does not like fish.\n\n   3. ボブは魚が好きだった。\n      Bob liked fish.\n\n   4. ボブは魚が好きじゃなかった。\n      Bob did not like fish.\n\nIf it bothers you that \"like\" is an adjective and not a verb in Japanese, you can think of 「好き」 as\nmeaning \"desirable\". Also, you can see a good example of the topic and identifier particle working in\nharmony. The sentence is about the topic \"Bob\" and \"fish\" identifies specifically what Bob likes.\n\nYou can also use the last three conjugations to directly modify the noun. (Remember to attach 「な」 for\npositive non-past tense.)\n\nExamples\n\n   1. 魚が好きな人。\n      Person that likes fish.\n\n  2. 魚が好きじゃない人。\n     Person that does not like fish.\n\n  3. 魚が好きだった人。\n     Person that liked fish.\n\n  4. 魚が好きじゃなかった人。\n     Person that did not like fish.\n\nHere, the entire clause 「魚が好き」、「魚が好きじゃない」、etc. is modifying \"person\" to talk about\npeople that like or dislike fish. You can see why this type of sentence is useful because 「人は魚が好\nきだ」 would mean \"People like fish\", which isn't always the case.\n\nWe can even treat the whole descriptive noun clause as we would a single noun. For instance, we can\nmake the whole clause a topic like the following example.\n\nExamples\n\n  1. 魚が好きじゃない人は、肉が好きだ。\n     Person who does not like fish like meat.\n\n  2. 魚が好きな人は、野菜も好きだ。\n     Person who likes fish also like vegetables.",
+    "pattern": "Na-Adj + な + Noun (attributive); Na-Adj (+だ/じゃない/だった/じゃなかった) (predicate)",
+    "meaning": "Na-adjective: conjugates exactly like a noun; needs な only to directly modify a following noun.",
+    "formality": "plain"
+  },
+  {
+    "section": "3.4.3",
+    "title": "The i-adjective",
+    "vocab": [
+      {
+        "raw": "嫌い【きら・い】(na-adj) - distasteful, hateful",
+        "note": null
+      },
+      {
+        "raw": "食べ物【た・べ・もの】- food",
+        "note": null
+      },
+      {
+        "raw": "おいしい (i-adj) - tasty",
+        "note": null
+      },
+      {
+        "raw": "高い【たか・い】(i-adj) - high; tall; expensive",
+        "note": null
+      },
+      {
+        "raw": "ビル - building",
+        "note": null
+      },
+      {
+        "raw": "値段【ね・だん】- price",
+        "note": null
+      },
+      {
+        "raw": "レストラン - restaurant",
+        "note": null
+      },
+      {
+        "raw": "あまり／あんまり - not very (when used with negative)",
+        "note": null
+      },
+      {
+        "raw": "好き【す・き】(na-adj) - likable; desirable",
+        "note": null
+      },
+      {
+        "raw": "いい (i-adj) - good",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "嫌いな食べ物。",
+        "en": "Hated food."
+      },
+      {
+        "jp": "おいしい食べ物。",
+        "en": "Tasty food."
+      }
+    ],
+    "note": null,
+    "prose": "All i-adjectives always end in the Hiragana character: 「い」. However, you may have noticed that some\n na-adjectives also end in 「い」 such as 「きれい (な)」. So how can you tell the difference? There are\n actually very few na-adjectives that end with 「い」 that is usually not written in Kanji. Two of the most\n common include: 「きれい」 and 「嫌い」. Almost all other na-adjectives that end in 「い」 are usually\n written in Kanji and so you can easily tell that it's not an i-adjective. For instance, 「きれい」 written in\n Kanji looks like 「綺麗」 or 「奇麗」. Since the 「い」 part of 「麗」 is part of a Kanji character, you\n know that it can't be an i-adjective. That's because the whole point of the 「い」 in i-adjectives is to allow\n conjugation without changing the Kanji. In fact, 「嫌い」 is one of the rare na-adjectives that ends in\n「い」 without a Kanji. This has to do with the fact that 「嫌い」 is actually derived from the verb 「嫌う」.\n\n Unlike na-adjectives, you do not need to add 「な」 to directly modify a noun with an i-adjective.\n\n Remember how the negative state-of-being for nouns also ended in 「い」 (じゃない)? Well, just like\n the negative state-of-being for nouns, you can never attach the declarative 「だ」 to i-adjectives.\n\n                                  Do NOT attach 「だ」 to i-adjectives.\n\n Now that we got that matter cleared up, below are the rules for conjugating i-adjectives. Notice that the\n rule for conjugating to negative past tense is the same as the rule for the past tense.\n\n    Conjugation rules for i-adjectives\n\n         Negative: First remove the trailing 「い」 from the i-adjective and then attach 「くない」\n\n         Example: 高い → 高くない\n\n         Past-tense: First remove the trailing 「い」 from the i-adjective or negative i-adjective and then\n         attach 「かった」\n         Examples\n                                                          .\n            1. 高い → 高かった\n            2. 高くない → 高くなかった\n\n                                      Summary of i-adjective conjugations\n                                                Positive       Negative\n                                     Non-Past      高い          高くない\n                                       Past     高かった 高くなかった\n\nExamples\n\n   1. 高いビル。\n      Tall building.\n\n   2. 高くないビル。\n      Not tall building.\n\n   3. 高かったビル。\n      Building that was tall.\n\n   4. 高くなかったビル。\n      Building that was not tall.\n\nNote that you can make the same type of descriptive noun clause as we have done with na-adjectives.\nThe only difference is that we don't need 「な」 to directly modify the noun.\n\nExample\n\n    • 値段が高いレストランはあまり好きじゃない。\n      Don't like high price restaurants very much.\n\nIn this example, the descriptive clause 「値段が高い」 is directly modifying 「レストラン」.",
+    "pattern": "i-Adj (plain); stem+くない (negative); stem+かった (past); stem+くなかった (negative past)",
+    "meaning": "i-adjective: always ends in い; conjugates without だ; never takes declarative だ.",
+    "formality": "plain"
+  },
+  {
+    "section": "3.4.4",
+    "title": "An annoying exception",
+    "vocab": [
+      {
+        "raw": "値段【ね・だん】- price",
+        "note": null
+      },
+      {
+        "raw": "あまり／あんまり - not very (when used with negative)",
+        "note": null
+      },
+      {
+        "raw": "いい (i-adj) - good",
+        "note": null
+      },
+      {
+        "raw": "彼【かれ】- he; boyfriend",
+        "note": null
+      },
+      {
+        "raw": "かっこいい (i-adj) - cool; handsome",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "値段があんまりよくない。",
+        "en": "Price isn't very good."
+      },
+      {
+        "jp": "彼はかっこよかった！",
+        "en": "He looked really cool!"
+      }
+    ],
+    "note": null,
+    "prose": "There is one i-adjective meaning \"good\" that acts slightly differently from all other i-adjectives. This is\na classic case of how learning Japanese is harder for beginners because the most common and useful\nwords also have the most exceptions. The word for \"good\" was originally 「よい (良い)」 . However,\nwith time, it soon became 「いい」. When it is written in Kanji, it is usually read as 「よい」 so 「いい」\nis almost always Hiragana. That's all fine and good. Unfortunately, all the conjugations are still derived\nfrom 「よい」 and not 「いい」. This is shown in the next table.\n\nAnother adjective that acts like this is 「かっこいい」 because it is an abbreviated version of two words\nmerged together: 「格好」 and 「いい」. Since it uses the same 「いい」, you need to use the same\nconjugations.\n\n                                   Conjugation for 「いい」\n                                        Positive     Negative\n                              Non-Past     いい        よくない\n                                Past    よかった よくなかった\n\n                                 Conjugation for 「かっこいい」\n                                      Positive        Negative\n                        Non-Past      かっこいい         かっこよくない\n                          Past     かっこよかった かっこよくなかった\n\nTake care to make all the conjugations from 「よい」 not 「いい」.",
+    "pattern": "いい→よくない／よかった／よくなかった (conjugates from よい)",
+    "meaning": "Irregular conjugation of いい 'good' (and compounds like かっこいい), which conjugate from the older form よい.",
+    "formality": "plain"
+  },
+  {
+    "section": "3.5",
+    "title": "Verb Basics",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "3.5.1",
+    "title": "Role of Verbs",
+    "vocab": [
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "分かる【わ・かる】(u-verb) - to understand",
+        "note": null
+      },
+      {
+        "raw": "見る【み・る】(ru-verb) - to see",
+        "note": null
+      },
+      {
+        "raw": "寝る【ね・る】(ru-verb) - to sleep",
+        "note": null
+      },
+      {
+        "raw": "起きる【お・きる】(ru-verb) - to wake; to occur",
+        "note": null
+      },
+      {
+        "raw": "考える【かんが・える】(ru-verb) - to think",
+        "note": null
+      },
+      {
+        "raw": "教える【おし・える】(ru-verb) - to teach; to inform",
+        "note": null
+      }
+    ],
+    "examples": [],
+    "note": ".\n  A grammatically complete sentence requires a verb only (including state-of-being).",
+    "prose": "8. 出る【で・る】(ru-verb) - to come out\n\n  9. いる (ru-verb) - to exist (animate)\n\n 10. 着る【き・る】(ru-verb) - to wear\n\n 11. 話す【はな・す】(u-verb) - to speak\n\n 12. 聞く【き・く】(u-verb) - to ask; to listen\n\n 13. 泳ぐ【およ・ぐ】(u-verb) - to swim\n\n 14. 遊ぶ【あそ・ぶ】(u-verb) - to play\n\n 15. 待つ【ま・つ】(u-verb) - to wait\n\n 16. 飲む【の・む】(u-verb) - to drink\n\n 17. 買う【か・う】(u-verb) - to buy\n\n 18. ある (u-verb) - to exist (inanimate)\n\n 19. 死ぬ【し・ぬ】(u-verb) - to die\n\n 20. する (exception) - to do\n\n 21. 来る【く・る】(exception) - to come\n\n 22. お金【お・かね】- money\n\n 23. 私【わたし】- me, myself, I\n\n 24. 猫【ねこ】- cat\n\nWe've now learned how to describe nouns in various ways with other nouns and adjectives. This gives\nus quite a bit of expressive power. However, we still cannot express actions. This is where verbs come\nin. Verbs, in Japanese, always come at the end of clauses. Since we have not yet learned how to create\nmore than one clause, for now it means that any sentence with a verb must end with the verb. We will\nnow learn the three main categories of verbs, which will allow us to define conjugation rules. Before\nlearning about verbs, there is one important thing to keep in mind.\n\nOr to rephrase, unlike English, the only thing you need to make a grammatically complete sentence is a\nverb and nothing else! That's why even the simplest, most basic Japanese sentence cannot be translated\ninto English!\n\nA grammatically complete sentence:\n\n    • 食べる。\n      Eat. (possible translations include: I eat/she eats/they eat)",
+    "pattern": null,
+    "meaning": "Intro concept: verbs always end a clause; a verb alone (including state-of-being) is a grammatically complete sentence.",
+    "formality": null
+  },
+  {
+    "section": "3.5.2",
+    "title": "Classifying verbs into ru-verbs and u-verbs",
+    "vocab": [],
+    "examples": [
+      {
+        "jp": "食べる - 「べ」 is an e-vowel sound so it is a ru-verb",
+        "en": null
+      },
+      {
+        "jp": "分かる - 「か」 is an a-vowel sound so it is an u-verb",
+        "en": null
+      }
+    ],
+    "note": null,
+    "prose": "Before we can learn any verb conjugations, we first need to learn how verbs are categorized. With the\nexception of only two exception verbs, all verbs fall into the category of ru-verb or u-verb.\n\nAll ru-verbs end in 「る」 while u-verbs can end in a number of u-vowel sounds including 「る」 .\nTherefore, if a verb does not end in 「る」, it will always be an u-verb. For verbs ending in 「る」, if the\nvowel sound preceding the 「る」 is an /a/, /u/ or /o/ vowel sound, it will always be an u-verb. Otherwise,\nif the preceding sound is an /i/ or /e/ vowel sound, it will be a ru-verb in most cases. A list of common\nexceptions are at the end of this section.\n\nIf you're unsure which category a verb falls in, you can verify which kind it is with most dictionaries. There\nare only two exception verbs that are neither ru-verbs nor u-verbs as shown in the table below.\n\n                                     Examples of different verb types\n                                     ru-verb u-verb      exception\n                                       見る      話す            する\n                                      食べる      聞く            来る\n                                       寝る      泳ぐ\n                                      起きる      遊ぶ\n                                      考える      待つ\n                                      教える      飲む\n                                       出る      買う\n                                       いる      ある\n                                       着る      死ぬ\n\nExamples\n\nHere are some example sentences using ru-verbs, u-verbs, and exception verbs.\n\n   1. アリスは食べる。\n      As for Alice, eat.\n\n   2. ジムが来る。\n      Jim is the one that comes.\n\n   3. ボブもする。\n      Bob also do.\n\n  4. お金がある。\n     There is money. (lit: Money is the thing that exists.)\n\n  5. 私は買う。\n     As for me, buy.\n\n  6. 猫はいる。\n     There is cat. (lit: As for cat, it exists.)",
+    "pattern": null,
+    "meaning": "Classification rule: verbs ending in る preceded by an i/e vowel sound are usually ru-verbs; all others (and る preceded by a/u/o) are u-verbs. する/来る are irregular exceptions.",
+    "formality": null
+  },
+  {
+    "section": "3.5.3",
+    "title": "Appendix: iru/eru u-verbs",
+    "vocab": [
+      {
+        "raw": "要る【い・る】(u-verb) - to need",
+        "note": null
+      },
+      {
+        "raw": "帰る【かえ・る】(u-verb) - to go home",
+        "note": null
+      },
+      {
+        "raw": "切る【き・る】(u-verb) - to cut",
+        "note": null
+      },
+      {
+        "raw": "しゃべる (u-verb) - to talk",
+        "note": null
+      },
+      {
+        "raw": "知る【し・る】(u-verb) - to know",
+        "note": null
+      },
+      {
+        "raw": "入る【はい・る】(u-verb) - to enter",
+        "note": null
+      },
+      {
+        "raw": "走る【はし・る】(u-verb) - to run",
+        "note": null
+      },
+      {
+        "raw": "減る【へ・る】(u-verb) - to decrease",
+        "note": null
+      },
+      {
+        "raw": "焦る【あせ・る】(u-verb) - to be in a hurry",
+        "note": null
+      },
+      {
+        "raw": "限る【かぎ・る】(u-verb) - to limit",
+        "note": null
+      },
+      {
+        "raw": "蹴る【け・る】(u-verb) - to kick",
+        "note": null
+      },
+      {
+        "raw": "滑る【すべ・る】(u-verb) - to be slippery",
+        "note": null
+      },
+      {
+        "raw": "握る【にぎ・る】(u-verb) - to grasp",
+        "note": null
+      },
+      {
+        "raw": "練る【ね・る】(u-verb) - to knead",
+        "note": null
+      },
+      {
+        "raw": "参る【まい・る】(u-verb) - to go; to come",
+        "note": null
+      },
+      {
+        "raw": "交じる【まじ・る】(u-verb) - to mingle",
+        "note": null
+      },
+      {
+        "raw": "嘲る【あざけ・る】(u-verb) - to ridicule",
+        "note": null
+      },
+      {
+        "raw": "覆る【くつがえ・る】(u-verb) - to overturn",
+        "note": null
+      },
+      {
+        "raw": "遮る【さえぎ・る】(u-verb) - to interrupt",
+        "note": null
+      },
+      {
+        "raw": "罵る【ののし・る】(u-verb) - to abuse verbally",
+        "note": null
+      },
+      {
+        "raw": "捻る【ひね・る】(u-verb) - to twist",
+        "note": null
+      },
+      {
+        "raw": "翻る【ひるが・える】(u-verb) - to turn over; to wave",
+        "note": null
+      }
+    ],
+    "examples": [],
+    "note": null,
+    "prose": "23. 滅入る【めい・る】(u-verb) - to feel depressed\n\n 24. 蘇る【よみがえ・る】(u-verb) - to be resurrected\n\nBelow is a list of u-verbs with a preceding vowel sound of /i/ or /e/ (\"iru\" or \"eru\" sound endings). The list\nis not comprehensive but it does include many of the more common verbs categorized roughly into three\nlevels.\n\n                                iru/eru u-verbs grouped (roughly) by level\n                                  Basic     Intermediate     Advanced\n                                   要る            焦る             嘲る\n                                   帰る            限る             覆る\n                                   切る            蹴る             遮る\n                                しゃべる             滑る             罵る\n                                   知る            握る             捻る\n                                   入る            練る             翻る\n                                   走る            参る            滅入る\n                                   減る           交じる             蘇る",
+    "pattern": null,
+    "meaning": "Appendix: list of u-verbs that look like ru-verbs (end in いる/える sounds but conjugate as u-verbs) — must be memorized individually.",
+    "formality": null
+  },
+  {
+    "section": "3.6",
+    "title": "Negative Verbs",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "Now that we've seen how to declare things and perform actions with verbs, we want to be able to say the\nnegative. In other words, we want to say that such-and-such action was not performed. This is done by\nconjugating the verb to the negative form just like the state-of-being for nouns and adjectives. However,\nthe rules are a tad more complicated.",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "3.6.1",
+    "title": "Conjugating verbs into the negative",
+    "vocab": [
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "いる (ru-verb) - to exist (animate)",
+        "note": null
+      },
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "買う【か・う】(u-verb) - to buy",
+        "note": null
+      },
+      {
+        "raw": "待つ【ま・つ】(u-verb) - to wait",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "来る【く・る】(exception) - to come",
+        "note": null
+      },
+      {
+        "raw": "見る【み・る】(ru-verb) - to see",
+        "note": null
+      }
+    ],
+    "examples": [],
+    "note": null,
+    "prose": "9. 寝る【ね・る】(ru-verb) - to sleep\n\n 10. 起きる【お・きる】(ru-verb) - to wake; to occur\n\n 11. 考える【かんが・える】(ru-verb) - to think\n\n 12. 教える【おし・える】(ru-verb) - to teach; to inform\n\n 13. 出る【で・る】(ru-verb) - to come out\n\n 14. 着る【き・る】(ru-verb) - to wear\n\n 15. 話す【はな・す】(u-verb) - to speak\n\n 16. 聞く【き・く】(u-verb) - to ask; to listen\n\n 17. 泳ぐ【およ・ぐ】(u-verb) - to swim\n\n 18. 遊ぶ【あそ・ぶ】(u-verb) - to play\n\n 19. 飲む【の・む】(u-verb) - to drink\n\n 20. 帰る【かえ・る】(u-verb) - to go home\n\n 21. 死ぬ【し・ぬ】(u-verb) - to die\n\n 22. お金【お・かね】- money\n\n 23. 私【わたし】- me, myself, I\n\n 24. 猫【ねこ】- cat\n\nWe will now make use of the verb classifications we learned in the last section to define the rules for\nconjugation. But before we get into that, we need to cover one very important exception to the negative\nconjugation rules: 「ある」.\n\n    • ある (u-verb) - to exist (inanimate)\n\n    • いる (ru-verb) - to exist (animate)\n\n「ある」 is an u-verb used to express existence of inanimate objects. The equivalent verb for animate\nobjects (such as people or animals) is 「いる」, which is a normal ru-verb. For example, if you wanted\nto say that a chair is in the room, you would use the verb 「ある」, but if you wanted to say that a person\nis in the room, you must use the verb 「いる」 instead. These two verbs 「ある」 and 「いる」 are\nquite different from all other verbs because they describe existence and are not actual actions. You also\nneed to be careful to choose the correct one based on animate or inanimate objects.\n\nAnyway, the reason I bring it up here is because the negative of 「ある」 is 「ない」 (meaning that\nsomething does not exist). The conjugation rules for all other verbs are listed below as well as a list of\nexample verbs and their negative forms.\n\n＊ = exceptions particular to this conjugation\n\n  Conjugation rules for negative verbs\n\n      • For ru-verbs: Drop the 「る」 and attach 「ない」\n        Example: 食べ る + ない = 食べない\n\n      • ＊ For u-verbs that end in 「う」: Replace 「う」 with 「わ」 and attach 「ない」\n        Example: 買 う + わ + ない = 買わない\n\n      • For all other u-verbs: Replace the u-vowel sound with the a-vowel equivalent and attach 「な\n        い」                                         .\n        Example: 待 つ + た = 待たない\n\n      • Exceptions:\n\n          1. する → しない\n          2. くる → こない\n          3. ＊ある → ない\n\n                            Negative form conjugation examples\n                      ru-verb                u-verb            exception\n                    見る → 見ない            話す → 話さない            する → しない\n                   食べる → 食べない           聞く → 聞かない            くる → こない\n                    寝る → 寝ない            泳ぐ → 泳がない            ＊ある → ない\n                   起きる → 起きない           遊ぶ → 遊ばない\n                   考える → 考えない           待つ → 待たない\n                   教える → 教えない           飲む → 飲まない\n                    出る → 出ない           ＊買う → 買わない\n                    着る → 着ない            帰る → 帰らない\n                    いる → いない            死ぬ → 死なない\n\nHere are the example sentences from the last section conjugated to the negative form.\n\n  1. アリスは食べない。\n     As for Alice, does not eat.\n\n  2. ジムが遊ばない。\n     Jim is the one that does not play.\n\n  3. ボブもしない。\n     Bob also does not do.\n\n  4. お金がない。\n     There is no money. (lit: Money is the thing that does not exist.)\n\n   5. 私は買わない。\n      As for me, not buy.\n\n   6. 猫はいない。\n      There is no cat. (lit: As for cat, does not exist.)",
+    "pattern": "ru-verb: drop る + ない; u-verb (う-ending): う→わ+ない; other u-verb: u-vowel→a-vowel+ない; する→しない; くる→こない; ある→ない",
+    "meaning": "Negative non-past verb form: 'does not X'.",
+    "formality": "plain"
+  },
+  {
+    "section": "3.7",
+    "title": "Past Tense",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "We will finish defining all the basic properties of verbs by learning how to express the past and past-\nnegative tense of actions. I will warn you in advance that the conjugation rules in this section will be the\nmost complex rules you will learn in all of Japanese. On the one hand, once you have this section nailed,\nall other rules of conjugation will seem simple. On the other hand, you might need to refer back to this\nsection many times before you finally get all the rules. You will probably need a great deal of practice\nuntil you can become familiar with all the different conjugations.",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "3.7.1",
+    "title": "Past tense for ru-verbs",
+    "vocab": [
+      {
+        "raw": "出る【で・る】(ru-verb) - to come out",
+        "note": null
+      },
+      {
+        "raw": "捨てる【す・てる】(ru-verb) - to throw away",
+        "note": null
+      },
+      {
+        "raw": "ご飯【ご・はん】- rice; meal",
+        "note": null
+      },
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "映画【えい・が】- movie",
+        "note": null
+      },
+      {
+        "raw": "全部【ぜん・ぶ】- everything",
+        "note": null
+      },
+      {
+        "raw": "見る【み・る】(ru-verb) - to see",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "出る → 出た",
+        "en": null
+      },
+      {
+        "jp": "捨てる → 捨てた",
+        "en": null
+      }
+    ],
+    "note": null,
+    "prose": "We will start off with the easy ru-verb category. To change a ru-verb from the dictionary form into the past\ntense, you simply drop the 「る」 and add 「た」.\n\n  To change ru-verbs into the past tense\n\n        Drop the 「る」 part of the ru-verb and add 「た」\n\nExamples\n\n   1. ご飯は、食べた。\n      As for meal, ate.\n\n   2. 映画は、全部見た。\n      As for movie, saw them all.",
+    "pattern": "ru-verb: drop る + た",
+    "meaning": "Past tense for ru-verbs: 'did X'.",
+    "formality": "plain"
+  },
+  {
+    "section": "3.7.2",
+    "title": "Past tense for u-verbs",
+    "vocab": [
+      {
+        "raw": "話す【はな・す】(u-verb) - to speak",
+        "note": null
+      },
+      {
+        "raw": "書く【か・く】(u-verb) - to write",
+        "note": null
+      },
+      {
+        "raw": "泳ぐ【およ・ぐ】(u-verb) - to swim",
+        "note": null
+      },
+      {
+        "raw": "飲む【の・む】(u-verb) - to drink",
+        "note": null
+      },
+      {
+        "raw": "遊ぶ【あそ・ぶ】(u-verb) - to play",
+        "note": null
+      },
+      {
+        "raw": "死ぬ【し・ぬ】(u-verb) - to die",
+        "note": null
+      },
+      {
+        "raw": "切る【き・る】(u-verb) - to cut",
+        "note": null
+      },
+      {
+        "raw": "買う【か・う】(u-verb) - to buy",
+        "note": null
+      },
+      {
+        "raw": "持つ【も・つ】(u-verb) - to hold",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "来る【く・る】(exception) - to come",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      },
+      {
+        "raw": "今日【きょう】- today",
+        "note": null
+      },
+      {
+        "raw": "走る【はし・る】(u-verb) - to run",
+        "note": null
+      },
+      {
+        "raw": "友達【とも・だち】- friend",
+        "note": null
+      },
+      {
+        "raw": "私【わたし】- me, myself, I",
+        "note": null
+      },
+      {
+        "raw": "勉強【べん・きょう】- study",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "今日は、走った。",
+        "en": "As for today, ran."
+      },
+      {
+        "jp": "友達が来た。",
+        "en": "Friend is the one that came."
+      },
+      {
+        "jp": "私も遊んだ。",
+        "en": "I also played."
+      },
+      {
+        "jp": "勉強は、した。",
+        "en": "About study, did it."
+      }
+    ],
+    "note": null,
+    "prose": "Changing a u-verb from dictionary form to the past tense is difficult because we must break up u-verbs\ninto four additional categories. These four categories depend on the last character of the verb. The table\nbelow illustrates the different sub-categories. In addition, there is one exception to the rules, which is the\nverb 「行く」. I've bundled it with the regular exception verbs 「する」 and 「来る」 even though 「行\nく」 is a regular u-verb in all other conjugations.\n\n                 Past tense conjugations for u-verbs            Exceptions\n             Ending Non-Past changes to...          Past     Non-Past    Past\n               す         話す        す → した          話した         する        した\n               く         書く        く → いた          書いた         くる        きた\n               ぐ         泳ぐ        ぐ → いだ          泳いだ         行く      行った*\n               む         飲む        む → んだ          飲んだ\n               ぬ         死ぬ        ぬ → んだ          死んだ\n               ぶ         遊ぶ        ぶ → んだ          遊んだ\n               る         切る         る →った          切った\n               つ         持つ         つ →った          持った\n               う         買う         う →った          買った\n\n* exceptions particular to this conjugation",
+    "pattern": "u-verb euphonic change by ending: す→した, く→いた, ぐ→いだ, む／ぬ／ぶ→んだ, る／つ／う→った; exceptions する→した, くる→きた, 行く→行った",
+    "meaning": "Past tense for u-verbs.",
+    "formality": "plain"
+  },
+  {
+    "section": "3.7.3",
+    "title": "Past-negative tense for all verbs",
+    "vocab": [
+      {
+        "raw": "捨てる【す・てる】(ru-verb) - to throw away",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      },
+      {
+        "raw": "食べる【たべ・る】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "お金【お・かね】- money",
+        "note": null
+      },
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "私【わたし】- me, myself, I",
+        "note": null
+      },
+      {
+        "raw": "買う【か・う】(u-verb) - to buy",
+        "note": null
+      },
+      {
+        "raw": "猫 【ねこ】- cat",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "捨てる → 捨てない → 捨てなかった",
+        "en": null
+      },
+      {
+        "jp": "行く → 行かない → 行かなかった",
+        "en": null
+      }
+    ],
+    "note": null,
+    "prose": "10. いる (ru-verb) - to exist (animate)\n\nThe conjugation rules for the past-negative tense are the same for all verbs. You might have noticed that\nthe negative of just about everything always end in 「ない」. The conjugation rule for the past-negative\ntense of verbs is pretty much the same as all the other negatives that end in 「ない」. You simply take\nthe negative of any verb, remove the 「い」 from the 「ない」 ending, and replace it with 「かった」.\n\n  To change verbs into the past-negative tense\n\n        Change the verb to the negative and replace the 「い」 with 「かった」\n\nExamples\n\n   1. アリスは食べなかった。\n      As for Alice, did not eat.\n\n   2. ジムがしなかった。\n      Jim is the one that did not do.\n\n   3. ボブも行かなかった。\n      Bob also did not go.\n\n   4. お金がなかった。\n      There was no money. (lit: As for money, did not exist.)\n\n   5. 私は買わなかった。\n      As for me, did not buy.\n\n   6. 猫はいなかった。\n      There was no cat. (lit: As for cat, did not exist.)",
+    "pattern": "Verb negative (〜ない) → 〜なかった",
+    "meaning": "Past-negative tense, same rule for all verbs: replace the い of ない with かった.",
+    "formality": "plain"
+  },
+  {
+    "section": "3.8",
+    "title": "Particles used with verbs （を、に、へ、で）",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "In this section, we will learn some new particles essential for using verbs. We will learn how to specify\nthe direct object of a verb and the location where a verb takes place whether it's physical or abstract.",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "3.8.1",
+    "title": "The direct object 「を」 particle",
+    "vocab": [
+      {
+        "raw": "魚【さかな】- fish",
+        "note": null
+      },
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "ジュース - juice",
+        "note": null
+      },
+      {
+        "raw": "飲む【の・む】(u-verb) - to drink",
+        "note": null
+      },
+      {
+        "raw": "街【まち】- town",
+        "note": null
+      },
+      {
+        "raw": "ぶらぶら - wandering; aimlessly",
+        "note": null
+      },
+      {
+        "raw": "歩く【ある・く】(u-verb) - to walk",
+        "note": null
+      },
+      {
+        "raw": "高速【こう・そく】- high-speed",
+        "note": null
+      },
+      {
+        "raw": "道路【どう・ろ】- route",
+        "note": null
+      },
+      {
+        "raw": "走る【はし・る】(u-verb) - to run",
+        "note": null
+      },
+      {
+        "raw": "毎日【まい・にち】- everyday",
+        "note": null
+      },
+      {
+        "raw": "日本語【に・ほん・ご】- Japanese (language)",
+        "note": null
+      },
+      {
+        "raw": "勉強【べん・きょう】- study",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "メールアドレス - email address",
+        "note": null
+      },
+      {
+        "raw": "登録【とう・ろく】- register",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "魚を食べる。",
+        "en": "Eat fish."
+      },
+      {
+        "jp": "ジュースを飲んだ。",
+        "en": "Drank juice."
+      }
+    ],
+    "note": null,
+    "prose": "The first particle we will learn is the object particle because it is a very straightforward particle. The\n「を」 character is attached to the end of a word to signify that that word is the direct object of the verb.\n This character is essentially never used anywhere else. That is why the katakana equivalent 「ヲ」 is\n almost never used since particles are always written in hiragana. The 「を」 character, while technically\n pronounced as /wo/ essentially sounds like /o/ in real speech. Here are some examples of the direct\n object particle in action.\n\nUnlike the direct object we're familiar with in English, places can also be the direct object of motion verbs\nsuch as 「歩く」 and 「走る」 . Since the motion verb is done to the location, the concept of direct\nobject is the same in Japanese. However, as you can see by the next examples, it often translates to\nsomething different in English due to the slight difference of the concept of direct object.\n\n   1. 街をぶらぶら歩く。\n      Aimlessly walk through town. (Lit: Aimlessly walk town)\n\n   2. 高速道路を走る。\n      Run through expressway. (Lit: Run expressway)\n\nWhen you use 「する」 with a noun, the 「を」 particle is optional and you can treat the whole [noun+\nする] as one verb.\n\n   1. 毎日、日本語を勉強する。\n      Study Japanese everyday.\n\n   2. メールアドレスを登録した。\n      Registered email address.",
+    "pattern": "Noun + を + Verb",
+    "meaning": "Direct object particle; also marks a place traversed by a motion verb (歩く、走る).",
+    "formality": "neutral"
+  },
+  {
+    "section": "3.8.2",
+    "title": "The target 「に」 particle",
+    "vocab": [
+      {
+        "raw": "日本【に・ほん】- Japan",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      },
+      {
+        "raw": "家【1) うち; 2) いえ】- 1) one's own home; 2) house",
+        "note": null
+      },
+      {
+        "raw": "帰る【かえ・る】(u-verb) - to go home",
+        "note": null
+      },
+      {
+        "raw": "部屋【へ・や】- room",
+        "note": null
+      },
+      {
+        "raw": "来る【く・る】(exception) - to come",
+        "note": null
+      },
+      {
+        "raw": "アメリカ - America",
+        "note": null
+      },
+      {
+        "raw": "宿題【しゅく・だい】- homework",
+        "note": null
+      },
+      {
+        "raw": "今日【きょう】- today",
+        "note": null
+      },
+      {
+        "raw": "明日【あした】- tomorrow",
+        "note": null
+      },
+      {
+        "raw": "猫【ねこ】- cat",
+        "note": null
+      },
+      {
+        "raw": "いる (ru-verb) - to exist (animate)",
+        "note": null
+      },
+      {
+        "raw": "いす - chair",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "ボブは日本に行った。",
+        "en": "Bob went to Japan."
+      },
+      {
+        "jp": "家に帰らない。",
+        "en": "Not go back home."
+      },
+      {
+        "jp": "部屋にくる。",
+        "en": "Come to room."
+      }
+    ],
+    "note": null,
+    "prose": "14. 台所【だい・どころ】- kitchen\n\n   15. ある (u-verb) - to exist (inanimate)\n\n   16. いい (i-adj) - good\n\n   17. 友達【とも・だち】- friend\n\n   18. 会う【あう】(u-verb) - to meet\n\n   19. 医者【い・しゃ】- doctor\n\n   20. なる (u-verb) - to become\n\n   21. 先週【せん・しゅう】- last week\n\n   22. 図書館【と・しょ・かん】- library\n\n   23. 来年【らい・ねん】- next year\n\n The 「に」 particle can specify a target of a verb. This is different from the 「を」 particle in which the\n verb does something to the direct object. With the 「に」 particle, the verb does something toward the\n word associated with the 「に」 particle. For example, the target of any motion verb is specified by the\n「に」 particle.\n\n As you can see in the last example, the target particle always targets \"to\" rather than \"from\". If you wanted\n to say, \"come from\" for example, you would need to use 「から」, which means \"from\". If you used 「に」\n , it would instead mean \"come to\". 「から」 is also often paired with 「まで」, which means \"up to\".\n\n    1. アリスは、アメリカからきた。\n       Alice came from America.\n\n    2. 宿題を今日から明日までする。\n       Will do homework from today to tomorrow.\n\n The idea of a target in Japanese is very general and is not restricted to motion verbs. For example, the\n location of an object is defined as the target of the verb for existence (ある and いる). Time is also a\n common target. Here are some examples of non-motion verbs and their targets\n\n   1. 猫は部屋にいる。\n      Cat is in room.\n\n   2. いすが台所にあった。\n      Chair was in the kitchen.\n\n   3. いい友達に会った。\n      Met good friend.\n\n   4. ジムは医者になる。\n      Jim will become doctor.\n\n   5. 先週に図書館に行った。\n      Went to library last week.\n\nNote: Don't forget to use 「ある」 for inanimate objects such as the chair and 「いる」 for animate\nobjects such as the cat.\n\nWhile the 「に」 particle is not always required to indicate time, there is a slight difference in meaning\nbetween using the target particle and not using anything at all. In the following examples, the target\nparticle makes the date a specific target emphasizing that the friend will go to Japan at that time. Without\nthe particle, there is no special emphasis.\n\n   1. 友達は、来年、日本に行く。\n      Next year, friend go to Japan.\n\n   2. 友達は、来年に日本に行く。\n      Friend go to Japan next year.",
+    "pattern": "Noun + に + Verb",
+    "meaning": "Target particle: marks the destination/target/time of a verb (motion, existence, change of state). Fixed destination, contrast へ.",
+    "formality": "neutral"
+  },
+  {
+    "section": "3.8.3",
+    "title": "The directional 「へ」 particle",
+    "vocab": [
+      {
+        "raw": "日本【に・ほん】- Japan",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      },
+      {
+        "raw": "家【1) うち; 2) いえ】- 1) one's own home; 2) house",
+        "note": null
+      },
+      {
+        "raw": "帰る【かえ・る】(u-verb) - to go home",
+        "note": null
+      },
+      {
+        "raw": "部屋【へ・や】- room",
+        "note": null
+      },
+      {
+        "raw": "来る【く・る】(exception) - to come",
+        "note": null
+      },
+      {
+        "raw": "医者【い・しゃ】- doctor",
+        "note": null
+      },
+      {
+        "raw": "なる (u-verb) - to become",
+        "note": null
+      },
+      {
+        "raw": "勝ち【か・ち】- victory",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "ボブは日本へ行った。",
+        "en": "Bob headed towards Japan."
+      },
+      {
+        "jp": "家へ帰らない。",
+        "en": "Not go home toward house."
+      },
+      {
+        "jp": "部屋へくる。",
+        "en": "Come towards room."
+      }
+    ],
+    "note": null,
+    "prose": "10. 向かう【むか・う】(u-verb) - to face; to go towards\n\nWhile 「へ」 is normally pronounced /he/, when it is being used as a particle, it is always pronounced\n/e/ (え). The primary difference between the 「に」 and 「へ」 particle is that 「に」 goes to a target\nas the final, intended destination (both physical or abstract). The 「へ」 particle, on the other hand, is\nused to express the fact that one is setting out towards the direction of the target. As a result, it is only\nused with directional motion verbs. It also does not guarantee whether the target is the final intended\ndestination, only that one is heading towards that direction. In other words, the 「に」 particle sticks to\nthe destination while the 「へ」 particle is fuzzy about where one is ultimately headed. For example, if\nwe choose to replace 「に」 with 「へ」 in the first three examples of the previous section, the nuance\nchanges slightly.\n\nNote that we cannot use the 「へ」 particle with verbs that have no physical direction. For example, the\nfollowing is incorrect.\n\n    • 医者へなる。\n      (Grammatically incorrect version of 「医者になる」.)\n\nThis does not mean to say that 「へ」 cannot set out towards an abstract concept. In fact, because of\nthe fuzzy directional meaning of this particle, the 「へ」 particle can also be used to talk about setting\nout towards certain future goals or expectations.\n\n    • 勝ちへ向かう。\n      Go towards victory.",
+    "pattern": "Noun + へ + motion Verb",
+    "meaning": "Directional particle: marks the direction one is heading toward; fuzzier than に, only used with directional motion verbs.",
+    "formality": "neutral"
+  },
+  {
+    "section": "3.8.4",
+    "title": "The contextual 「で」 particle",
+    "vocab": [
+      {
+        "raw": "映画館【えい・が・かん】- movie theatre",
+        "note": null
+      },
+      {
+        "raw": "見る【み・る】(ru-verb) - to see",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "映画館で見た。",
+        "en": "Saw at movie theater."
+      },
+      {
+        "jp": "バスで帰る。",
+        "en": "Go home by bus."
+      },
+      {
+        "jp": "レストランで昼ご飯を食べた。",
+        "en": "Ate lunch at restaurant."
+      }
+    ],
+    "note": null,
+    "prose": "3. バス - bus\n\n   4. 帰る【かえ・る】(u-verb) - to go home\n\n   5. レストラン - restaurant\n\n   6. 昼ご飯【ひる・ご・はん】- lunch\n\n   7. 食べる【た・べる】(ru-verb) - to eat\n\n   8. 何【なに／なん】- what\n\n   9. 暇【ひま】- free         (as in not busy)\n\nThe 「で」 particle will allow us to specify the context in which the action is performed. For example, if a\nperson ate a fish, where did he eat it? If a person went to school, by what means did she go? With what\nwill you eat the soup? All of these questions can be answered with the 「で」 particle. Here are some\nexamples.\n\nIt may help to think of 「で」 as meaning \"by way of\". This way, the same meaning will kind of translate\ninto what the sentence means. The examples will then read: \"Saw by way of movie theater\", \"Go home\nby way of bus\", and \"Ate lunch by way of restaurant.\"\n\nUsing 「で」 with 「何」\n\nThe word for \"what\" (何) is quite annoying because while it's usually read as 「なに」, sometimes it is\nread as 「なん」 depending on how it's used. And since it's always written in Kanji, you can't tell which\nit is. I would suggest sticking with 「なに」 until someone corrects you for when it should be 「なん」.\nWith the 「で」 particle, it is read as 「なに」 as well. (Hold the mouse cursor over the word to check\nthe reading.)\n\n   1. 何できた？\n      Came by the way of what?\n\n   2. バスできた。\n      Came by the way of bus.\n\nHere's the confusing part. There is a colloquial version of the word \"why\" that is used much more often\nthan the less colloquial version 「どうして」 or the more forceful 「なぜ」. It is also written as 「何で」\nbut it is read as 「なんで」 . This is a completely separate word and has nothing to do with the 「で」\nparticle.\n\n  1. 何できた？\n     Why did you come?\n\n  2. 暇だから。\n     Because I am free (as in have nothing to do).\n\nThe 「から」 here meaning \"because\" is different from the 「から」 we just learned and will be covered\nlater in the compound sentence section. Basically the point is that the two sentences, while written the\nsame way, are read differently and mean completely different things. Don't worry. This causes less\nconfusion than you think because 95% of the time, the latter is used rather than the former. And even\nwhen 「なにで」 is intended, the context will leave no mistake on which one is being used. Even in this\nshort example snippet, you can tell which it is by looking at the answer to the question.",
+    "pattern": "Noun + で + Verb",
+    "meaning": "Contextual particle: marks the means/context/location of an action ('by way of').",
+    "formality": "neutral"
+  },
+  {
+    "section": "3.8.5",
+    "title": "When location is the topic",
+    "vocab": [
+      {
+        "raw": "学校【がっ・こう】- school",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      },
+      {
+        "raw": "図書館【と・しょ・かん】- library",
+        "note": null
+      },
+      {
+        "raw": "どこ - where",
+        "note": null
+      },
+      {
+        "raw": "イタリア - Italy",
+        "note": null
+      },
+      {
+        "raw": "レストラン - restaurant",
+        "note": null
+      },
+      {
+        "raw": "どう - how",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "ボブ：学校に行った？\nアリス：行かなかった。\nボブ：図書館には？\nアリス：図書館にも行かなかった。",
+        "en": "Bob: (Did you) go to school?\nAlice: Didn't go.\nBob: What about library?\nAlice: Also didn't go to library."
+      },
+      {
+        "jp": "ボブ：どこで食べる？\nアリス：イタリアレストランではどう？",
+        "en": "Bob: Eat where?\nAlice: How about Italian restaurant?"
+      }
+    ],
+    "note": null,
+    "prose": "There are times when the location of an action is also the topic of a sentence. You can attach the topic\nparticle (「は」 and 「も」) to the three particles that indicate location (「に」、「へ」、「で」) when\nthe location is the topic. We'll see how location might become the topic in the following examples.\n\nIn this example, Bob brings up a new topic (library) and so the location becomes the topic. The sentence\nis actually an abbreviated version of 「図書館には行った？」 which you can ascertain from the context.\n\nBob asks, \"Where shall we eat?\" and Alice suggests an Italian restaurant. A sentence like, \"How about...\"\nusually brings up a new topic because the person is suggesting something new. In this case, the location\n(restaurant) is being suggested so it becomes the topic.",
+    "pattern": "Location + に／へ／で + は／も",
+    "meaning": "Topic particle attaches to a location particle when the location itself becomes the topic.",
+    "formality": "neutral"
+  },
+  {
+    "section": "3.8.6",
+    "title": "When direct object is the topic",
+    "vocab": [
+      {
+        "raw": "日本語【に・ほん・ご】- Japanese (language)",
+        "note": null
+      },
+      {
+        "raw": "習う【なら・う】(u-verb) - to learn",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "日本語を習う。",
+        "en": "Learn Japanese."
+      },
+      {
+        "jp": "日本語は、習う。",
+        "en": "About Japanese, (will) learn it."
+      }
+    ],
+    "note": null,
+    "prose": "The direct object particle is different from particles related to location in that you cannot use any other\nparticles at the same time. For example, going by the previous section, you might have guessed that you\ncan say 「をは」 to express a direct object that is also the topic but this is not the case. A topic can be\na direct object without using the 「を」 particle. In fact, putting the 「を」 particle in will make it wrong.\n\nPlease take care to not make this mistake.\n\n    • 日本語をは、習う。\n      (This is incorrect.)",
+    "pattern": "Noun + は (を dropped)",
+    "meaning": "Direct object as topic: を cannot combine with は (no をは); the を is simply dropped.",
+    "formality": "neutral"
+  },
+  {
+    "section": "3.9",
+    "title": "Transitive and Intransitive Verbs",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "In Japanese, sometimes there are two types of the same verb often referred to as transitive and intran-\nsitive verbs. The difference between the two is that one verb is an action done by an active agent while\nthe other is something that occurs without a direct agent. In English, this is sometimes expressed with\nthe same verb, such as: \"The ball dropped\" vs \"I dropped the ball\" but in Japanese it becomes 「ボー\nルが落ちた」 vs 「ボールを落とした」. Sometimes, the verbs changes when translated into English\nsuch as \"To put it in the box\" (箱に入れる) vs \"To enter the box\" (箱に入る) but this is only from the\ndifferences in the languages. If you think in Japanese, intransitive and transitive verbs have the same\nmeaning except that one indicates that someone had a direct hand in the action (direct object) while the\nother does not. While knowing the terminology is not important, it is important to know which is which in\norder to use the correct particle for the correct verb.\n\nSince the basic meaning and the kanji is the same, you can learn two verbs for the price of just one kanji!\nLet's look at a sample list of intransitive and transitive verbs.\n\n                                      Transitive and Intransitive Verbs\n                             Transitive                   Intransitive\n                               落とす                   to drop 落ちる to fall\n                                出す        to take out 出る to come out; to leave\n                               入れる                  to insert 入る to enter\n                               開ける               to open 開く to be opened\n                               閉める              to close 閉まる to be closed\n                               つける             to attach つく to be attached\n                                消す             to erase 消える to disappear\n                                抜く           to extract 抜ける to be extracted",
+    "pattern": "Transitive verb (+を) ⟷ Intransitive verb (+が/は)",
+    "meaning": "Paired verbs sharing a kanji: transitive = action by a direct agent (落とす 'to drop'), intransitive = occurs without one (落ちる 'to fall').",
+    "formality": null
+  },
+  {
+    "section": "3.9.1",
+    "title": "Pay attention to particles!",
+    "vocab": [],
+    "examples": [
+      {
+        "jp": "私が電気をつけた。",
+        "en": "I am the one that turned on the lights."
+      },
+      {
+        "jp": "電気がついた。",
+        "en": "The lights turned on."
+      },
+      {
+        "jp": "電気を消す。",
+        "en": "Turn off the lights."
+      },
+      {
+        "jp": "電気が消える。",
+        "en": "Lights turn off."
+      },
+      {
+        "jp": "誰が窓を開けた？",
+        "en": "Who opened the window?"
+      },
+      {
+        "jp": "窓がどうして開いた？",
+        "en": "Why has the window opened?"
+      }
+    ],
+    "note": null,
+    "prose": "The important lesson to take away here is to learn how to use the correct particle for the correct type of\nverb. It might be difficult at first to grasp which is which when learning new verbs or whether there even\nis a transitive/intransitive distinction. If you're not sure, you can always check whether a verb is transitive\nor intransitive by using an online dictionary such as jisho.org\n\nThe important thing to remember is that intransitive verbs cannot have a direct object because there is\nno direct acting agent. The following sentences are grammatically incorrect.\n\n   1. 電気をついた。\n      (「を」 should be replaced with 「が」 or 「は」)\n   2. 電気を消える。\n      (「を」 should be replaced with 「が」 or 「は」)\n   3. どうして窓を開いた？\n      (「を」 should be replaced with 「が」 or 「は」)\n\nThe only time you can use the 「を」 particle for intransitive verbs is when a location is the direct object\nof a motion verb as briefly described in the previous section.\n\n   1. 部屋を出た。\n      I left room.",
+    "pattern": "Intransitive verb + が／は (never を)",
+    "meaning": "Must use the particle matching the verb's transitivity; を with an intransitive verb is ungrammatical (except for traversed locations).",
+    "formality": null
+  },
+  {
+    "section": "3.10",
+    "title": "Relative Clauses and Sentence Order",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "3.10.1",
+    "title": "Treating verbs and state-of-being like adjectives",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "Have you noticed how, many forms of verbs and the state-of-being conjugate in a similar manner to i-\nadjectives? Well, that is because, in a sense, they are adjectives. For example, consider the sentence:\n\"The person who did not eat went to bank.\" The \"did not eat\" describes the person and in Japanese, you\ncan directly modify the noun 'person' with the clause 'did not eat' just like a regular adjective. This very\nsimple realization will allow us to modify a noun with any arbitrary verb phrase!",
+    "pattern": null,
+    "meaning": "Intro concept: conjugated verb/state-of-being clauses act like adjectives and can directly modify a noun.",
+    "formality": null
+  },
+  {
+    "section": "3.10.2",
+    "title": "Using state-of-being clauses as adjectives",
+    "vocab": [
+      {
+        "raw": "国際【こく・さい】- international",
+        "note": null
+      },
+      {
+        "raw": "教育【きょう・いく】- education",
+        "note": null
+      },
+      {
+        "raw": "センター- center",
+        "note": null
+      },
+      {
+        "raw": "登場【とう・じょう】- entry (on stage)",
+        "note": null
+      },
+      {
+        "raw": "人物【じん・ぶつ】- character",
+        "note": null
+      },
+      {
+        "raw": "立入【たち・いり】- entering",
+        "note": null
+      },
+      {
+        "raw": "禁止【きん・し】- prohibition, ban",
+        "note": null
+      },
+      {
+        "raw": "学生【がく・せい】- student",
+        "note": null
+      },
+      {
+        "raw": "人【ひと】- person",
+        "note": null
+      },
+      {
+        "raw": "学校【がっ・こう】- school",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      },
+      {
+        "raw": "子供【こ・ども】- child",
+        "note": null
+      },
+      {
+        "raw": "立派【りっ・ぱ】(na-adj) - fine, elegant",
+        "note": null
+      },
+      {
+        "raw": "大人【おとな】- adult",
+        "note": null
+      },
+      {
+        "raw": "なる (u-verb) - to become",
+        "note": null
+      },
+      {
+        "raw": "友達【とも・だち】- friend",
+        "note": null
+      },
+      {
+        "raw": "いい (i-adj) - good",
+        "note": null
+      },
+      {
+        "raw": "先週【せん・しゅう】- last week",
+        "note": null
+      },
+      {
+        "raw": "医者【い・しゃ】- doctor",
+        "note": null
+      },
+      {
+        "raw": "仕事【し・ごと】- job",
+        "note": null
+      },
+      {
+        "raw": "辞める【や・める】(ru-verb) - to quit",
+        "note": null
+      }
+    ],
+    "examples": [],
+    "note": "You cannot use 「だ」 to directly modify a noun .with a noun like you can with 「だった」、「じゃ\n  ない」、and 「じゃなかった」.",
+    "prose": "The negative, past, and negative past conjugations of verbs can be used just like adjectives to directly\nmodify nouns. However, we cannot do this with the plain non-past state-of-being using 「だ」 . (I told\nyou this was a pain in the butt.) The language has particles for this purpose, which will be covered in the\nnext section.\n\nYou can, however, have a string of nouns placed together when they're not meant to modify each other.\n\nFor example, in a phrase such as \"International Education Center\" you can see that it is just a string\nof nouns without any grammatical modifications between them. It's not an \"Education Center that is In-\nternational\" or a \"Center for International Education\", etc., it's just \"International Education Center\". In\nJapanese, you can express this as simply 「国際教育センタ」 (or 「センター」 ). You will see this\nchaining of nouns in many combinations. Sometimes a certain combination is so commonly used that it\nhas almost become a separate word and is even listed as a separate entry in some dictionaries. Some\nexamples include: 「登場人物」、 「立入禁止」、or 「通勤手当」. If you have difficulties in figuring\nout where to separate the words, you can paste them into the WWWJDICs Translate Words in Japanese\nText function and it'll parse the words for you (most of the time).\n\nHere are some examples of direct noun modifications with a conjugated noun clause. The noun clause\nhas been highlighted.\n\n   1. 学生じゃない人は、学校に行かない。\n      Person who is not student do not go to school.\n\n   2. 子供だったアリスが立派な大人になった。\n      The Alice that was a child became a fine adult.\n\n   3. 友達じゃなかったアリスは、いい友達になった。\n      Alice who was not a friend, became a good friend.\n\n   4. 先週医者だったボブは、仕事を辞めた。\n      Bob who was a doctor last week quit his job.",
+    "pattern": "Verb/Noun/Adj negative｜past｜past-negative clause + Noun (direct modification; plain non-past だ cannot be used this way)",
+    "meaning": "State-of-being clauses used as adjectives to modify a noun directly.",
+    "formality": null
+  },
+  {
+    "section": "3.10.3",
+    "title": "Using relative verb clauses as adjectives",
+    "vocab": [
+      {
+        "raw": "先週【せん・しゅう】- last week",
+        "note": null
+      },
+      {
+        "raw": "映画【えい・が】- movie",
+        "note": null
+      },
+      {
+        "raw": "見る【み・る】(ru-verb) - to see",
+        "note": null
+      },
+      {
+        "raw": "人【ひと】- person",
+        "note": null
+      },
+      {
+        "raw": "誰【だれ】- who",
+        "note": null
+      },
+      {
+        "raw": "いつも - always",
+        "note": null
+      },
+      {
+        "raw": "勉強【べん・きょう】- study",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "赤い【あか・い】(i-adj) - red",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "先週に映画を見た人は誰？",
+        "en": "Who is person who watched movie last week?"
+      },
+      {
+        "jp": "ボブは、いつも勉強する人だ。",
+        "en": "Bob is a person who always studies."
+      },
+      {
+        "jp": "赤いズボンを買う友達はボブだ。",
+        "en": "Friend who buy red pants is Bob."
+      },
+      {
+        "jp": "晩ご飯を食べなかった人は、映画で見た銀行に行った。",
+        "en": "Person who did not eat dinner went to the bank she saw at movie."
+      }
+    ],
+    "note": null,
+    "prose": "10. ズボン - pants\n\n 11. 買う【か・う】(u-verb) - to buy\n\n 12. 友達【とも・だち】- friend\n\n 13. 晩ご飯【ばん・ご・はん】- dinner\n\n 14. 食べる【た・べる】(ru-verb) - to eat\n\n 15. 銀行【ぎん・こう】- bank\n\nVerbs clauses can also be used just like adjectives to modify nouns. The following examples show us\nhow this will allow us to make quite detailed and complicated sentences. The verb clause is highlighted.",
+    "pattern": "Verb clause (plain form) + Noun",
+    "meaning": "Relative clause: a verb clause directly modifies a noun, like English 'that/which' clauses.",
+    "formality": null
+  },
+  {
+    "section": "3.10.4",
+    "title": "Japanese Sentence Order",
+    "vocab": [
+      {
+        "raw": "私【わたし】- me; myself; I",
+        "note": null
+      },
+      {
+        "raw": "公園【こう・えん】- (public) park",
+        "note": null
+      },
+      {
+        "raw": "お弁当【お・べん・とう】- box lunch",
+        "note": null
+      },
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "学生【がく・せい】- student",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "食べた",
+        "en": null
+      },
+      {
+        "jp": "学生 (だ)                                      .",
+        "en": "• Complete sentences (relative clauses) can be used to modify nouns to make sentences with nested"
+      }
+    ],
+    "note": null,
+    "prose": "Now that we've learned the concept of relative clauses and how they are used as building blocks to make\nsentences, I can go over how Japanese sentence ordering works. There's this myth that keeps floating\naround about Japanese sentence order that continues to plague many hapless beginners to Japanese.\nHere's how it goes.\n\nThe most basic sentence structure in English can be described as consisting of the following elements\nin this specific order: [Subject] [Verb] [Object]. A sentence is not grammatically correct if any of those\nelements are missing or out of order.\n\nJapanese students will tell you that Japanese, on the other hand, while frothing at the mouth, is completely\nbackwards!! Even some Japanese teacher might tell you that the basic Japanese sentence order is\n[Subject] [Object] [Verb]. This is a classic example of trying to fit Japanese into an English-based type\nof thinking. Of course, we all know (right?) that the real order of the fundamental Japanese sentence is:\n[Verb]. Anything else that comes before the verb doesn't have to come in any particular order and nothing\nmore than the verb is required to make a complete sentence. In addition, the verb must always come\nat the end. That's the whole point of even having particles so that they can identify what grammatical\nfunction a word serves no matter where it is in the sentence. In fact, nothing will stop us from making a\nsentence with [Object] [Subject] [Verb] or just [Object] [Verb]. The following sentences are all complete\nand correct because the verb is at the end of the sentence.\n\nGrammatically complete and correctly ordered sentences\n\n   1. 私は公園でお弁当を食べた。\n\n   2. 公園で私はお弁当を食べた。\n\n   3. お弁当を私は公園で食べた。\n\n   4. 弁当を食べた。\n\n   5. 食べた。\n\nSo don't sweat over whether your sentence is in the correct order. Just remember the following rules.\n\n  Japanese sentence order\n\n      • A complete sentence requires a main verb that must come at the end. This also includes the implied\n        state-of-being.",
+    "pattern": "[anything in any order] ... Verb (always sentence-final)",
+    "meaning": "Japanese sentence order is not fixed [Subject][Object][Verb]; only the verb's final position is required, particles mark roles regardless of word order.",
+    "formality": null
+  },
+  {
+    "section": "3.11",
+    "title": "Noun-related Particles （と、や、とか、の）",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "3.11.1",
+    "title": "The last three particles (Not!)",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "We have already gone over very powerful constructs that can express almost anything we want. We will\nsee the 「の」 particle will give us even more power by allowing us to define a generic, abstract noun.\nWe will also learn how to modify nouns directly with nouns. The three particles we will cover can group\nnouns together in different ways.\n\nThis is the last lesson that will be specifically focused on particles but that does not mean that there are\nno more particles to learn. We will learn many more particles along the way but they may not be labeled\nas such. As long as you know what they mean and how to use them, it is not too important to know\nwhether they are particles or not.",
+    "pattern": null,
+    "meaning": "Intro concept: と／や／とか group nouns together in different ways; final lesson focused specifically on particles.",
+    "formality": null
+  },
+  {
+    "section": "3.11.2",
+    "title": "The Inclusive 「と」 particle",
+    "vocab": [
+      {
+        "raw": "ナイフ - knife",
+        "note": null
+      },
+      {
+        "raw": "フォーク - fork",
+        "note": null
+      },
+      {
+        "raw": "ステーキ - steak",
+        "note": null
+      },
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "本【ほん】- book",
+        "note": null
+      },
+      {
+        "raw": "雑誌【ざっ・し】- magazine",
+        "note": null
+      },
+      {
+        "raw": "葉書【はがき】- postcard",
+        "note": null
+      },
+      {
+        "raw": "買う【か・う】(u-verb) - to buy",
+        "note": null
+      },
+      {
+        "raw": "友達【とも・だち】- friend",
+        "note": null
+      },
+      {
+        "raw": "話す【はな・す】(u-verb) - to speak",
+        "note": null
+      },
+      {
+        "raw": "先生【せん・せい】- teacher",
+        "note": null
+      },
+      {
+        "raw": "会う【あ・う】(u-verb) - to meet",
+        "note": null
+      }
+    ],
+    "examples": [],
+    "note": null,
+    "prose": "The「と」particle is similar to the「も」particle in that it contains a meaning of inclusion. It can combine\ntwo or more nouns together to mean \"and\".\n\n   1. ナイフとフォークでステーキを食べた。\n      Ate steak by means of knife and fork.\n\n   2. 本と雑誌と葉書を買った。\n      Bought book, magazine, and post card.\n\nAnother similar use of the 「と」 particle is to show an action that was done together with someone or\nsomething else.\n\n   1. 友達と話した。\n      Talked with friend.\n   2. 先生と会った。\n      Met with teacher.",
+    "pattern": "Noun + と + Noun",
+    "meaning": "Inclusive particle: exhaustive 'and' list, or 'together with' someone/something.",
+    "formality": "neutral"
+  },
+  {
+    "section": "3.11.3",
+    "title": "The Vague Listing 「や」 and 「とか」 particles",
+    "vocab": [
+      {
+        "raw": "飲み物【の・み・もの】- beverage",
+        "note": null
+      },
+      {
+        "raw": "カップ - cup",
+        "note": null
+      },
+      {
+        "raw": "ナプキン - napkin",
+        "note": null
+      },
+      {
+        "raw": "いる (u-verb) - to need",
+        "note": null
+      },
+      {
+        "raw": "靴【くつ】- shoes",
+        "note": null
+      },
+      {
+        "raw": "シャツ - shirt",
+        "note": null
+      },
+      {
+        "raw": "買う【か・う】(u-verb) - to buy",
+        "note": null
+      }
+    ],
+    "examples": [],
+    "note": null,
+    "prose": "The 「や」 particle, just like the 「と」 particle, is used to list one or more nouns except that it is much\nmore vague than the 「と」 particle. It implies that there may be other things that are unlisted and that\nnot all items in the list may apply. In English, you might think of this as an \"and/or, etc.\" type of listing.\n\n   1. 飲み物やカップやナプキンは、いらない？\n      You don't need (things like) drink, cup, or napkin, etc.?\n   2. 靴やシャツを買う。\n      Buy (things like) shoes and shirt, etc...\n\n「とか」 also has the same meaning as 「や」 but is a slightly more colloquial expression.\n\n   1. 飲み物とかカップとかナプキンは、いらない？\n      You don't need (things like) drink, cup, or napkin, etc.?\n   2. 靴とかシャツを買う。\n      Buy (things like) shoes and shirt, etc...",
+    "pattern": "Noun + や／とか + Noun",
+    "meaning": "Vague, non-exhaustive listing: 'and/or, etc.'; とか is the more colloquial variant of や.",
+    "formality": "や neutral; とか colloquial"
+  },
+  {
+    "section": "3.11.4",
+    "title": "The 「の」 particle",
+    "vocab": [
+      {
+        "raw": "本【ほん】- book",
+        "note": null
+      },
+      {
+        "raw": "アメリカ - America",
+        "note": null
+      },
+      {
+        "raw": "大学【だい・がく】- college",
+        "note": null
+      },
+      {
+        "raw": "学生【がく・せい】- student",
+        "note": null
+      },
+      {
+        "raw": "それ - that",
+        "note": null
+      },
+      {
+        "raw": "その - abbreviation of 「それの」",
+        "note": null
+      },
+      {
+        "raw": "シャツ - shirt",
+        "note": null
+      },
+      {
+        "raw": "誰【だれ】- who",
+        "note": null
+      },
+      {
+        "raw": "これ - this",
+        "note": null
+      },
+      {
+        "raw": "この - abbreviation of 「これの」",
+        "note": null
+      },
+      {
+        "raw": "あれ - that (over there)",
+        "note": null
+      },
+      {
+        "raw": "あの - abbreviation of 「あれの」",
+        "note": null
+      },
+      {
+        "raw": "白い【し・ろい】(i-adj) - white",
+        "note": null
+      },
+      {
+        "raw": "かわいい (i-adj) - cute",
+        "note": null
+      },
+      {
+        "raw": "授業【じゅ・ぎょう】- class",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      },
+      {
+        "raw": "忘れる【わす・れる】(ru-verb) - to forget",
+        "note": null
+      },
+      {
+        "raw": "こと - event, matter",
+        "note": null
+      },
+      {
+        "raw": "毎日【まい・にち】- every day",
+        "note": null
+      },
+      {
+        "raw": "勉強【べん・きょう】- study",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "大変【たい・へん】(na-adj) - tough, hard time",
+        "note": null
+      },
+      {
+        "raw": "同じ【おな・じ】- same",
+        "note": null
+      },
+      {
+        "raw": "物【もの】- object",
+        "note": null
+      },
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "面白い【おも・し・ろい】(i-adj) - interesting",
+        "note": null
+      },
+      {
+        "raw": "静か【しず・か】(na-adj) - quiet",
+        "note": null
+      },
+      {
+        "raw": "部屋【へ・や】- room",
+        "note": null
+      }
+    ],
+    "examples": [],
+    "note": null,
+    "prose": "29. 人【ひと】- person\n\n   30. 学校【がっ・こう】- school\n\n The「の」 particle has many uses and it is a very powerful particle. It is introduced here because like the\n「と」 and 「や」 particle, it can be used to connect one or more nouns. Let's look at a few examples.\n\n    1. ボブの本。\n       Book of Bob.\n\n    2. 本のボブ。\n       Bob of book.\n\n The first sentence essentially means, \"Bob's book.\" (not a lost bible chapter). The second sentence\n means, \"Book's Bob\" which is probably a mistake. I've translated the first example as \"book of Bob\"\n because the 「の」 particle doesn't always imply possession as the next example shows.\n\n    1. ボブは、アメリカの大学の学生だ。\n       Bob is student of college of America.\n\n In normal English, this would translate to, \"Bob is a student of an American college.\" The order of modifi-\n cation is backwards so Bob is a student of a college that is American. 「学生の大学のアメリカ」 means\n \"America of college of student\" which is probably an error and makes little sense. (America of student's\n college?)\n\n The noun that is being modified can be omitted if the context clearly indicates what is being omitted. The\n following highlighted redundant words can be omitted.\n\n    1. そのシャツは誰のシャツ？\n       Whose shirt is that shirt?\n\n    2. ボブのシャツだ。\n       It is shirt of Bob.\n\n to become:\n\n    1. そのシャツは誰の？\n       Whose shirt is that?\n\n    2. ボブのだ。\n       It is of Bob.\n\n (「その」 is an abbreviation of 「それ + の」 so it directly modifies the noun because the 「の」 particle\n is intrinsically attached. Other words include 「この」 from 「これの」 and 「あの」 from 「あれの」.)\n\n The 「の」 particle in this usage essentially replaces the noun and takes over the role as a noun itself.\n We can essentially treat adjectives and verbs just like nouns by adding the 「の」 particle to it. The\n particle then becomes a generic noun, which we can treat just like a regular noun.\n\n    1. 白いのは、かわいい。\n       Thing that is white is cute.\n\n    2. 授業に行くのを忘れた。\n       Forgot the event of going to class.\n\n Now we can use the direct object, topic, and identifier particle with verbs and adjectives. We don't nec-\n essarily have to use the 「の」 particle here. We can use the noun 「物」, which is a generic object or\n「こと」 for a generic event. For example, we can also say:\n\n    1. 白い物は、かわいい。\n       Thing that is white is cute.\n\n    2. 授業に行くことを忘れた。\n       Forgot the thing of going to class.\n\n However, the 「の」 particle is very useful in that you don't have to specify a particular noun. In the next\n examples, the 「の」 particle is not replacing any particular noun, it just allows us to modify verb and\n adjective clauses like noun clauses. The relative clauses are highlighted.\n\n    1. 毎日勉強するのは大変。\n       The thing of studying every day is tough.\n\n    2. 毎日同じ物を食べるのは、面白くない。\n       It's not interesting to eat same thing every day.\n\n Even when substituting「の」for a noun, you still need the「な」to modify the noun when a na-adjective\n is being used.\n\n     • 静かな部屋が、アリスの部屋だ。\n       Quiet room is room of Alice.\n\n becomes:\n\n     • 静かなのが、アリスの部屋だ。\n       Quiet one is room of Alice.\n\n*Warning: This may make things seem like you can replace any arbitrary nouns with 「の」 but this is\nnot so. It is important to realize that the sentence must be about the clause and not the noun that was\nreplaced. For example, in the last section we had the sentence, 「学生じゃない人は、 学校に行かな\nい」. You may think that you can just replace 「人」 with 「の」 to produce 「学生じゃないのは、学\n校に行かない」 . But in fact, this makes no sense because the sentence is now about the clause \"Is\nnot student\". The sentence becomes, \"The thing of not being student does not go to school\" which is\ncomplete gibberish because not being a student is a state and it doesn't make sense for a state to go\nanywhere much less school.",
+    "pattern": "Noun + の + Noun",
+    "meaning": "Possession/modification ('Bob's book'); also nominalizer that lets verb/adjective clauses stand in for an omitted noun.",
+    "formality": "neutral"
+  },
+  {
+    "section": "3.11.5",
+    "title": "The 「の」 particle as explanation",
+    "vocab": [
+      {
+        "raw": "今【いま】- now",
+        "note": null
+      },
+      {
+        "raw": "忙しい【いそが・しい】(i-adj) - busy",
+        "note": null
+      },
+      {
+        "raw": "学生【がく・せい】- student",
+        "note": null
+      },
+      {
+        "raw": "飲む【のむ】- to drink",
+        "note": null
+      },
+      {
+        "raw": "どこ - where",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      },
+      {
+        "raw": "授業【じゅ・ぎょう】- class",
+        "note": null
+      },
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "ううん - casual word for \"no\" (nah, uh-uh)",
+        "note": null
+      },
+      {
+        "raw": "その - that (abbr. of それの)",
+        "note": null
+      },
+      {
+        "raw": "人【ひと】- person",
+        "note": null
+      },
+      {
+        "raw": "買う【か・う】(u-verb) - to buy",
+        "note": null
+      },
+      {
+        "raw": "先生【せん・せい】- teacher",
+        "note": null
+      },
+      {
+        "raw": "朝ご飯【あさ・ご・はん】- breakfast",
+        "note": null
+      },
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "どうして - why",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "アリス：どこに行くの？\nボブ：授業に行くんだ。",
+        "en": "Alice: Where is it that (you) are going?\nBob: It is that (I) go to class."
+      },
+      {
+        "jp": "アリス：今、授業があるんじゃない？\nボブ：今は、ないんだ。",
+        "en": "Alice: Isn't it that there is class now?\nBob: Now it is that there is no class."
+      },
+      {
+        "jp": "アリス：今、授業がないんじゃない？\nボブ：ううん、ある。",
+        "en": "Alice: Isn't it that there isn't class now?\nBob: No, there is."
+      },
+      {
+        "jp": "アリス：その人が買うんじゃなかったの？\nボブ：ううん、先生が買うんだ。",
+        "en": "Alice: Wasn't it that that person was the one to buy?\nBob: No, it is that teacher is the one to buy."
+      },
+      {
+        "jp": "アリス：朝ご飯を食べるんじゃなかった。\nボブ：どうして？",
+        "en": "Alice: It is that breakfast wasn't to eat.\nBob: Why?"
+      }
+    ],
+    "note": null,
+    "prose": "The 「の」 particle attached at the end of the last clause of a sentence can also convey an explanatory\ntone to your sentence. For example, if someone asked you if you have time, you might respond, \"The\nthing is I'm kind of busy right now.\" The abstract generic noun of \"the thing is...\" can also be expressed\nwith the 「の」 particle. This type of sentence has an embedded meaning that explains the reason(s) for\nsomething else.\n\nThe sentence would be expressed like so:\n\n    • 今は忙しいの。\n      The thing is that (I'm) busy now.\n\nThis sounds very soft and feminine. In fact, adult males will almost always add a declarative「だ」unless\nthey want to sound cute for some reason.\n\n    • 今は忙しいのだ。\n      The thing is that (I'm) busy now.\n\nHowever, since the declarative 「だ」 cannot be used in a question, the same 「の」 in questions do\nnot carry a feminine tone at all and is used by both males and females.\n\n    • 今は忙しいの？\n      Is it that (you) are busy now? (gender-neutral)\n\nTo express state-of-being, when the 「の」 particle is used to convey this explanatory tone, we need to\nadd 「な」 to distinguish it from the 「の」 particle that simply means \"of\".\n\n   1. ジムのだ。\n      It is of Jim. (It is Jim's.)\n\n   2. ジムなのだ。\n      It is Jim (with explanatory tone).\n\nBesides this one case, everything else remains the same as before.\n\nIn actuality, while this type of explanatory tone is used all the time, 「のだ」 is usually substituted by 「ん\nだ」. This is probably due to the fact that 「んだ」 is easier to say than 「のだ」. This grammar can have\nwhat seems like many different meaning because not only can it be used with all forms of adjectives,\nnouns, and verbs it itself can also be conjugated just like the state-of-being. A conjugation chart will\nshow you what this means.\n\nThere's really nothing new here. The first chart is just adding 「んだ」 (or 「なんだ」) to a conjugated\nverb, noun, or adjective. The second chart adds 「んだ」 (or 「なんだ」 ) to a non-conjugated verb,\nnoun, adjective and then conjugates the 「だ」 part of 「んだ」 just like a regular state-of-being for\nnouns and na-adjectives. Just don't forget to attach the 「な」 for nouns as well as na-adjectives.\n\n        「んだ」 attached to different conjugations (Substitute 「の」 or 「のだ」 for 「んだ」)\n                    Noun/Na-Adj                               Verb/I-Adj\n          Plain       学生なんだ                                    飲むんだ\n        Negative   学生じゃないんだ                                  飲まないんだ\n          Past      学生だったんだ                                  飲んだんだ\n        Past-Neg 学生じゃなかったんだ                                飲まなかったんだ\n\n        「んだ」 is conjugated (Substitute 「の」 for 「ん」 and 「の」 or 「のだ」 for 「んだ」)\n                     Noun/Na-Adj                        Verb/I-Adj\n          Plain       学生なんだ                              飲むんだ\n        Negative   学生なんじゃない                           飲むんじゃない\n          Past       学生なんだった                           飲むんだった\n        Past-Neg 学生なんじゃなかった                         飲むんじゃなかった\n\n I would say that the past and past-negative forms for noun/na-adjective in the second chart are almost\n never used (especially with 「の」) but they are presented for completeness.\n\n The crucial difference between using the explanatory 「の」 and not using anything at all is that you\n are telling the listener, \"Look, here's the reason\" as opposed to simply imparting new information. For\n example, if someone asked you, \"Are you busy now?\" you can simply answer, 「今は忙しい」. However,\n if someone asked you, \"How come you can't talk to me?\" since you obviously have some explaining to\n do, you would answer, 「今は忙しいの」 or 「今は忙しいんだ」 . This grammar is indispensable for\n seeking explanations in questions. For instance, if you want to ask, \"Hey, isn't it late?\" you can't just ask,\n「遅くない？」 because that means, \"It's not late?\" You need to indicate that you are seeking explanation\n in the form of 「遅いんじゃない？」.\n\n Let's see some examples of the types of situations where this grammar is used. The examples will\n have literal translation to make it easier to see how the meaning stays the same and carries over into\n what would be very different types of sentences in normal English. A more natural English translation is\n provided as well because the literal translations can get a bit convoluted.\n\n Alice: Where are you going? (Seeking explanation)\n Bob: I'm going to class. (Explanatory)\n\n Alice: Don't you have class now? (Expecting that there is class)\n Bob: No, there is no class now. (Explanatory)\n\nAlice: Don't you not have class now? (Expecting that there is no class)\nBob: No, I do have class.\n\nAlice: Wasn't that person going to buy? (Expecting that the person would buy)\nBob: No, the teacher is going to. (Explanatory)\n\nAlice: Should not have eaten breakfast, you know. (Explaining that breakfast wasn't to be eaten)\nBob: How come?\n\nDon't worry if you are thoroughly confused by now, we will see many more examples along the way. Once\nyou get the sense of how everything works, it's better to forget the English because the double and triple\nnegatives can get quite confusing such as Example 3. However, in Japanese it is a perfectly normal\nexpression, as you will begin to realize once you get accustomed to Japanese.",
+    "pattern": "Clause + の／んだ (んだ is the casual contraction of のだ)",
+    "meaning": "Explanatory tone: 'the thing is...'; conveys that a reason/explanation is being given rather than plain new information.",
+    "formality": "の alone sounds feminine in statements; のだ／んだ neutral/masculine; gender-neutral in questions"
+  },
+  {
+    "section": "3.12",
+    "title": "Adverbs and Sentence-ending particles",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "3.12.1",
+    "title": "Properties of Adverbs",
+    "vocab": [
+      {
+        "raw": "早い【はや・い】(i-adj) - fast; early",
+        "note": null
+      },
+      {
+        "raw": "きれい (na-adj) - pretty; clean",
+        "note": null
+      },
+      {
+        "raw": "朝ご飯【あさ・ご・はん】- breakfast",
+        "note": null
+      },
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "自分【じ・ぶん】- oneself",
+        "note": null
+      },
+      {
+        "raw": "部屋【へ・や】- room",
+        "note": null
+      },
+      {
+        "raw": "映画【えい・が】- movie",
+        "note": null
+      },
+      {
+        "raw": "たくさん - a lot (amount)",
+        "note": null
+      },
+      {
+        "raw": "見る【み・る】- to see; to watch",
+        "note": null
+      },
+      {
+        "raw": "最近【さい・きん】- recent; lately",
+        "note": null
+      },
+      {
+        "raw": "全然【ぜん・ぜん】- not at all (when used with negative)",
+        "note": null
+      },
+      {
+        "raw": "声【こえ】- voice",
+        "note": null
+      },
+      {
+        "raw": "結構【けっ・こう】- fairly, reasonably",
+        "note": null
+      },
+      {
+        "raw": "大きい【おお・きい】(i-adj) - big",
+        "note": null
+      },
+      {
+        "raw": "この - this (abbr. of これの)",
+        "note": null
+      },
+      {
+        "raw": "町【まち】- town",
+        "note": null
+      },
+      {
+        "raw": "変わる【か・わる】(u-verb) - to change",
+        "note": null
+      },
+      {
+        "raw": "図書館【と・しょ・かん】- library",
+        "note": null
+      },
+      {
+        "raw": "中【なか】- inside",
+        "note": null
+      },
+      {
+        "raw": "静か【しず・か】(na-adj) - quiet",
+        "note": null
+      }
+    ],
+    "examples": [],
+    "note": null,
+    "prose": "Unlike English, changing adjectives to adverbs is a very simple and straightforward process. In addition,\nsince the system of particles make sentence ordering flexible, adverbs can be placed anywhere in the\nclause that it applies to as long as it comes before the verb that it refers to. As usual, we have two\nseparate rules: one for i-adjectives, and one for na-adjectives.\n\n  How to change an adjective to an adverb\n\n      • For i-adjectives: Substitute the 「い」 with 「く」.\n        Example: 早い → 早く\n                                                      .\n      • For na-adjectives: Attach the target particle 「に」.\n        Example: きれい → きれいに\n\n    • ボブは朝ご飯を早く食べた。\n      Bob quickly ate breakfast.\n\nThe adverb 「早く」 is a little different from the English word 'fast' in that it can mean quickly in terms of\nspeed or time. In other words, Bob may have eaten his breakfast early or he may have eaten it quickly\ndepending on the context. In other types of sentences such as 「早く走った」, it is quite obvious that it\nprobably means quickly and not early. (Of course this also depends on the context.)\n\n    • アリスは自分の部屋をきれいにした。\n      Alice did her own room toward clean.\n\nThe literal translation kind of gives you a sense of why the target particle is used. There is some argument\nagainst calling this an adverb at all but it is convenient for us to do so because of the grouping of i-\nadjectives and na-adjectives. Thinking of it as an adverb, we can interpret the sentence to mean: \"Alice\ndid her room cleanly.\" or less literally: \"Alice cleaned her room.\" (「きれい」 literally means \"pretty\" but\nif it helps, you can think of it as, \"Alice prettied up her own room.\")\n\nNote: Not all adverbs are derived from adjectives. Some words like 「全然」 and 「たくさん」 are\nadverbs in themselves without any conjugation. These words can be used without particles just like\nregular adverbs.\n\n   1. 映画をたくさん見た。\n      Saw a lot of movies.\n\n   2. 最近、全然食べない。\n      Lately, don't eat at all.\n\nHere are some more examples of using adverbs.\n\n   1. ボブの声は、結構大きい。\n      Bob's voice is fairly large.\n\n   2. この町は、最近大きく変わった。\n      This town had changed greatly lately.\n\n   3. 図書館の中では、静かにする。\n      Within the library, [we] do things quietly.",
+    "pattern": "i-Adj stem + く; na-Adj + に",
+    "meaning": "Adjective-to-adverb conversion rule.",
+    "formality": null
+  },
+  {
+    "section": "3.12.2",
+    "title": "Sentence-ending particles",
+    "vocab": [
+      {
+        "raw": "いい (i-adj) - good",
+        "note": null
+      },
+      {
+        "raw": "天気【てん・き】- weather",
+        "note": null
+      },
+      {
+        "raw": "そう - (things are) that way",
+        "note": null
+      },
+      {
+        "raw": "面白い【おも・しろ・い】(i-adj) - interesting",
+        "note": null
+      },
+      {
+        "raw": "映画【えい・が】- movie",
+        "note": null
+      },
+      {
+        "raw": "全然【ぜん・ぜん】- not at all (when used with negative)",
+        "note": null
+      },
+      {
+        "raw": "時間【じ・かん】- time",
+        "note": null
+      },
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "大丈夫【だい・じょう・ぶ】(na-adj) - ok",
+        "note": null
+      },
+      {
+        "raw": "今日【きょう】- today",
+        "note": null
+      },
+      {
+        "raw": "うん - yes (casual)",
+        "note": null
+      },
+      {
+        "raw": "でも - but",
+        "note": null
+      },
+      {
+        "raw": "明日【あした】- tomorrow",
+        "note": null
+      },
+      {
+        "raw": "雨【あめ】- rain",
+        "note": null
+      },
+      {
+        "raw": "降る【ふ・る】(u-verb) - to precipitate",
+        "note": null
+      },
+      {
+        "raw": "魚【さかな】- fish",
+        "note": null
+      },
+      {
+        "raw": "好き【す・き】(na-adj) - likable",
+        "note": null
+      }
+    ],
+    "examples": [],
+    "note": null,
+    "prose": "Sentence-ending particles are particles that always come at the end of sentences to change the \"tone\" or\n\"feel\" of a sentence. In this section, we will cover the two most commonly used sentence-ending particles.",
+    "pattern": null,
+    "meaning": "Intro concept: sentence-ending particles change the tone/feel of a sentence.",
+    "formality": null
+  },
+  {
+    "section": "3.12.3",
+    "title": "「ね」 sentence ending",
+    "vocab": [],
+    "examples": [
+      {
+        "jp": "ボブ：いい天気だね。\nアリス：そうね。",
+        "en": "Bob: Good weather, huh?\nAlice: That is so, isn't it?"
+      },
+      {
+        "jp": "アリス：おもしろい映画だったね。\nボブ：え？全然おもしろくなかった。",
+        "en": "Alice: That was interesting movie, wasn't it?\nBob: Huh? No, it wasn't interesting at all."
+      }
+    ],
+    "note": null,
+    "prose": "People usually add「ね」to the end of their sentence when they are looking for (and expecting) agreement\nto what they are saying. This is equivalent to saying, \"right?\" or \"isn't it?\" in English.\n\nThe literal translation of 「そうね」 sounds a bit odd but it basically means something like, \"Sure is\".\nMales would probably say, 「そうだね」.\n\nSince Alice is expecting agreement that the movie was interesting Bob is surprised because he didn't find\nthe movie interesting at all. (「え」 is a\nsound of surprise and confusion.)",
+    "pattern": "Sentence + ね",
+    "meaning": "Seeking agreement: 'right?/isn't it?'",
+    "formality": "casual/conversational"
+  },
+  {
+    "section": "3.12.4",
+    "title": "「よ」 sentence ending",
+    "vocab": [],
+    "examples": [
+      {
+        "jp": "アリス：時間がないよ。\nボブ：大丈夫だよ。",
+        "en": "Alice: You know, there is no time.\nBob: It's ok, you know."
+      },
+      {
+        "jp": "アリス：今日はいい天気だね。\nボブ：うん。でも、明日雨が降るよ。",
+        "en": "Alice: Good weather today, huh?\nBob: Yeah. But it will rain tomorrow, you know."
+      }
+    ],
+    "note": null,
+    "prose": "When 「よ」 is attached to the end of a sentence, it means that the speaker is informing the listener of\nsomething new. In English, we might say this with a, \"You know...\" such as the sentence, \"You know, I'm\nactually a genius.\"",
+    "pattern": "Sentence + よ",
+    "meaning": "Informing the listener of new information: 'you know...'",
+    "formality": "casual/conversational"
+  },
+  {
+    "section": "3.12.5",
+    "title": "Combining both to get 「よね」",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "You can also combine the two particles we just learned to create 「よね」 . This is essentially used\nwhen you want to inform the listener of some new point you're trying to make and when you're seeking\nagreement on it at the same time. When combining the two, the order must always be 「よね」 . You\ncannot reverse the order.\n\nExample\n\nアリス：ボブは、魚が好きなんだよね。\nAlice: You know, you like fish, dontcha?\n\nボブ：そうだね。\nBob: That is so, huh?",
+    "pattern": "Sentence + よね (order fixed, never ねよ)",
+    "meaning": "Combines よ (informing) and ね (seeking agreement) in one sentence-ending particle.",
+    "formality": "casual/conversational"
+  }
+]

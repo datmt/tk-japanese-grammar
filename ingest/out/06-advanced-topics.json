@@ -1,0 +1,2158 @@
+[
+  {
+    "section": "6.1",
+    "title": "Formal Expressions                     （である、ではない）",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "6.1.1",
+    "title": "What do you mean by formal expressions?",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "So far we have learned casual, polite, and honorific/humble types of languages. So what do I mean by\nformal expressions? I think we are all aware of the type of language I am talking about. We hear it in\nspeeches, read it in reports, and see it on documentaries. While discussing good writing style is beyond\nthe scope of this guide, we will go over some of the grammar that you will commonly find in this type of\nlanguage. Which is not to say that it won't appear in regular everyday speech. (Because it does.)",
+    "pattern": null,
+    "meaning": "Intro to formal/written-style grammar (speeches, reports, documentaries), distinct from casual/polite/honorific registers.",
+    "formality": "formal/written"
+  },
+  {
+    "section": "6.1.2",
+    "title": "Using 「である」 for formal state-of-being",
+    "vocab": [
+      {
+        "raw": "我輩【わが・はい】- I; we",
+        "note": null
+      },
+      {
+        "raw": "猫【ねこ】- cat",
+        "note": null
+      }
+    ],
+    "examples": [],
+    "note": null,
+    "prose": "3. 夏目【なつ・め】- Natsume (last name)\n\n   4. 漱石【そう・せき】- Souseki (first name)\n\n   5. お任せ【お・まか・せ】- leaving a decision to someone else\n\n   6. 表示【ひょう・じ】- display\n\n   7. 混合物【こん・ごう・ぶつ】- mixture, amalgam\n\n   8. 種類【しゅ・るい】- type, kind, category\n\n   9. 以上【い・じょう】- greater or equal\n\n 10. 純物質【じゅん・ぶっ・しつ】- pure material\n\n 11. 混じりあう【ま・じりあう】(u-verb) - to mix together\n\n 12. 物質【ぶっ・しつ】- pure material\n\n 13. 何【なに／なん】- what\n\nWe have already learned how to speak with your friends in casual speech, your superiors in polite speech,\nand your customers in honorific / humble speech. We've learned 「だ」 、 「です」 、 and 「でござ\nいます」 to express a state-of-being for these different levels of politeness. There is one more type of\nstate-of-being that is primarily used to state facts in a neutral, official sounding manner - 「である」. Just\nlike the others, you tack 「である」 on to the adjective or noun that represents the state.\n\nSince I'm too lazy to look up facts, let's trot on over to the Japanese version of Wikipedia and look at\nsome random articles by clicking on 「おまかせ表示」.\n\n    • 混合物 (こんごうぶつ, mixture)とは、 2 種類以上の純物質が混じりあっている物質である。\n      (Wikipedia - 混合物, July 2004)\n      An amalgam is a mixture of two or more pure materials.\n\nTo give you an idea of how changing the 「である」 changes the tone, I've included some fake content\naround that sentence.\n\n   1. 混合物は何？\n      混合物は、2 種類以上の純物質が混じりあっている物質だ。\n\n   2. 混合物は何ですか？\n      混合物は、2 種類以上の純物質が混じりあっている物質です。\n\n  3. 混合物は何でしょうか。\n     混合物は、2 種類以上の純物質が混じりあっている物質でございます。\n\n  4. 混合物とは？\n     混合物は、2 種類以上の純物質が混じりあっている物質である。",
+    "pattern": "Noun/Adj + である",
+    "meaning": "Neutral, official-sounding formal state-of-being, used in writing to state facts.",
+    "formality": "formal/written"
+  },
+  {
+    "section": "6.1.3",
+    "title": "Negative of 「である」",
+    "vocab": [
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "それ - that",
+        "note": null
+      },
+      {
+        "raw": "不公平【ふ・こう・へい】- unfair",
+        "note": null
+      },
+      {
+        "raw": "言語【げん・ご】- language",
+        "note": null
+      },
+      {
+        "raw": "簡単【かん・たん】(na-adj) - simple",
+        "note": null
+      },
+      {
+        "raw": "マスター- master",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "こと - event, matter",
+        "note": null
+      },
+      {
+        "raw": "出来る【で・き・る】(ru-verb) - to be able to do",
+        "note": null
+      },
+      {
+        "raw": "学生【がく・せい】- student",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "それは不公平ではないでしょうか。",
+        "en": "Wouldn't you consider that to be unfair?"
+      },
+      {
+        "jp": "言語は簡単にマスターできることではない。",
+        "en": "Language is not something that can be mastered easily."
+      }
+    ],
+    "note": null,
+    "prose": "Because the negative of 「ある」 is 「ない」, you might expect the opposite of 「である」 to be 「で\nない」. However, for some reason I'm not aware of, you need to insert the topic particle before 「ない」\nto get 「ではない」.\n\n  Using 「である」to sound official\n\n        Attach 「である」 to the verb or adjective that the state-of-being applies to.\n\n        Example: 学生 → 学生である\n\n        For the negative, attach 「ではない」 to the verb or adjective that the state-of-being applies to.\n\n        Example: 学生 → 学生ではない\n                                                       .\n        For the past tense state-of-being, apply the regular past tenses of 「ある」\n\n                             Complete conjugation chart for 「である」\n                      Positive                      Negative\n                      学生である           is student 学生ではないis not student\n                     学生であった was student 学生ではなかったwas not student",
+    "pattern": "Noun/Adj + ではない (past: であった／ではなかった)",
+    "meaning": "Negative of である; では (not でない) is inserted before ない.",
+    "formality": "formal/written"
+  },
+  {
+    "section": "6.1.4",
+    "title": "Sequential relative clauses in formal language",
+    "vocab": [
+      {
+        "raw": "花火【はな・び】- fireworks",
+        "note": null
+      },
+      {
+        "raw": "火薬【か・やく】- gunpowder",
+        "note": null
+      },
+      {
+        "raw": "金属【きん・ぞく】- metal",
+        "note": null
+      },
+      {
+        "raw": "粉末【ふん・まつ】- fine powder",
+        "note": null
+      },
+      {
+        "raw": "混ぜる【ま・ぜる】(ru-verb) - to mix",
+        "note": null
+      },
+      {
+        "raw": "物【もの】- object",
+        "note": null
+      },
+      {
+        "raw": "火【ひ】- flame, light",
+        "note": null
+      },
+      {
+        "raw": "付ける【つ・ける】(ru-verb) - to attach",
+        "note": null
+      },
+      {
+        "raw": "燃焼時【ねん・しょう・じ】- at time of combustion",
+        "note": null
+      },
+      {
+        "raw": "火花【ひ・ばな】- spark",
+        "note": null
+      },
+      {
+        "raw": "楽しむ【たの・しむ】(u-verb) - to enjoy",
+        "note": null
+      },
+      {
+        "raw": "ため - for the sake/benefit of",
+        "note": null
+      },
+      {
+        "raw": "企業内【き・ぎょう・ない】- company-internal",
+        "note": null
+      },
+      {
+        "raw": "顧客【こ・きゃく】- customer, client",
+        "note": null
+      },
+      {
+        "raw": "データ - data",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "花火 (はなび)は、火薬と金属の粉末を混ぜたものに火を付け、燃焼時の火花を楽しむためのもの。",
+        "en": "(Wikipedia - 花火, August 2004)"
+      },
+      {
+        "jp": "企業内の顧客データを利用し、彼の行方を調べることが出来た。",
+        "en": "Was able to investigate his whereabouts using the company's internal customer data."
+      }
+    ],
+    "note": null,
+    "prose": "16. 利用【り・よう】- usage\n\n 17. する (exception) - to do\n\n 18. 彼【かれ】- he; boyfriend\n\n 19. 行方【ゆく・え】- whereabouts\n\n 20. 調べる【しら・べる】(ru-verb) - to investigate\n\n 21. こと - event, matter\n\n 22. 出来る【で・き・る】(ru-verb) - to be able to do\n\n 23. 封筒【ふう・とう】- envelope\n\n 24. 写真【しゃ・しん】- photograph\n\n 25. 数枚【すう・まい】- several sheets (flat objects)\n\n 26. 入る【はい・る】(u-verb) - to enter\n\n 27. 手紙【て・がみ】- letter\n\n 28. 添える       【そ・える】(ru-verb) - to garnish; to accompany (as a card does a gift)\n\n 29. この - this (abbr. of これの)\n\n 30. ファイル - file\n\n 31. パスワード - password\n\n 32. 設定【せっ・てい】- setting\n\n 33. 開く【ひら・く】(u-verb) - to open\n\n 34. 〜際【〜さい】- on the occasion of\n\n 35. それ - that\n\n 36. 入力【にゅう・りょく】- input\n\n 37. 必要【ひつ・よう】- necessity\n\n 38. ある (u-verb) - to exist (inanimate)\n\nIn the Compound Sentence lesson, we learned how to use the te-form of verbs to express multiples\nsequential actions in one sentence. This practice, however, is used only in regular everyday speech.\nFormal speeches, narration, and written publications employ the verb stem instead of the te-form to\ndescribe sequential actions. Particularly, newspaper articles, in the interest of brevity, always prefer verb\nstems to the te-form.\n\nFor the 「〜ている」 forms, the stem becomes 「〜てい」 but because that doesn't fit very well into the\nmiddle of a sentence, it is common to use the humble form of 「いる」 which you will remember is 「お\nる」. This is simply so you can employ 「おり」 to connect relative clauses instead of just 「い」. It has\nnothing to do with the humble aspect of 「おる」\n\n  1. 封筒には写真が数枚入っており、手紙が添えられていた。\n     Several photos were inside the envelope, and a letter was attached.\n\n  2. このファイルにはパスワードが設定されており、開く際にはそれを入力する必要がある。\n     A password has been set on this file, and it needs to entered when opening.",
+    "pattern": "Verb stem (not te-form) links clauses; 〜ている→〜ており (stem+おり, humble おる)",
+    "meaning": "Formal/written style links sequential clauses with the verb stem instead of the te-form used in speech.",
+    "formality": "formal/written"
+  },
+  {
+    "section": "6.2",
+    "title": "Things that should be a certain way （はず、べき、べく、",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "べからず）\n\nIn this lesson, we'll learn how to express the way things are supposed depending on what we mean by\n\"supposed\". While the first two grammar points 「はず」 and 「べき」 come up often and are quite\nuseful, you'll rarely ever encounter 「べく」 or 「べからず」. You can safely skip those lessons unless\nyou are studying for the JLPT.",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "6.2.1",
+    "title": "Using 「はず」 to describe an expectation",
+    "vocab": [
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "日曜日【にち・よう・び】- Sunday",
+        "note": null
+      },
+      {
+        "raw": "可能【か・のう】(na-adj) - possible",
+        "note": null
+      },
+      {
+        "raw": "おいしい (i-adj) - tasty",
+        "note": null
+      },
+      {
+        "raw": "帰る【かえ・る】(u-verb) - to go home",
+        "note": null
+      },
+      {
+        "raw": "彼【かれ】- he; boyfriend",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "日曜日のはず (noun)",
+        "en": null
+      },
+      {
+        "jp": "可能なはず (na-adjective)",
+        "en": "."
+      },
+      {
+        "jp": "おいしいはず (i-adjective)",
+        "en": null
+      },
+      {
+        "jp": "帰るはず (verb)",
+        "en": "For the case where you expect the negative, use the 「ない」 verb for nonexistence"
+      }
+    ],
+    "note": null,
+    "prose": "7. 漫画【まん・が】- comic book\n\n   8. マニア - mania\n\n   9. これ - this\n\n 10. 〜ら - pluralizing suffix\n\n 11. もう - already\n\n 12. 全部【ぜん・ぶ】- everything\n\n 13. 読む【よ・む】(u-verb) - to read\n\n 14. この - this (abbr. of これの)\n\n 15. 料理【りょう・り】- cooking; cuisine; dish\n\n 16. 焦げる【こ・げる】(ru-verb) - to burn, to be burned\n\n 17. まずい (i-adj) - unpleasant\n\n 18. 色々【いろ・いろ】(na-adj) - various\n\n 19. 予定【よ・てい】- plans, arrangement\n\n 20. する (exception) - to do\n\n 21. 今年【こ・とし】- this year\n\n 22. 楽しい【たの・しい】(i-adj) - fun\n\n 23. クリスマス - Christmas\n\n 24. そう - (things are) that way\n\n 25. 簡単【かん・たん】(na-adj) - simple\n\n 26. 直す【なお・す】(u-verb) - to correct, to fix\n\n 27. 打合せ【うち・あわ・せ】- meeting\n\n 28. 毎週【まい・しゅう】- every week\n\n 29. 〜時【〜じ】- counter for hours\n\n 30. 始まる【はじ・まる】(u-verb) - to begin\n\nThe first grammar we will learn is 「はず」, which is used to express something that was or is supposed\nto be. You can treat 「はず」 just like a regular noun as it is usually attached to the adjective or verb that\nis supposed to be or supposed to happen.\n\nThe only thing to be careful about here is expressing an expectation of something not happening. To do\nthis, you must use the negative existence verb 「ない」 to say that such an expectation does not exist.\nThis might be in the form of 「〜はずがない」 or 「〜はずはない」 depending on which particle you\nwant to use. The negative conjugation 「はずじゃない」 is really only used when you want to confirm in\na positive sense such as 「〜はずじゃないか？」.\n\n  Using 「はず」to describe an expectation\n\n        Use 「はず」 just like a regular noun to modify the expected thing\n\nExamples\n\n  1. 彼は漫画マニアだから、これらをもう全部読んだはずだよ。\n     He has a mania for comic book(s) so I expect he read all these already.\n\n  2. この料理はおいしいはずだったが、焦げちゃって、まずくなった。\n     This dish was expected to be tasty but it burned and became distasteful.\n\n  3. 色々予定してあるから、今年は楽しいクリスマスのはず。\n     Because various things have been planned out, I expect a fun Christmas this year.\n\n  4. そう簡単に直せるはずがないよ。\n     It's not supposed to be that easy to fix.\n\n  5. 打合せは毎週２時から始まるはずじゃないですか？\n     This meeting is supposed to start every week at 2 o'clock, isn't it?\n\nHere are more examples from the WWWJDIC. You may also want to check out the jeKai entry.",
+    "pattern": "Noun/Adj/Verb (plain, +な for na-adj) + はず (negative: はずがない／はずはない)",
+    "meaning": "Expresses an expectation that something is/was supposed to be the case.",
+    "formality": null
+  },
+  {
+    "section": "6.2.2",
+    "title": "Using 「べき」 to describe actions one should do",
+    "vocab": [
+      {
+        "raw": "絶対【ぜっ・たい】(na-adj) - absolutely, unconditionally",
+        "note": null
+      },
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "強い【つよ・い】(i-adj) - strong",
+        "note": null
+      },
+      {
+        "raw": "推奨【すい・しょう】- recommendation",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "行う → 行うべき",
+        "en": "."
+      },
+      {
+        "jp": "する → するべき",
+        "en": "For the generic \"to do \" verb 「する」 only, you can remove the 「る」"
+      }
+    ],
+    "note": null,
+    "prose": "5. する (exception) - to do\n\n  6. 擦る【す・る】(u-verb) - to rub\n\n  7. 行う【おこな・う】(u-verb) - to conduct, to carry out\n\n  8. 何【なに／なん】- what\n\n  9. 買う【か・う】(u-verb) - to buy\n\n 10. 前【まえ】- front; before\n\n 11. 本当【ほん・とう】- real\n\n 12. 必要【ひつ・よう】- necessity\n\n 13. どう - how\n\n 14. いい (i-adj) - good\n\n 15. 考える【かんが・える】(ru-verb) - to think\n\n 16. 例え【たと・え】- example\n\n 17. 国【くに】- country\n\n 18. 国⺠【こく・みん】- people, citizen\n\n 19. 騙す【だま・す】(u-verb) - to trick, to cheat, to deceive\n\n 20. 思う【おも・う】(u-verb) - to think\n\n 21. 預金者【よ・きん・しゃ】- depositor\n\n 22. 大手【おお・て】- large corporation\n\n 23. 銀行【ぎん・こう】- bank\n\n 24. 相手【あい・て】- other party\n\n 25. 取る【と・る】(u-verb) - to take\n\n 26. 訴訟【そ・しょう】- litigation, lawsuit\n\n 27. 起こす【お・こす】(u-verb) - to cause, to wake someone\n\n 28. ケース - case\n\n 29. 出る【で・る】(ru-verb) - to come out\n\n 30. 金融庁【きん・ゆう・ちょう】- Financial Services Agency\n\n 31. 被害者【ひ・がい・しゃ】- victim\n\n 32. 救済【きゅう・さい】- relief, aid\n\n 33. 優先【ゆう・せん】- preference, priority, precedence\n\n 34. 金融【きん・ゆう】- financing\n\n 35. 機関【き・かん】- institution\n\n  36. 犯罪【はん・ざい】- crime\n\n  37. 防止【ぼう・し】- prevention\n\n  38. 強化【きょう・か】- strengthen\n\n  39. 促す【うなが・す】(u-verb) - to urge\n\n  40. 判断【はん・だん】- judgement, decision\n\n  41. 朝日【あさ・ひ】- Asahi\n\n  42. 新聞【しん・ぶん】- newspaper\n\n「べき」 is a verb suffix used to describe something that is supposed to be done. This suffix is commonly\ndefined as \"should\", however, one must realize that it cannot be used to make suggestions like the\nsentence, \"You should go to the doctor.\" If you use 「べき」, it sounds more like, \"You are supposed to\ngo to the doctor.\"「べき」has a much stronger tone and makes you sound like a know-it-all telling people\nwhat to do. For making suggestions, it is customary to use the comparison「方がいい」grammar instead.\nFor this reason, this grammar is almost never used to directly tell someone what to do. It is usually used in\nreference to oneself where you can be as bossy as you want or in a neutral context where circumstances\ndictate what is proper and what is not. One such example would be a sentence like, \"We are supposed\nto raise our kids properly with a good education.\"\n\nUnlike the 「はず」 grammar, there is no expectation that something is going to happen. Rather, this\ngrammar describes what one should do in a given circumstance. In Japanese, you might define it as\nmeaning 「絶対ではないが、強く推奨されている」.\n\nThere is very little of grammatical interest. 「べき」 works just like a regular noun and so you can\nconjugate it as 「べきじゃない」、「べきだった」, and so on. The only thing to note here is that when\nyou're using it with 「する」, the verb meaning \"to do\", you can optionally drop the 「る」 from 「するべ\nき」 to produce 「すべき」. You can do this with this verb only and it does not apply for any other verbs\neven if the verb is written as 「する」 such as 「擦る」, the verb meaning \"to rub\".\n\n   Using 「べき」for actions that should be done\n\n        Attach 「べき」 to the action that should be done\n\nExamples\n\n  1. 何かを買う前に本当に必要かどうかをよく考えるべきだ。\n     Before buying something, one should think well on whether it's really necessary or not.\n\n  2. 例え国のためであっても、国⺠を騙すべきではないと思う。\n     Even if it is, for example, for the country, I don't think the country's citizens should be deceived.\n\n  3. 預金者が大手銀行を相手取って訴訟を起こすケースも出ており、金融庁は被害者の救済を優先さ\n     せて、金融機関に犯罪防止対策の強化を促すべきだと判断。(朝日新聞)\n     With cases coming out of depositors suing large banks, the Financial Services Agency decided it\n     should prioritize relief for victims and urge banks to strengthen measures for crime prevention.",
+    "pattern": "Verb (dictionary form) + べき (する→すべき optionally)",
+    "meaning": "'Should'/'is supposed to' with a strong, prescriptive tone — stronger than a suggestion, often self-directed or about general norms.",
+    "formality": "strong, somewhat formal/bossy tone"
+  },
+  {
+    "section": "6.2.3",
+    "title": "Using 「べく」 to describe what one tries to do",
+    "vocab": [
+      {
+        "raw": "連用形【れん・よう・けい】- conjunctive form",
+        "note": null
+      },
+      {
+        "raw": "早い【はや・い】(i-adj) - fast; early",
+        "note": null
+      },
+      {
+        "raw": "帰る【かえ・る】(u-verb) - to go home",
+        "note": null
+      },
+      {
+        "raw": "準備【じゅん・び】- preparations",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "始める【はじ・める】(ru-verb) - to begin",
+        "note": null
+      },
+      {
+        "raw": "思う【おも・う】(u-verb) - to think",
+        "note": null
+      },
+      {
+        "raw": "出来る【で・き・る】(ru-verb) - to be able to do",
+        "note": null
+      },
+      {
+        "raw": "行う【おこな・う】(u-verb) - to conduct, to carry out",
+        "note": null
+      },
+      {
+        "raw": "試験【し・けん】- exam",
+        "note": null
+      },
+      {
+        "raw": "合格【ごう・かく】- pass (as in an exam)",
+        "note": null
+      },
+      {
+        "raw": "皆【みんな】- everybody",
+        "note": null
+      },
+      {
+        "raw": "一生懸命【いっ・しょう・けん・めい】- with utmost effort",
+        "note": null
+      },
+      {
+        "raw": "勉強【べん・きょう】- study",
+        "note": null
+      },
+      {
+        "raw": "今後【こん・ご】- from now on",
+        "note": null
+      },
+      {
+        "raw": "お客様【お・きゃく・さま】- guest, customer",
+        "note": null
+      },
+      {
+        "raw": "対話【たい・わ】- interaction",
+        "note": null
+      },
+      {
+        "raw": "窓口【まど・ぐち】- teller window, counter; point of contact",
+        "note": null
+      },
+      {
+        "raw": "より - more",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "行う → 行うべく",
+        "en": "."
+      },
+      {
+        "jp": "する → するべく",
+        "en": "Same as 「べき」, you can remove the 「る」 for the generic \"to do \" verb 「する」 only"
+      }
+    ],
+    "note": null,
+    "prose": "20. 充実【じゅう・じつ】- fulfilled\n   21. 行く【い・く】(u-verb) - to go\n   22. 努力【ど・りょく】- effort\n   23. 参る【まい・る】(u-verb) - to go; to come (humble)\n\n Grammatically, 「べく」 is really a conjunctive form (連用形) of 「べき」, similar to what the te-form does\n to connect another phrase. However, what needs mentioning here is that by changing it into a conjunctive\n and adding a predicate, the meaning of 「べく」 changes from the ordinary meaning of 「べき」. While\n「べき」 describes a strong suggestion, changing it to 「べく」 allows you to describe what one did\n in order to carry out that suggestion. Take a look that the following examples to see how the meaning\n changes.\n\n    1. 早く帰るべき。\n       Should go home early.\n    2. 早く帰るべく、準備をし始めた。\n       In trying to go home early, started the preparations.\n\n As we can see in this example, adding the 「準備をし始めた」 tells us what the subject did in order to\n carry out the action he/she was supposed to do.In this way we can define 「べく」 as meaning, \"in order\n to\" or \"in an effort to\". Similarly, 「べく」 might mean the Japanese equivalent of 「しようと思って」 or\n「できるように」. This is a very seldom-used old-fashioned expression and is merely presented here to\n completely cover all aspects of 「べき」.\n\n    Using 「べく」for actions that are attempted to be done\n\n         Attach 「べく」 to the action that is attempted to be done\n\n Examples\n\n    1. 試験に合格すべく、皆一生懸命に勉強している。\n       Everybody is studying very hard in an effort to pass the exam.\n    2. 今後もお客様との対話の窓口として、より充実していくべく努力してまいります\n       We are working from here in an effort to provide a enriched window for customer interaction.",
+    "pattern": "Verb (dictionary form) + べく",
+    "meaning": "Conjunctive form of べき meaning 'in order to/in an effort to'; old-fashioned, rarely used.",
+    "formality": "old-fashioned, rarely used"
+  },
+  {
+    "section": "6.2.4",
+    "title": "Using 「べからず」 to describe things one must not do",
+    "vocab": [
+      {
+        "raw": "未然形【み・ぜん・けい】- imperfective form",
+        "note": null
+      },
+      {
+        "raw": "行う【おこな・う】(u-verb) - to conduct, to carry out",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "ゴミ - garbage",
+        "note": null
+      },
+      {
+        "raw": "捨てる【す・てる】(ru-verb) - to throw away",
+        "note": null
+      },
+      {
+        "raw": "安全【あん・ぜん】- safety",
+        "note": null
+      },
+      {
+        "raw": "措置【そ・ち】- measures",
+        "note": null
+      },
+      {
+        "raw": "忘れる【わす・れる】(ru-verb) - to forget",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "行う → 行うべからず",
+        "en": "."
+      },
+      {
+        "jp": "する → するべからず",
+        "en": "Same as 「べき」, you can remove the 「る」 for the generic \"to do \" verb 「する」 only"
+      }
+    ],
+    "note": null,
+    "prose": "Moving on to yet another from of 「べき」 is 「べからず」 . This is undoubtedly related to the 「ず」\nnegative ending we learned in a previous section. However, it seems to be a conjugation of an old 未然\n形 of 「べから」. I have no idea what that means and you don't have to either. The only thing we need\nto take away from this is that 「べからず」 expresses the opposite meaning of 「べき」 as an action that\none must not do. I suppose the short and abrupt ending of the 「ず」 form makes this more useful for\nlaying out rules. In fact, searching around on google comes up with a bunch of 「べし ･ ベからず」 or\n\"do's and don'ts\". (べし is an older form of べき, which I doubt you'll ever need.)\n\n  Using 「べからず」for actions that must not be done\n\n        Attach 「べからず」 to the action that must not be done\n\nExamples\n\n  1. ゴミ捨てるべからず。\n     You must not throw away trash.\n\n  2. 安全措置を忘れるべからず。\n     You must not forget the safety measures.",
+    "pattern": "Verb (dictionary form) + べからず (する→すべからず)",
+    "meaning": "Opposite of べき: an action that must not be done; abrupt, used for posted rules.",
+    "formality": "formal, used for rules/signage"
+  },
+  {
+    "section": "6.3",
+    "title": "Expressing the minimum expectation （でさえ、ですら、",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "おろか）\n\nIn this section, we'll learn various ways to express the minimum expectation. This grammar is not used\nas often as you might think as there are many situations where a simpler expression would sound more\nnatural, but you should still become familiar with it.",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "6.3.1",
+    "title": "Using 「(で)さえ」 to describe the minimum requirement",
+    "vocab": [
+      {
+        "raw": "私【わたし】- me; myself; I",
+        "note": null
+      },
+      {
+        "raw": "子供【こ・ども】- child",
+        "note": null
+      },
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      },
+      {
+        "raw": "言う【い・う】(u-verb) - to say",
+        "note": null
+      },
+      {
+        "raw": "読む【よ・む】(u-verb) - to read",
+        "note": null
+      },
+      {
+        "raw": "宿題【しゅく・だい】- homework",
+        "note": null
+      },
+      {
+        "raw": "多い【おお・い】(i-adj) - numerous",
+        "note": null
+      },
+      {
+        "raw": "トイレ - bathroom; toilet",
+        "note": null
+      },
+      {
+        "raw": "時間【じ・かん】- time",
+        "note": null
+      },
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "お金【お・かね】- money",
+        "note": null
+      },
+      {
+        "raw": "何【なに／なん】- what",
+        "note": null
+      },
+      {
+        "raw": "出来る【で・き・る】(ru-verb) - to be able to do",
+        "note": null
+      },
+      {
+        "raw": "お弁当【お・べん・とう】- box lunch",
+        "note": null
+      },
+      {
+        "raw": "買う【か・う】(u-verb) - to buy",
+        "note": null
+      },
+      {
+        "raw": "あんた - you (slang)",
+        "note": null
+      },
+      {
+        "raw": "楽ちん【らく・ちん】(na-adj) - easy",
+        "note": null
+      },
+      {
+        "raw": "ビタミン - vitamin",
+        "note": null
+      },
+      {
+        "raw": "健康【けん・こう】- health",
+        "note": null
+      },
+      {
+        "raw": "保証【ほ・しょう】- guarantee",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "私さえ - even me",
+        "en": null
+      },
+      {
+        "jp": "子供でさえ - even children",
+        "en": "For verbs: Change the verb to the stem and attach 「さえ」. For verbs in te-form, attach 「さえ」"
+      }
+    ],
+    "note": null,
+    "prose": "22. する (exception) - to do\n 23. 自分【じ・ぶん】- oneself\n 24. 過ち【あやま・ち】- fault, error\n 25. 認める【みと・める】(ru-verb) - to recognize, to acknowledge\n 26. 問題【もん・だい】- problem\n 27. 解決【かい・けつ】- resolution\n 28. 教科書【きょう・か・しょ】- textbook\n 29. もっと - more\n 30. ちゃんと - properly\n 31. いる (ru-verb) - to exist (animate)\n 32. 合格【ごう・かく】- pass (as in an exam)\n 33. 一言【ひと・こと】- a few words\n 34. くれる (ru-verb) - to give\n 35. こんな - this sort of\n 36. こと - event, matter\n 37. なる (u-verb) - to become\n\nIn English, we might say, \"not even close\" to show that not even the minimum expectation has been met.\nIn Japanese, we can express this by attaching 「さえ」 to the object or verb that miserably failed to\nreach what one would consider to be a bare minimum requirement. Conversely, you can also use the\nsame grammar in a positive sense to express something is all you need.\n\n  Using 「(で)さえ」to describe the minimum requirement\n\n        For nouns: Attach 「さえ」 or 「でさえ」 to the minimum requirement.\n        Examples\n\n          1. 食べる → 食べさえ\n          2. 行く → 行き → 行きさえ\n          3. 言ってくれる → 言ってさえくれる\n          4. 読んでいる → 読んでさえいる\n\nExamples\n\n  1. 宿題が多すぎて、トイレに行く時間さえなかった。\n     There was so much homework, I didn't even have time to go to the bathroom.\n\n  2. お金さえあれば、何でも出来るよ。\n     The least you need is money and you can do anything.\n\n  3. お弁当を買うお金さえなかった。\n     I didn't even have money to buy lunch.\n\nFor nouns only, you can add「で」and use「でさえ」instead of just「さえ」. There are no grammatical\ndifferences but it does sound a bit more emphatic.\n\n  1. 私でさえ出来れば、あんたには楽ちんでしょう。\n     If even I can do it, it should be a breeze for you.\n\nYou can also attach 「さえ」 to the stem of verbs to express a minimum action for a result. This is\nusually followed up immediately by 「する」 to show that the minimum action is done (or not). If the verb\nhappens to be in a te-form, 「さえ」 can also be attached directly to the end of the 「て」 or 「で」 of\nthe te-form.\n\n  1. ビタミンを食べさえすれば、健康が保証されますよ。\n     If you just eat vitamins, your health will be guaranteed.\n\n  2. 自分の過ちを認めさえしなければ、問題は解決しないよ。\n     The problem won't be solved if you don't even recognize your own mistake, you know.\n\n  3. 教科書をもっとちゃんと読んでさえいれば、合格できたのに。\n     If only I had read the textbook more properly, I could have passed.\n\n  4. 一言言ってさえくれればこんなことにならなかった。\n     If you only had said something things wouldn't have turned out like this.",
+    "pattern": "Noun + (で)さえ; Verb stem + さえ(する); te-form + さえ",
+    "meaning": "'Even' — marks something as the bare minimum that wasn't met (or is all that's needed).",
+    "formality": null
+  },
+  {
+    "section": "6.3.2",
+    "title": "「(で)すら」 - Older version of 「(で)さえ」",
+    "vocab": [
+      {
+        "raw": "私【わたし】- me; myself; I",
+        "note": null
+      },
+      {
+        "raw": "子供【こ・ども】- child",
+        "note": null
+      },
+      {
+        "raw": "この - this (abbr. of これの)",
+        "note": null
+      },
+      {
+        "raw": "天才【てん・さい】- genius",
+        "note": null
+      },
+      {
+        "raw": "分かる【わ・かる】(u-verb) - to understand",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "私すら - Even me",
+        "en": null
+      },
+      {
+        "jp": "子供ですら - Even children",
+        "en": null
+      }
+    ],
+    "note": null,
+    "prose": "6. 緊張【きん・ちょう】- nervousness\n\n  7. する (exception) - to do\n\n  8. ちらっと - a peek\n\n  9. 見る【み・る】(ru-verb) - to see\n\n 10. こと - event, matter\n\n 11. 出来る【で・き・る】(ru-verb) - to be able to do\n\n 12. 人【ひと】- person\n\n 13. 漢字【かん・じ】- Kanji\n\n 14. 知る【し・る】(u-verb) - to know\n\n 15. 生徒【せい・と】- student\n\n 16. いる (ru-verb) - to exist (animate)\n\n「(で)すら」 is a older variation of 「(で)さえ」 that is not as commonly used. It is essentially inter-\nchangeable with 「(で)さえ」 except that it is generally used only with nouns.\n\n  「(で)すら」is used in the same way as 「(で)さえ」for nouns\n\n       For nouns: Attach 「すら」 or 「ですら」 to the minimum requirement.\n\nExamples\n\n  1. この天才の私ですらわからなかった。\n     Even a genius such as myself couldn't solve it.\n\n  2. 私は緊張しすぎて、ちらっと見ることすら出来ませんでした。\n     I was so nervous that I couldn't even take a quick peek.\n\n  3. 「人」の漢字すら知らない生徒は、いないでしょ！\n     There are no students that don't even know the 「人」 Kanji!",
+    "pattern": "Noun + (で)すら",
+    "meaning": "Older variant of (で)さえ, used mainly with nouns.",
+    "formality": "somewhat literary/old-fashioned"
+  },
+  {
+    "section": "6.3.3",
+    "title": "「おろか」 - It's not even worth considering",
+    "vocab": [
+      {
+        "raw": "愚か【おろ・か】(na-adj) - foolish",
+        "note": null
+      },
+      {
+        "raw": "漢字【かん・じ】- Kanji",
+        "note": null
+      },
+      {
+        "raw": "ひらがな - Hiragana",
+        "note": null
+      },
+      {
+        "raw": "読む【よ・む】(u-verb) - to read",
+        "note": null
+      },
+      {
+        "raw": "結婚【けっ・こん】- marriage",
+        "note": null
+      },
+      {
+        "raw": "〜ヶ月【〜か・げつ】- counter for span of month(s)",
+        "note": null
+      },
+      {
+        "raw": "付き合う【つ・き・あ・う】(u-verb) - to go out with; to accompany",
+        "note": null
+      },
+      {
+        "raw": "結局【けっ・きょく】- eventually",
+        "note": null
+      },
+      {
+        "raw": "別れる【わか・れる】(ru-verb) - to separate; to break up",
+        "note": null
+      },
+      {
+        "raw": "大学【だい・がく】- college",
+        "note": null
+      },
+      {
+        "raw": "高校【こう・こう】- high school",
+        "note": null
+      },
+      {
+        "raw": "卒業【そつ・ぎょう】- graduate",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "漢字はおろか、ひらがなさえ読めないよ！",
+        "en": "Forget about Kanji, I can't even read Hiragana!"
+      },
+      {
+        "jp": "結婚はおろか、2ヶ月付き合って、結局別れてしまった。",
+        "en": "We eventually broke up after going out two months much less get married."
+      },
+      {
+        "jp": "大学はおろか、高校すら卒業しなかった。",
+        "en": "I didn't even graduate from high school much less college."
+      }
+    ],
+    "note": null,
+    "prose": "This grammar comes from the adjective 「愚か」 which means to be foolish or stupid. However, in this\n case, you're not making fun of something, rather by using 「おろか」, you can indicate that something\n is so ridiculous that it's not even worth considering. In English, we might say something like, \"Are you\n kidding? I can't touch my knees much less do a full split!\" In this example, the full split is so beyond the\n person's abilities that it would be foolish to even consider it.\n\n This grammar is rarely used and is primarily useful for JLPT level 1. The expression 「どころか」 is far\n more common and has a similar meaning. However, unlike 「おろか」 which is used as an adjective,\n「どころか」 is attached directly to the noun, adjective, or verb.\n\n    1. 漢字どころか、ひらがなさえ読めないよ！\n       Forget about Kanji, I can't even read Hiragana!",
+    "pattern": "Noun/Adj/Verb + はおろか, ...さえ／すら...; or Clause + どころか",
+    "meaning": "'Far from X, not even Y' — something is so far off it's not even worth considering; どころか is the more common modern equivalent.",
+    "formality": "おろか rare, JLPT-level; どころか more common"
+  },
+  {
+    "section": "6.4",
+    "title": "Showing signs of something （〜がる、ばかり、〜めく）",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "In this lesson, we'll learn various expressions involving how to describe people who are expressing them-\nselves without words. For example, we'll learn how to say expressions in Japanese such as \"They acted\nas if they were saying goodbye,\" \"He acted disgusted,\" and \"She acts like she wants to go.\"",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "6.4.1",
+    "title": "Showing outward signs of an emotion using 「〜がる」",
+    "vocab": [
+      {
+        "raw": "嫌【いや】(na-adj) disagreeable; unpleasant",
+        "note": null
+      },
+      {
+        "raw": "怖い【こわ・い】(i-adj) - scary",
+        "note": null
+      },
+      {
+        "raw": "嬉しい【うれ・しい】(i-adj) - happy",
+        "note": null
+      },
+      {
+        "raw": "恥ずかしい【は・ずかしい】(i-adj) - embarrassing",
+        "note": null
+      },
+      {
+        "raw": "早い【はや・い】(i-adj) - fast; early",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "何【なに／なん】- what",
+        "note": null
+      },
+      {
+        "raw": "いる (ru-verb) - to exist (animate)",
+        "note": null
+      },
+      {
+        "raw": "彼女【かの・じょ】- she; girlfriend",
+        "note": null
+      },
+      {
+        "raw": "朝【あさ】- morning",
+        "note": null
+      },
+      {
+        "raw": "起こす【お・こす】(u-verb) - to cause, to wake someone",
+        "note": null
+      },
+      {
+        "raw": "タイプ - type",
+        "note": null
+      },
+      {
+        "raw": "うち - referring to one's in-group, i.e. company, etc.",
+        "note": null
+      },
+      {
+        "raw": "子供【こ・ども】- child",
+        "note": null
+      },
+      {
+        "raw": "プール - pool",
+        "note": null
+      },
+      {
+        "raw": "入る【はい・る】(u-verb) - to enter",
+        "note": null
+      },
+      {
+        "raw": "理由【り・ゆう】- reason",
+        "note": null
+      },
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "欲しい【ほ・しい】(i-adj) - desirable",
+        "note": null
+      },
+      {
+        "raw": "カレー- curry",
+        "note": null
+      },
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "家【1) うち; 2) いえ】- 1) one's own home; 2) house",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "早くきてよ！何を恥ずかしがっているの？",
+        "en": "Hurry up and come here. What are you acting all embarrassed for?"
+      },
+      {
+        "jp": "彼女は朝早く起こされるのを嫌がるタイプです。",
+        "en": "My girlfriend is the type to show dislike towards getting woken up early in the morning."
+      },
+      {
+        "jp": "うちの子供はプールに入るのを理由もなく怖がる。",
+        "en": "Our child acts afraid about entering a pool without any reason."
+      }
+    ],
+    "note": null,
+    "prose": "23. 帰る【かえ・る】(u-verb) - to go home\n\n 24. すぐ - soon\n\n 25. パソコン - computer, PC\n\n 26. 使う【つか・う】(u-verb) - to use\n\n 27. 皆【みんな】- everybody\n\n 28. イタリア - Italy\n\n 29. 行く【い・く】(u-verb) - to go\n\n 30. 私【わたし】- me, myself, I\n\n 31. 予算【よ・さん】- budget\n\n 32. どう - how\n\n 33. とても - very\n\n 34. 怪しい【あや・しい】(i-adj) - suspicious; dubious; doubtful\n\n 35. 妻【つま】- wife\n\n 36. バッグ - bag\n\n 37. そんな - that sort of\n\n 38. もん - object (short for もの)\n\n 39. 買う【か・う】(u-verb) - to buy\n\n 40. 訳【わけ】- meaning; reason; can be deduced\n\n 41. 恥ずかしがり屋【は・ずかしがり・や】- one who easily feels or acts embarrassed\n\n 42. 寒がり屋【さむ・がり・や】- one who easily feels cold\n\n 43. 暑がり屋【あつ・がり・や】- one who easily feels hot\n\n 44. ミネソタ - Minnesota\n\n 45. 暮らす【く・らす】(u-verb) - to live\n\n 46. 辛い【つら・い】(i-adj) - harsh\n\nThe 「〜がる」 grammar is used when you want to make an observation about how someone is feeling.\nThis is simply an observation based on some type of sign(s). Therefore, you would not use it for your\nown emotions since guessing about your own emotions is not necessary. This grammar can only be used\nwith adjectives so you can use this grammar to say, \"He is acting scared,\" but you cannot say \"He acted\nsurprised,\" because \"to be surprised\" is a verb in Japanese and not an adjective. This grammar is also\ncommonly used with a certain set of adjectives related to emotions such as: 「嫌」、「怖い」、「嬉し\nい」、or 「恥ずかしい」.\n\n    Using 「〜がる」for observing the emotions or feelings of others\n\n         For i-adjectives: Remove the last 「い」 from the i-adjective and then attach 「がる」\n\n         Example: 怖い → 怖がる\n\n         For na-adjectives: Attach 「がる」 to the end of the na-adjective\n\n         Example: 嫌 → 嫌がる\n                                                        .\n                     All adjectives that are conjugated with 「〜がる」 become an u-verb\n                                     Positive                    Negative\n                     Non-Past         怖がる                        怖がらない\n                                    act scared                 not act scared\n                        Past         怖がった                     怖がらなかった\n                                  acted scared                didn't act scared\n\n This grammar is also used to observe very frankly on what you think someone other than yourself wants.\n This involves the adjective 「欲しい」 for things one wants or the 「〜たい」 conjugation for actions one\n wants to do, which is essentially a verb conjugated to an i-adjective. This type of grammar is more suited\n for things like narration in a story and is rarely used in this fashion for normal conversations because of\n its impersonal style of observation. For casual conversations, it is more common to use 「でしょう」\n such as in, 「カレーを食べたいでしょう。」 . For polite conversations, it is normal to not make any\n assumptions at all or to use the 「よね」 sentence ending such as in 「カレーを食べたいですか。」 or\n「カレーを食べたいですよね。」\n\n Examples\n\n    1. 家に帰ったら、すぐパソコンを使いたがる。\n       (He) soon acts like wanting to use computer as soon as (he) gets home.\n\n    2. みんなイタリアに行きたがってるんだけど、私の予算で行けるかどうかはとても怪しい。\n       Everybody is acting like they want to go to Italy but it's suspicious whether I can go or not going by\n       my budget.\n\n    3. 妻はルイヴィトンのバッグを欲しがっているんだけど、そんなもん、買えるわけないでしょう！\n       My wife was showing signs of wanting a Louis Vuitton bag but there's no way I can buy something\n       like that!\n\n 「〜がる」 is also used with 「屋」 to indicate a type of person that often feels a certain way such as\n「恥ずかしがり屋」 (one who easily feels or acts embarrassed)、 「寒がり屋」 (one who easily feels\n cold)、or 「暑がり屋」 (one who easily feels hot).\n\n     • 私は寒がり屋だから、ミネソタで暮らすのは辛かった。\n       I'm the type who easily gets cold and so living in Minnesota was painful.",
+    "pattern": "i-Adj stem (drop い) + がる; na-Adj + がる (becomes a regular u-verb)",
+    "meaning": "Observes an outward sign of someone else's emotion ('acts/seems [adjective]'); not used for one's own feelings.",
+    "formality": null
+  },
+  {
+    "section": "6.4.2",
+    "title": "Using 「ばかり」 to act as if one might do something",
+    "vocab": [
+      {
+        "raw": "言う【い・う】(u-verb) - to say",
+        "note": null
+      },
+      {
+        "raw": "ボール - ball",
+        "note": null
+      },
+      {
+        "raw": "爆発【ばく・はつ】- explosion",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "膨らむ【ふく・らむ】(u-verb) - to expand; to swell",
+        "note": null
+      },
+      {
+        "raw": "あんた - you (slang)",
+        "note": null
+      },
+      {
+        "raw": "関係【かん・けい】- relation, relationship",
+        "note": null
+      },
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "彼女【かの・じょ】- she; girlfriend",
+        "note": null
+      },
+      {
+        "raw": "彼【かれ】- he; boyfriend",
+        "note": null
+      },
+      {
+        "raw": "無視【む・し】- ignore",
+        "note": null
+      },
+      {
+        "raw": "昨日【きのう】- yesterday",
+        "note": null
+      },
+      {
+        "raw": "喧嘩【けん・か】- quarrel",
+        "note": null
+      },
+      {
+        "raw": "何【なに／なん】- what",
+        "note": null
+      },
+      {
+        "raw": "平気【へい・き】(na-adj) - coolness; calmness",
+        "note": null
+      },
+      {
+        "raw": "顔【かお】- face",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "ボールは爆発せんばかりに、膨らんでいた。",
+        "en": "The ball was expanding as if it was going to explode."
+      },
+      {
+        "jp": "「あんたとは関係ない」と言わんばかりに彼女は彼を無視していた。",
+        "en": "She ignored him as if to say, \"You have nothing to do with this.\""
+      },
+      {
+        "jp": "昨日の喧嘩で何も言わなかったばかりに、平気な顔をしている。",
+        "en": "Has a calm face as if [he] didn't say anything during the fight yesterday."
+      }
+    ],
+    "note": null,
+    "prose": "We just learned how to observe the emotions and feelings of other by using 「〜がる」 with adjectives.\n But what about verbs? Indeed, there is a separate grammar used to express the fact that someone else\n looks like they are about to do something but actually does not. Similar to the 「〜がる」 grammar, this\n\n is usually not used in normal everyday conversations. I have seen it several times in books and novels\n but have yet to hear this grammar in a conversation.\n\n For the regular non-past, non-negative verb, you must first conjugate the verb to the negative ending with\n「ん」, which was covered here. Then, you just attach 「ばかり」 to the end of the verb. For all other\n conjugations, nothing else is necessary except to just add 「ばかり」 to the verb. The most common\n verb used with this grammar is 「言う」 . It is also usually used with the 「に」 target particle attached\n to the end of 「ばかり」.\n\n This grammar is completely different from the 「ばかり」 used to express amounts and the 「ばかり」\n used to express the proximity of an action.\n\n    Using 「ばかり」to indicate that one seems to want to do something\n\n         For present, non-negative: Conjugate the verb to the 「ん」 negative form and attach 「ばかり」\n\n         Example: 言う → 言わない → 言わん → 言わんばかり\n\n         For all other tenses: Attach 「ばかり」 to the end of the verb\n\n         Example: 言わなかった → 言わなかったばかり\n                                               .\n                              Summary of basic conjugations\n                                   Positive              Negative\n                      Non-Past 言わんばかり               言わないばかり\n                                  as if to say   as if [she] doesn't say\n                        Past     言ったばかり 言わなかったばかり\n                                as if [she] said  as if [she] didn't say",
+    "pattern": "Verb (ん-negative form) + ばかり (other tenses: verb + ばかり directly)",
+    "meaning": "Describes someone looking like they're about to do something but not actually doing it ('as if to...').",
+    "formality": "literary, rarely in conversation"
+  },
+  {
+    "section": "6.4.3",
+    "title": "Using 「めく」 to indicate an atmosphere of a state",
+    "vocab": [
+      {
+        "raw": "謎【なぞ】- puzzle",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "紅葉が始まり、すっかり秋めいた空気になってきた。",
+        "en": "With the leaves starting to change color, the air came to become quite autumn like."
+      },
+      {
+        "jp": "そんな謎めいた顔をされても、うまく説明できないよ。",
+        "en": "Even having that kind of puzzled look done to me, I can't explain it very well, you know."
+      },
+      {
+        "jp": "いつも皮肉めいた言い方をしたら、みんなを嫌がらせるよ。",
+        "en": "You'll make everyone dislike you if you keep speaking with that ironic tone, you know."
+      }
+    ],
+    "note": null,
+    "prose": "2. 秘密【ひ・みつ】- secret\n\n    3. 皮肉【ひ・にく】- irony\n\n    4. 紅葉【こう・よう】- leaves changing color\n\n    5. 始まる【はじ・まる】(u-verb) - to begin\n\n    6. すっかり - completely\n\n    7. 秋【あき】- autumn\n\n    8. 空気【くう・き】- air; atmosphere\n\n    9. なる (u-verb) - to become\n\n   10. そんな - that sort of\n\n   11. 顔【かお】- face\n\n   12. する (exception) - to do\n\n   13. うまい (i-adj) - skillful; delicious\n\n   14. 説明【せつ・めい】- explanation\n\n   15. 出来る【で・き・る】(ru-verb) - to be able to do\n\n   16. いつも - always\n\n   17. 言う【い・う】(u-verb) - to say\n\n   18. 〜方【〜かた】- way of doing 〜\n\n   19. 皆【みんな】- everybody\n\n   20. 嫌【いや】(na-adj) disagreeable; unpleasant\n\n By now, you're probably thinking, \"Ok, we've done adjectives and verbs. What about nouns?\" As a matter\n of fact, there is a similar grammar that is used usually for nouns and na-adjectives. It is used to indicate\n that something is showing the signs of a certain state. Unlike the 「〜がる」 grammar, there is no action\n that indicates anything; merely the atmosphere gives off the impression of the state. Just like the previous\n grammar we learned in this section, this grammar has a list of commonly used nouns such as 「謎」、\n「秘密」、or 「皮肉」. This grammar is used by simply attaching 「めく」 to the noun or na-adjective.\n The result then becomes a regular u-verb.\n\n  Using 「めく」to indicate that one seems to want to do something\n\n        Attach 「めく」 to the noun or na-adjective. The result then becomes a regular u-verb.\n\n        Example: 謎 → 謎めく\n\n                                       Summary of basic conjugations\n                                           Positive               Negative\n                        Non-Past            謎めく      .          * 謎めかない\n                                     puzzling atmosphere not puzzling atmosphere\n                           Past            謎めいた               * 謎めかなかった\n                                     puzzled atmosphere not puzzled atmosphere\n\n  *The negatives conjugations are theoretically possible but are not likely used. The most common usage\n  is the past tense.\n\nFor a whole slew of additional real world examples, check out the jeKai entry. It states that the grammar\ncan be used for adverbs and other parts of speech but none of the numerous examples show this and\neven assuming it's possible, it's probably not practiced in reality.",
+    "pattern": "Noun/na-Adj + めく (becomes a regular u-verb)",
+    "meaning": "Indicates an atmosphere/impression of a certain state, without any explicit observed action (unlike がる).",
+    "formality": "literary"
+  },
+  {
+    "section": "6.5",
+    "title": "Formal expressions of non-feasibility                                   （〜ざるを得な",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "い、やむを得ない、〜かねる）\n\nWe learned how to express feasibility in the section on the potential form quite a while ways back. In this\nsection, we'll learn some advanced and specialized ways to express certain types of feasibility or the lack\nthereof. Like much of the grammar in the Advanced Section, the grammar covered here is mostly used\nfor written works and rarely used in regular speech.",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "6.5.1",
+    "title": "Expressing the inability to not do using 「〜ざるを得ない」",
+    "vocab": [
+      {
+        "raw": "得る【え・る】(ru-verb) - to obtain",
+        "note": null
+      },
+      {
+        "raw": "意図【い・と】- intention; aim; design",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "来る【く・る】(exception) - to come",
+        "note": null
+      },
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      },
+      {
+        "raw": "この - this (abbr. of これの)",
+        "note": null
+      },
+      {
+        "raw": "テレビ - TV, television",
+        "note": null
+      },
+      {
+        "raw": "これ - this",
+        "note": null
+      },
+      {
+        "raw": "以上【い・じょう】- greater or equal",
+        "note": null
+      },
+      {
+        "raw": "壊れる【こわ・れる】(ru-verb) - to break",
+        "note": null
+      },
+      {
+        "raw": "新しい【あたら・しい】(i-adj) - new",
+        "note": null
+      },
+      {
+        "raw": "買う【か・う】(u-verb) - to buy",
+        "note": null
+      },
+      {
+        "raw": "ずっと - the whole time, all along",
+        "note": null
+      },
+      {
+        "raw": "我慢【が・まん】- tolerance; self-control",
+        "note": null
+      },
+      {
+        "raw": "状態【じょう・たい】- situation",
+        "note": null
+      },
+      {
+        "raw": "⻭医者【は・い・しゃ】- dentist",
+        "note": null
+      },
+      {
+        "raw": "上司【じょう・し】- superior; boss",
+        "note": null
+      },
+      {
+        "raw": "話【はなし】- story",
+        "note": null
+      },
+      {
+        "raw": "聞く【き・く】(u-verb) - to ask; to listen",
+        "note": null
+      },
+      {
+        "raw": "どうしても - by any means, no matter what",
+        "note": null
+      },
+      {
+        "raw": "海外【かい・がい】- overseas",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "食る → 食べない → 食べざる → 食べざるを得ない",
+        "en": "."
+      },
+      {
+        "jp": "行く → 行かない → 行かざる → 行かざるを得ない",
+        "en": "• Exceptions:"
+      },
+      {
+        "jp": "する → せざる → せざるをえない",
+        "en": null
+      },
+      {
+        "jp": "くる → こざる → こざるをえない",
+        "en": null
+      }
+    ],
+    "note": null,
+    "prose": "This grammar is used when there's something that just can't be helped and must be done. It is the\nnegative version of the grammar we previously covered for something that has to be done. It uses the\nnegative of the verb 「得る」 or \"obtain\", to roughly mean that \"one cannot obtain not doing of an action\".\nThis means that you can't not do something even if you wanted to. As a result of the use of double\nnegatives, this grammar carries a slight suggestion that you really don't want to do it, but you have to\nbecause it can't be helped. Really, the negative connotation is the only difference between this grammar\nand the grammar we covered in this \"have to\" section. That, and the fact that this grammar is fancier and\nmore advanced.\n\n This grammar uses an archaic negative form of verbs that ends in 「〜ざる」 . It is really not used in\n modern Japanese with the exception of this grammar and some expressions such as 「意図せざる」.\n The rules for conjugation are the same as the negative verbs, except this grammar attaches 「ざる」\n instead. To reiterate, all you have to do is conjugate the verb to the negative form and then replace the\n「ない」 with 「ざる」. The two exception verbs are 「する」 which becomes 「せざる」 and 「くる」\n which becomes 「こざる」. Finally, all that's left to be done is to attach 「を得ない」 to the verb. It is\n also not uncommon to use Hiragana instead of the Kanji.\n\n    Using 「〜ざるを得ない」for actions that must be done\n\n       • To say that you can't not do something replace the 「ない」 part of the negative verb with 「ざる」\n         , then attach 「を得ない」 to the end of the verb.\n\n Examples\n\n    1. このテレビがこれ以上壊れたら、新しいのを買わざるを得ないな。\n       If this TV breaks even more, there's no choice but to buy a new one.\n\n    2. ずっと我慢してきたが、この状態だと⻭医者さんに行かざるを得ない。\n       I tolerated it all this time but in this situation, I can't not go to the dentist.\n\n    3. 上司の話を聞くと、どうしても海外に出張をせざるを得ないようです。\n       Hearing the story from the boss, it seems like I can't not go on a business trip overseas no matter\n       what.",
+    "pattern": "Verb negative (ない→ざる) + を得ない (する→せざる; くる→こざる)",
+    "meaning": "'Cannot not do [verb]' — forced to do something despite reluctance; a fancier, more formal version of the 'must' grammar.",
+    "formality": "formal/written"
+  },
+  {
+    "section": "6.5.2",
+    "title": "Expressing the inability to stop doing something using 「やむを得",
+    "vocab": [
+      {
+        "raw": "止む【や・む】(u-verb) - to stop",
+        "note": null
+      },
+      {
+        "raw": "仕方【し・かた】- way, method",
+        "note": null
+      },
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "やむを得ない事由により手続が遅れた場合、必ずご連絡下さい。",
+        "en": "If the paperwork should be late due to uncontrollable circumstance, please make sure to contact"
+      },
+      {
+        "jp": "この仕事は厳しいかもしれませんが、最近の不景気では新しい仕事が見つからないのでやむを得",
+        "en": "ない状態です。"
+      }
+    ],
+    "note": null,
+    "prose": "ない」\n\n    4. しょうがない - it can't be helped, nothing can be done\n\n    5. 得る【え・る】(ru-verb) - to obtain\n\n    6. 事由【じ・ゆう】- reason; cause\n\n    7. 手続【て・つづき】- procedure, paperwork\n\n    8. 遅れる【おく・れる】(ru-verb) - to be late\n\n    9. 必ず【かなら・ず】- without exception, without fail\n\n   10. 連絡【れん・らく】- contact\n\n   11. この - this (abbr. of これの)\n\n   12. 仕事【し・ごと】- job\n\n   13. 厳しい【きび・しい】(i-adj) - strict\n\n   14. 最近【さい・きん】- recent; lately\n\n   15. 不景気【ふ・けい・き】- recession, depression\n\n   16. 新しい【あたら・しい】(i-adj) - new\n\n   17. 見つかる【み・つかる】(u-verb) - to be found\n\n   18. 状態【じょう・たい】- situation\n\n This grammar is very similar to the one we just learned above except that it uses the verb 「止む」 to\n say that one cannot obtain the stopping of something. Remember that we normally can't just attach the\n「を」 direct object particle to verbs, so this is really a set expression. Just like the previous grammar\n we learned, it is used to describe something that one is forced to do due to some circumstances. The\n difference here is that this is a complete phrase, which can be used for a general situation that doesn't\n involve any specific action. In other words, you're not actually forced to do something; rather it describes\n a situation that cannot be helped. If you have already learned 「仕方がない」 or 「しょうがない」, this\n grammar means pretty much the same thing. The difference lies in whether you want to say, \"Looks like\n we're stuck\" vs \"Due to circumstances beyond our control...\"\n\n Since this is a set expression, there are really no grammar points to discuss. You only need to take the\n phrase and use it as you would any regular relative clause.",
+    "pattern": "やむを得ない (set phrase)",
+    "meaning": "'It can't be helped' — a situation forced by circumstances beyond one's control, similar to 仕方がない／しょうがない.",
+    "formality": "formal/written"
+  },
+  {
+    "section": "6.5.3",
+    "title": "Expressing what cannot be done with 「〜かねる」",
+    "vocab": [
+      {
+        "raw": "かねる (ru-verb) - to be unable to; to find difficult (unpleasant, awkward, painful) to do;",
+        "note": null
+      },
+      {
+        "raw": "決める【き・める】(ru-verb) - to decide",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "なる (u-verb) - to become",
+        "note": null
+      },
+      {
+        "raw": "この - this (abbr. of これの)",
+        "note": null
+      },
+      {
+        "raw": "場【ば】- place, spot",
+        "note": null
+      },
+      {
+        "raw": "ちょっと - a little",
+        "note": null
+      },
+      {
+        "raw": "また - again",
+        "note": null
+      },
+      {
+        "raw": "別途【べっ・と】- separate",
+        "note": null
+      },
+      {
+        "raw": "会議【かい・ぎ】- meeting",
+        "note": null
+      },
+      {
+        "raw": "設ける【もう・ける】(ru-verb) - to establish",
+        "note": null
+      },
+      {
+        "raw": "個人【こ・じん】- personal",
+        "note": null
+      },
+      {
+        "raw": "情報【じょう・ほう】- information",
+        "note": null
+      },
+      {
+        "raw": "漏洩【ろう・えい】- disclosure; leakage",
+        "note": null
+      },
+      {
+        "raw": "速やか【すみ・やか】(na-adj) - speedy; prompt",
+        "note": null
+      },
+      {
+        "raw": "対応【たい・おう】- dealing with; support",
+        "note": null
+      },
+      {
+        "raw": "願う【ねが・う】(u-verb) - to wish; to request",
+        "note": null
+      },
+      {
+        "raw": "致す【いた・す】(u-verb) - to do (humble)",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "決める → 決めかねる",
+        "en": null
+      },
+      {
+        "jp": "する → しかねる                                    .",
+        "en": "• 「かねる」is a ru-verb so use the negative「かねない」to say that something (bad) might happen."
+      }
+    ],
+    "note": null,
+    "prose": "The meaning and usage of 「かねる」 is covered pretty well in this jeKai entry with plenty of examples.\nWhile much of this is a repetition of what's written there, 「かねる」 is a ru-verb that is used as a suffix\nto other verbs to express a person's inability, reluctance, or refusal to do something\n\n「かねる」 is often used in the negative as 「かねない」 to indicate that there is a possibility that the\nverb in question might happen. As the jeKai entry mentions, this is usually in reference to something bad,\nwhich you might express in English as, \"there is a risk that...\" or \"there is a fear that...\"\n\nOne important thing that the jeKai doesn't mention is how you would go about using this grammar. It's\nnot difficult and you may have already guessed from the example sentences that all you need to do is\njust attach 「かねる」 or 「かねない」 to the stem of the verb.\n\n  Using 「〜かねる」for things that cannot be done\n\n      • To say that something cannot be done using 「かねる」, change the verb to the stem and attach\n       「かねる」.\n        Examples\n\n          1. なる → なりかねる → なりかねない\n          2. する → しかねる → しかねない\n\nExamples\n\n  1. この場ではちょっと決めかねますので、また別途会議を設けましょう。\n     Since making a decision here is impossible, let's set up a separate meeting again.\n\n  2. このままでは、個人情報が漏洩しかねないので、速やかに対応をお願い致します。\n     At this rate, there is a possibility that personal information might leak so I request that this be dealt\n     with promptly.",
+    "pattern": "Verb stem + かねる (negative: かねない for 'might [bad thing] happen')",
+    "meaning": "Expresses inability, reluctance, or refusal to do something; かねない warns of a risk that something bad might happen.",
+    "formality": "formal/written, polite refusal"
+  },
+  {
+    "section": "6.6",
+    "title": "Tendencies （〜がち、〜つつ、きらいがある）",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "In this lesson, we will go over various types of grammar that deal with tendencies. Like much of the\nAdvanced Section, all the grammar in this lesson are used mostly in written works and are generally not\nused in conversational Japanese.",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "6.6.1",
+    "title": "Saying something is prone to occur using 「〜がち」",
+    "vocab": [
+      {
+        "raw": "見る【み・る】(ru-verb) - to see",
+        "note": null
+      },
+      {
+        "raw": "なる (u-verb) - to become",
+        "note": null
+      },
+      {
+        "raw": "病気【びょう・き】- disease; sickness",
+        "note": null
+      },
+      {
+        "raw": "確定【かく・てい】- decision; settlement",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "見る → 見がち",
+        "en": null
+      },
+      {
+        "jp": "なる → なり → なりがち",
+        "en": "• For nouns: Attach 「がち」 to the appropriate noun"
+      }
+    ],
+    "note": null,
+    "prose": "5. 申告【しん・こく】- report; statement; filing a return\n\n   6. 確定申告【かく・てい・しん・こく】- final income tax return\n\n   7. 忘れる【わす・れる】(ru-verb) - to forget\n\n   8. 手続【て・つづき】- procedure, paperwork\n\n   9. 留守【るす】- being away from home\n\n 10. 家庭【か・てい】- household\n\n 11. 犬【いぬ】- dog\n\n 12. 猫【ねこ】- cat\n\n 13. 勧め【すす・め】- recommendation\n\n 14. 父親【ちち・おや】- father\n\n 15. 皆【みんな】- everybody\n\n 16. 心配【しん・ぱい】- worry; concern\n\n 17. する (exception) - to do\n\nThis is arguably the most useful grammar in this lesson in terms of practically. By that, I mean that it's\nthe only grammar here that you might actually hear in a regular conversation though again, it is far more\ncommon in a written context.\n\nWith this grammar, you can say that something is likely to occur by simply attaching 「がち」 to the stem\nof the verb. While, 「がち」 is a suffix, it works in much same way as a noun or na-adjective. In other\nwords, the result becomes a description of something as being likely. This means that we can do things\nlike modifying nouns by attaching 「な」 and other things we're used to doing with na-adjectives. You\ncan also say that something is prone to be something by attaching 「がち」 to the noun.\n\nAs the word \"prone\" suggest, 「がち」 is usually used for tendencies that are bad or undesirable.\n\n  Using 「〜がち」as a description of an action prone to occur\n\n     • For verbs: Attach 「がち」 to the stem of the verb.\n\nExamples\n\n  1. 確定申告は忘れがちな手続のひとつだ。\n     Filing income taxes is one of those processes that one is prone to forget.\n\n  2. 留守がちなご家庭には、犬よりも、猫の方がおすすめです。\n     For families that tend to be away from home, cats are recommended over dogs.\n\n  3. 父親は病気がちで、みんなが心配している。\n     Father is prone to illness and everybody is worried.\n\nFor more examples, check out the WWWJDIC examples.",
+    "pattern": "Verb stem / Noun + がち (acts like a na-adjective/noun)",
+    "meaning": "'Prone to' — describes a tendency, usually negative/undesirable.",
+    "formality": "more common in writing, occasionally spoken"
+  },
+  {
+    "section": "6.6.2",
+    "title": "Describing an ongoing occurrence using 「〜つつ」",
+    "vocab": [
+      {
+        "raw": "テレビ - TV, television",
+        "note": null
+      },
+      {
+        "raw": "見る【み・る】(ru-verb) - to see",
+        "note": null
+      },
+      {
+        "raw": "寝る【ね・る】(ru-verb) - to sleep",
+        "note": null
+      },
+      {
+        "raw": "思う【おも・う】(u-verb) - to think",
+        "note": null
+      },
+      {
+        "raw": "なる (u-verb) - to become",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "見る → 見つつ",
+        "en": "."
+      },
+      {
+        "jp": "思う → 思い → 思いつつ",
+        "en": "• To show the existence of a trend or tide, add 「ある」 to 「つつ」"
+      }
+    ],
+    "note": null,
+    "prose": "6. 二日酔い【ふつ・か・よい】- hangover\n\n  7. 痛む【いた・む】(u-verb) - to feel pain\n\n  8. 頭【あたま】- head\n\n  9. 押さえる【おさ・える】(ru-verb) - to hold something down; to grasp\n\n 10. トイレ - bathroom; toilet\n\n 11. 入る【はい・る】(u-verb) - to enter\n\n 12. 体【からだ】- body\n\n 13. いい (i-adj) - good\n\n 14. 最近【さい・きん】- recent; lately\n\n 15. 全然【ぜん・ぜん】- not at all (when used with negative)\n\n 16. 運動【うん・どう】- exercise\n\n 17. する (exception) - to do\n\n 18. 電気【でん・き】- electricity; (electric) light\n\n 19. 製品【せい・ひん】- manufactured goods, product\n\n 20. 発展【はっ・てん】- development; growth; advancement\n\n 21. つれる (ru-verb) - to lead\n\n 22. ハードディスク - hard disk\n\n 23. 容量【よう・りょう】- capacity\n\n 24. ますます - increasingly\n\n 25. 大きい【おお・きい】(i-adj) - big\n\n 26. ある (u-verb) - to exist (inanimate)\n\n 27. 今【いま】- now\n\n 28. 日本【に・ほん】- Japan\n\n 29. 終身【しゅう・しん】- lifetime\n\n 30. 雇用【こ・よう】- employment\n\n 31. 年功【ねん・こう】- long service\n\n 32. 序列【じょ・れつ】- order\n\n 33. 年功序列【ねん・こう・じょ・れつ】- seniority system\n\n 34. 言う【い・う】(u-verb) - to say\n\n 35. 慣行【かん・こう】- customary practice\n\n 36. 崩れる【くず・れる】(ru-verb) - to collapse; to crumble\n\n 「つつ」 is a verb modifier that can be attached to the stem of verbs to express an ongoing occurrence.\n Though the meaning stays essentially the same, there are essentially two ways to use this grammar. The\n first is almost identical to the 「〜ながら」 grammar. You can use 「つつ」 to describe an action that\n is taking place while another action is ongoing. However, there are several major differences between\n「つつ」 and 「〜ながら」. First, the tone of 「つつ」 is very different from that of 「〜ながら」 and\n you would rarely, if ever, use it for regular everyday occurences. To go along with this, 「つつ」 is more\n appropriate for more literary or abstract actions such as those involving emotions or thoughts. Second,\n「〜ながら」 is used to describe an auxiliary action that takes place while the main action is going on.\n However, with 「つつ」, both actions have equal weight.\n\n For example, it would sound very strange to say the following.\n\n     • テレビを見つつ、寝ちゃダメよ！\n       (Sounds unnatural)\n\n     • テレビを見ながら、寝ちゃダメよ！\n       Don't watch TV while sleeping!\n\n The second way to use this grammar is to express the existence of a continuing process by using 「あ\n る」, the verb for existence. Everything is the same as before except that you attach 「ある」 to 「つつ」\n to produce 「〜つつある」. This is often used in magazine or newspaper articles to describe a certain\n trend or tide.\n\n    Using 「〜つつ」to describe a repetitive occurrence\n\n       • To describe an ongoing action, attach 「つつ」 to the stem of the verb.\n\n Examples\n\n    1. 二日酔いで痛む頭を押さえつつ、トイレに入った。\n       Went into the bathroom while holding an aching head from a hangover.\n    2. 体によくないと思いつつ、最近は全然運動してない。\n       While thinking it's bad for body, haven't exercised at all recently.\n    3. 電気製品の発展につれて、ハードディスクの容量はますます大きくなりつつある。\n       Lead by the advancement of electronic products, hard disk drive capacities are becoming ever\n       larger.\n\n  4. 今の日本では、終身雇用や年功序列という雇用慣行が崩れつつある。\n     In today's Japan, hiring practices like life-time employment and age-based ranking are tending to\n     break down.\n\nFor more examples, check out the WWWJDIC examples.",
+    "pattern": "Verb stem + つつ; + つつある for an ongoing trend",
+    "meaning": "'While doing [verb]' for two actions of equal weight (more literary/abstract than ながら); つつある describes a developing trend.",
+    "formality": "literary, rarely conversational"
+  },
+  {
+    "section": "6.6.3",
+    "title": "Describing a negative tendency using 「きらいがある」",
+    "vocab": [
+      {
+        "raw": "嫌い【きら・い】(na-adj) - distasteful, hateful",
+        "note": null
+      },
+      {
+        "raw": "依存症【い・ぞん・しょう】- dependence; addiction",
+        "note": null
+      },
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "多い【おお・い】(i-adj) - numerous",
+        "note": null
+      },
+      {
+        "raw": "大学生【だい・がく・せい】- college student",
+        "note": null
+      },
+      {
+        "raw": "締切日【しめ・きり・び】- closing day; deadline",
+        "note": null
+      },
+      {
+        "raw": "ぎりぎり - at the last moment; just barely",
+        "note": null
+      },
+      {
+        "raw": "宿題【しゅく・だい】- homework",
+        "note": null
+      },
+      {
+        "raw": "やる (u-verb) - to do",
+        "note": null
+      },
+      {
+        "raw": "コーディング - coding",
+        "note": null
+      },
+      {
+        "raw": "好き【す・き】(na-adj) - likable; desirable",
+        "note": null
+      },
+      {
+        "raw": "開発者【かい・はつ・しゃ】- developer",
+        "note": null
+      },
+      {
+        "raw": "ちゃんと - properly",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "ドキュメント - document",
+        "note": null
+      },
+      {
+        "raw": "作成【さく・せい】- creation",
+        "note": null
+      },
+      {
+        "raw": "十分【じゅう・ぶん】- sufficient, adequate",
+        "note": null
+      },
+      {
+        "raw": "テスト - test",
+        "note": null
+      },
+      {
+        "raw": "怠る【おこた・る】(u-verb) - to shirk",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "多くの大学生は、締切日ぎりぎりまで、宿題をやらないきらいがある。",
+        "en": "A lot of college students have a bad tendency of not doing their homework until just barely it's due"
+      },
+      {
+        "jp": "コーディングが好きな開発者は、ちゃんとしたドキュメント作成と十分なテストを怠るきらいが",
+        "en": "ある。"
+      }
+    ],
+    "note": null,
+    "prose": "「きらいがある」 is a fixed expression used to describe a bad tendency or habit. I suspect that 「きら\nい」 here might have something to do with the word for hateful: 「嫌い」. However, unlike 「嫌い」,\nwhich is a na-adjective, the 「きらい」 in this grammar functions as a noun. This is made plain by the\n\nfact that the 「が」 particle comes right after 「きらい」, which is not allowed for adjectives. The rest of\nthe phrase is simply expressing the fact that the negative tendency exists.\n\n  Using 「きらいがある」to describe a negative tendency\n\n      • The 「きらい」 in this grammar functions as a noun. 「ある」 is simply the existence verb for\n        inanimate objects.                    .\n        Example: 依存症のきらいがある。",
+    "pattern": "Verb/Noun (+の) + きらいがある",
+    "meaning": "Fixed expression describing a bad tendency or habit.",
+    "formality": "written, somewhat formal"
+  },
+  {
+    "section": "6.7",
+    "title": "Advanced Volitional                     （まい、であろう、かろう）",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "We learned in a previous lesson that the volitional form is used when one is set out to do something. In\nthis section, we're going to cover some other ways in which the volitional form is used, most notably, the\nnegative volitional form.",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "6.7.1",
+    "title": "Negative Volitional",
+    "vocab": [
+      {
+        "raw": "見る【み・る】(ru-verb) - to see",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "来る【く・る】(exception) - to come",
+        "note": null
+      },
+      {
+        "raw": "なる (u-verb) - to become",
+        "note": null
+      },
+      {
+        "raw": "相手【あい・て】- other party",
+        "note": null
+      },
+      {
+        "raw": "剣【けん】- sword",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "相手は剣の達人だ。そう簡単には勝てまい。",
+        "en": "Your opponent is a master of the sword. I doubt you can win so easily."
+      },
+      {
+        "jp": "そんな無茶な手段は認めますまい！",
+        "en": "I won't approve of such an unreasonable method！"
+      }
+    ],
+    "note": null,
+    "prose": "8. 達人【たつ・じん】- master, expert\n\n   9. そう - (things are) that way\n\n 10. 簡単【かん・たん】(na-adj) - simple\n\n 11. 勝つ【か・つ】(u-verb) - to win\n\n 12. そんな - that sort of\n\n 13. 無茶【む・ちゃ】- unreasonable; excessive\n\n 14. 手段【しゅ・だん】- method\n\n 15. 認める【みと・める】(ru-verb) - to recognize, to acknowledge\n\n 16. その - that (abbr. of それの)\n\n 17. 時【とき】- time\n\n 18. 決して【けっ・して】- by no means; decidedly\n\n 19. 彼【かれ】- he; boyfriend\n\n 20. 会う【あ・う】(u-verb) - to meet\n\n 21. 心【こころ】- heart; mind\n\n 22. 決める【き・める】(ru-verb) - to decide\n\n 23. あの - that (over there) (abbr. of あれの)\n\n 24. 人【ひと】- person\n\n 25. 〜度【〜ど】- counter for number of times\n\n 26. 嘘【うそ】- lie\n\n 27. つく (u-verb) - to be attached\n\n 28. 誓う【つか・う】(u-verb) - to swear, to pledge\n\n 29. 明日【あした】- tomorrow\n\n 30. やめる (ru-verb) - to stop; to quit\n\n 31. 肉【にく】- meat\n\n 32. 食べる【た・べる】(ru-verb) - to eat\n\nYou may have seen the negative volitional form in a verb conjugation table and wondered, \"What the\nheck is that used for?\" Well the answer is not much, or to put it more accurately, there are various ways\nit can be used but almost all of them are extremely stiff and formal. In fact, it's so rare that I only found\none explanation in English on the web or anywhere else. (I also found this one in Japanese.)\n\nThe negative volitional is used to express negative intention. This means that there is a will for something\nto not happen or that someone is set out to not do something. As a result, because one is trying not to\ndo something, it's probably not going to happen. Essentially, it is a very stiff and formal version of 「で\n\nしょう」 and 「だろう」. While this form is practically never used in daily conversations, you might still\nhear it in movies, etc.\n\nVerbs are conjugated to the negative volitional by simply attaching「まい」to the verb. Another alternative\nis to attach 「まい」 to the stem. The conjugation for the negative volitional is quite different from those\nwe are used to because it is always the last conjugation to apply even for the masu-form. There is no\nway to conjugate 「まい」 to the masu-form, you simply attach 「まい」 to the masu-form conjugation.\n\n  Using 「まい」to express a will to not do something\n\n      • For ru-verbs: Attach「まい」 to the stem.\n        Example: 見 る → 見まい\n\n      • For u-verbs: Attach 「まい」 to the end of the verb\n        Example: 行くまい\n\n      • Exceptions:                                    .\n\n          1. する → するまい or しまい\n          2. くる → くるまい\n\n      • This conjugation must always come last. For masu-form, attach 「まい」 to the masu-form verb.\n        Example: なる → なり → なります → なりますまい\n\nWe already learned that you could use the volitional form to say \"let's\" and to express an attempt do\nsomething. But that doesn't mean you can use the negative volitional to say \"let's not\" or \"try not to\".\nThe tone of this grammar is one of very strong determination to not do something, as you can see in the\nfollowing examples.\n\n  1. その時までは決して彼に会うまいと心に決めていた。\n     Until that time, I had decided in my heart to not meet him by any means.\n\n  2. あの人は、二度と嘘をつくまいと誓ったのです。\n     That person had sworn to never lie again.\n\nIn order to express \"let's not\", you can use the verb, 「やめる」 with the regular volitional. In order to\nexpress an effort to not do something, you can use 「ようにする」 with the negative verb.\n\n   1. 明日に行くのをやめよう。\n      Let's not go tomorrow. (lit: Let's quit going tomorrow.)\n\n   2. 肉を食べないようにしている。\n      Trying not to eat meat.",
+    "pattern": "ru-verb stem + まい; u-verb (dictionary form) + まい; する→するまい／しまい; くる→くるまい (always attaches last, even after masu-form)",
+    "meaning": "Expresses strong negative intention/determination not to do something; a very stiff, formal version of でしょう/だろう in the negative sense.",
+    "formality": "very stiff/formal, rarely spoken"
+  },
+  {
+    "section": "6.7.2",
+    "title": "Using the volitional to express a lack of relation",
+    "vocab": [
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      },
+      {
+        "raw": "あいつ - that guy (derogatory)",
+        "note": null
+      },
+      {
+        "raw": "大学【だい・がく】- college",
+        "note": null
+      },
+      {
+        "raw": "入る【はい・る】(u-verb) - to enter",
+        "note": null
+      },
+      {
+        "raw": "俺【おれ】- me; myself; I (masculine)",
+        "note": null
+      },
+      {
+        "raw": "関係【かん・けい】- relation, relationship",
+        "note": null
+      },
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "時間【じ・かん】- time",
+        "note": null
+      },
+      {
+        "raw": "合う【あ・う】(u-verb) - to match",
+        "note": null
+      },
+      {
+        "raw": "間に合う【ま・に・あ・う】- to be in time",
+        "note": null
+      },
+      {
+        "raw": "最近【さい・きん】- recent; lately",
+        "note": null
+      },
+      {
+        "raw": "ウィルス - virus",
+        "note": null
+      },
+      {
+        "raw": "強力【きょう・りょく】(na-adj) - powerful, strong",
+        "note": null
+      },
+      {
+        "raw": "プログラム - program",
+        "note": null
+      },
+      {
+        "raw": "実行【じっ・こう】- execute",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "ページ - page",
+        "note": null
+      },
+      {
+        "raw": "見る【み・る】(ru-verb) - to see",
+        "note": null
+      },
+      {
+        "raw": "感染【かん・せん】- infection",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "食べる → 食べよう、食べまい → 食べようが食べまいが",
+        "en": null
+      },
+      {
+        "jp": "行く → 行こう、行くまい → 行こうが行くまいが",
+        "en": null
+      }
+    ],
+    "note": null,
+    "prose": "We will now learn a grammar that's actually practical for everyday use using the negative volitional gram-\nmar. Basically, we can use both volitional and negative volitional forms to say it doesn't matter whether\nsomething is going to happen or not. This is done by attaching 「が」 to both the volitional and the\nnegative volitional form of the verb that doesn't matter.\n\n  Using the volitional to express a lack of relation\n\n     • Attach 「が」 to the volitional and negative volitional form of the verb.\n\nExamples\n\n  1. あいつが大学に入ろうが入るまいが、俺とは関係ないよ。\n     Whether that guy is going to college or not, it has nothing to do with me.\n\n  2. 時間があろうがあるまいが、間に合わせるしかない。\n     Whether there is time or not, there's nothing to do but make it on time.\n\n  3. 最近のウィルスは強力で、プログラムを実行しようがしまいが、ページを見るだけで感染するら\n     しい。\n     The viruses lately have been strong and whether you run a program or not, I hear it will spread just\n     by looking at the page.",
+    "pattern": "Verb volitional + が + Verb negative-volitional + が",
+    "meaning": "'Whether or not [verb]' — expresses that something doesn't matter either way.",
+    "formality": null
+  },
+  {
+    "section": "6.7.3",
+    "title": "Using 「であろう」 to express likelihood",
+    "vocab": [
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "困難【こん・なん】(na-adj) - difficulty, distress",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "今後【こん・ご】- hereafter",
+        "note": null
+      },
+      {
+        "raw": "〜年【〜ねん】- counter for year",
+        "note": null
+      },
+      {
+        "raw": "人間【にん・げん】- human",
+        "note": null
+      },
+      {
+        "raw": "直面【ちょく・めん】- confrontation",
+        "note": null
+      },
+      {
+        "raw": "問題【もん・だい】- problem",
+        "note": null
+      },
+      {
+        "raw": "正面【しょう・めん】- front; facade",
+        "note": null
+      },
+      {
+        "raw": "向き合う【む・き・あ・う】(u-verb) - to face each other",
+        "note": null
+      },
+      {
+        "raw": "自ら【みずか・ら】- for one's self",
+        "note": null
+      },
+      {
+        "raw": "解決【かい・けつ】- resolution",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "困難 → 困難であろう",
+        "en": null
+      },
+      {
+        "jp": "する → するであろう",
+        "en": null
+      }
+    ],
+    "note": null,
+    "prose": "13. はかる (u-verb) - to plan, to devise\n\n 14. その - that (abbr. of それの)\n\n 15. ノウハウ - know-how\n\n 16. 次【つぎ】- next\n\n 17. 産業【さん・ぎょう】- industry\n\n 18. なる (u-verb) - to become\n\n 19. シナリオ - scenario\n\n 20. 考える【かんが・える】(ru-verb) - to think\n\n 21. もちろん - of course\n\n 22. 生徒数【せい・と・すう】- number of students\n\n 23. 減少【げん・しょう】- decline, reduction\n\n 24. 現在【げん・ざい】- present time\n\n 25. 学科【がっ・か】- course of study\n\n 26. 新設【しん・せつ】- newly organized or established\n\n 27. 職業科【しょく・ぎょう・か】- occupational studies\n\n 28. 統廃合【とう・はい・ごう】- reorganization\n\n 29. 科内【か・ない】- within study course\n\n 30. コース - course\n\n 31. 改編【かい・へん】- reorganization\n\n 32. 時代【じ・だい】- period, era\n\n 33. 合う【あ・う】(u-verb) - to match\n\n 34. 変革【へん・かく】- reform\n\n 35. 求める【もと・める】(ru-verb) - to request; to seek\n\nWe already found out that the negative volitional can be used as kind of a formal version of 「でしょう」\nand 「だろう」. You may wonder, how would you do the same thing for the volitional? The answer is to\nconjugate the verb 「ある」 from the formal state-of-being 「である」 to the volitional to produce 「であ\nろう」. Remember 「でしょう」 can already be used as a polite form, so this form is even a step above\nthat in formality. We'll see what kind of language uses this form in the examples.\n\n  Using 「であろう」to express likelihood\n\n     • Attach 「であろう」 to the noun, adjective, or verb.\n\nExamples\n\n  1. 今後 50 年、人間が直面するであろう問題に正面から向き合って、自ら解決をはかりつつ、その\n     ノウハウが次の産業となるシナリオを考えたい。(from www.jkokuryo.com)\n     I would like to directly approach problems that humans have likely encounter the next 50 years and\n     while devising solutions, take that knowledge and think about scenarios that will become the next\n     industry.\n\n  2. もちろん、生徒数減少の現在、学科の新設は困難であろうが、職業科の統廃合や科内コースの改\n     編などで時代に合わせた変革が求められているはずである。(from www1.normanet.ne.jp)\n     Of course, setting up new courses of study will likely be difficult with this period of decreasing\n     student population but with reorganizations of occupational studies and courses within subjects,\n     there is supposed to be demand for reform fit for this period.",
+    "pattern": "Noun/Adj/Verb + であろう",
+    "meaning": "Volitional of である; a formal way to express likelihood, a notch more formal than でしょう/だろう.",
+    "formality": "very formal/written"
+  },
+  {
+    "section": "6.7.4",
+    "title": "Using 「かろう」 as volitional for 「い」 endings",
+    "vocab": [
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "早い【はや・い】(i-adj) - fast; early",
+        "note": null
+      },
+      {
+        "raw": "どんな - what kind of",
+        "note": null
+      },
+      {
+        "raw": "商品【しょう・ひん】- product",
+        "note": null
+      },
+      {
+        "raw": "ネット - net",
+        "note": null
+      },
+      {
+        "raw": "販売【はん・ばい】- selling",
+        "note": null
+      },
+      {
+        "raw": "売上【うり・あげ】- amount sold, sales",
+        "note": null
+      },
+      {
+        "raw": "伸びる【の・びる】(ru-verb) - to extend, to lengthen",
+        "note": null
+      },
+      {
+        "raw": "言う【い・う】(u-verb) - to say",
+        "note": null
+      },
+      {
+        "raw": "物【もの】- object",
+        "note": null
+      },
+      {
+        "raw": "運動【うん・どう】- exercise",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "ではない → ではなかろう",
+        "en": null
+      },
+      {
+        "jp": "早い → 早かろう",
+        "en": null
+      }
+    ],
+    "note": null,
+    "prose": "12. 始める【はじ・める】(ru-verb) - to begin\n\n 13. 遅い【おそ・い】(i-adj) - late\n\n 14. 健康【けん・こう】- health\n\n 15. いい (i-adj) - good\n\n 16. 変わる【か・わる】(u-verb) - to change\n\n 17. 休日【きゅう・じつ】- holiday, day off\n\n 18. この - this (abbr. of これの)\n\n 19. 関係【かん・けい】- relation, relationship\n\nWe learned in the lesson about formal grammar that 「ではない」 was the negative of 「である」. So\nhow would we say something like 「であろう」 but for the negative? The answer is to use yet another\ntype of volitional for negatives and i-adjectives used only in formal and literary contexts. You can think of\nthis grammar as a very old-fashioned version for i-adjectives and negative 「い」 endings.\n\nThe conjugation rule is simple: remove the last「い」and attach「かろう」. You can use it for negatives\nand i-adjectives just like the 「かった」 past conjugation form.\n\n   Using 「かろう」to express volition for 「い」endings\n\n      • Drop the last 「い」 and attach 「かろう」\n\nExamples\n\n   1. どんな商品でもネットで販売するだけで売上が伸びるというものではなかろう。\n      It's not necessarily the case that sales go up just by selling any type of product on the net.\n\n   2. 運動を始めるのが早かろうが遅かろうが、健康にいいというのは変わりません。\n      Whether you start exercising early or late, the fact that it's good for your health doesn't change.\n\n   3. 休日であろうが、なかろうが、この仕事では関係ないみたい。\n      Whether it's a holiday or not, it looks like it doesn't matter for this job.",
+    "pattern": "i-Adj/negative stem (drop い) + かろう",
+    "meaning": "Old-fashioned volitional for i-adjectives and negative い-endings, parallel to であろう for nouns/verbs.",
+    "formality": "old-fashioned, formal/literary"
+  },
+  {
+    "section": "6.8",
+    "title": "Covered by something （だらけ、まみれ、ずくめ）",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "This is a short lesson to cover several specialized expressions that describe the state of being covered\nby something. Mostly, we will focus on the differences between 「だらけ」、「まみれ」 and 「ずくめ」.",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "6.8.1",
+    "title": "Using 「だらけ」 when an object is riddled everywhere with some-",
+    "vocab": [
+      {
+        "raw": "間違い【ま・ちが・い】- mistake",
+        "note": null
+      },
+      {
+        "raw": "ゴミ - garbage",
+        "note": null
+      },
+      {
+        "raw": "埃【ほこり】- dust",
+        "note": null
+      },
+      {
+        "raw": "この - this (abbr. of これの)",
+        "note": null
+      },
+      {
+        "raw": "ドキュメント - document",
+        "note": null
+      },
+      {
+        "raw": "全然【ぜん・ぜん】- not at all (when used with negative)",
+        "note": null
+      },
+      {
+        "raw": "役に立つ【やく・に・たつ】(u-verb) - to be useful",
+        "note": null
+      },
+      {
+        "raw": "携帯【けい・たい】- handheld (phone)",
+        "note": null
+      },
+      {
+        "raw": "〜年【〜ねん】- counter for year",
+        "note": null
+      },
+      {
+        "raw": "使う【つか・う】(u-verb) - to use",
+        "note": null
+      },
+      {
+        "raw": "傷【き・ず】- injury; scratch; scrape",
+        "note": null
+      },
+      {
+        "raw": "なる (u-verb) - to become",
+        "note": null
+      },
+      {
+        "raw": "テレビ - TV, television",
+        "note": null
+      },
+      {
+        "raw": "ちゃんと - properly",
+        "note": null
+      },
+      {
+        "raw": "拭く【ふ・く】(u-verb) - to wipe; to dry",
+        "note": null
+      },
+      {
+        "raw": "くれる (ru-verb) - to give",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "間違い → 間違いだらけ (riddled with mistakes)",
+        "en": null
+      },
+      {
+        "jp": "埃 → 埃だらけ (riddled with dust)",
+        "en": null
+      }
+    ],
+    "note": null,
+    "prose": "thing\n\n 「だらけ」 is usually used when something is riddled everywhere. It generally carries a negative\nconnotation. As a result, you'll often see 「だらけ」 used with expressions like 「間違いだらけ」, 「ゴ\nミだらけ」, or 「埃だらけ」. There is no conjugation rule to cover here, all you need to do is attach 「だ\nらけ」 to the noun that is just all over the place. You should treat the result just like you would a regular\nnoun.\n\n  Using 「だらけ」to describe the state of being riddled everywhere by something\n\n     • Attach 「だらけ」 to the noun that is covering the object or place\n\nExamples\n\n  1. このドキュメントは間違いだらけで、全然役に立たない。\n     This document is just riddled with mistakes and is not useful at all.\n\n  2. 携帯を２年間使ってたら、傷だらけになった。\n     After using cell phone for 2 years, it became covered with scratches.\n\n�Notice how the 「の」 particle is used to modify since 「だらけ」 functions like a noun.\n\n  1. この埃だらけのテレビをちゃんと拭いてくれない？\n     Can you properly dust this TV completely covered in dust?",
+    "pattern": "Noun + だらけ",
+    "meaning": "'Riddled/covered everywhere with X', usually with a negative connotation.",
+    "formality": null
+  },
+  {
+    "section": "6.8.2",
+    "title": "Using 「まみれ」 to describe a covering",
+    "vocab": [
+      {
+        "raw": "間違い【ま・ちが・い】- mistake",
+        "note": null
+      },
+      {
+        "raw": "血 【ち】- blood",
+        "note": null
+      },
+      {
+        "raw": "油【あぶら】- oil",
+        "note": null
+      },
+      {
+        "raw": "ゴミ - garbage",
+        "note": null
+      },
+      {
+        "raw": "彼【かれ】- he; boyfriend",
+        "note": null
+      },
+      {
+        "raw": "なる (u-verb) - to become",
+        "note": null
+      },
+      {
+        "raw": "車【くるま】- car",
+        "note": null
+      },
+      {
+        "raw": "修理【しゅう・り】- repair",
+        "note": null
+      },
+      {
+        "raw": "頑張る【がん・ば・る】(u-verb) - to try one's best",
+        "note": null
+      },
+      {
+        "raw": "たった - only, merely",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "血 → 血まみれ (covered in blood)",
+        "en": null
+      },
+      {
+        "jp": "油 → 油まみれ (covered in oil)",
+        "en": "."
+      }
+    ],
+    "note": null,
+    "prose": "11. キロ - kilo\n\n 12. 走る【はし・る】(u-verb) - to run\n\n 13. 汗【あせ】- sweat\n\n 14. 情けない【なさ・けない】(i-adj) - shameful; deplorable\n\n「まみれ」 may seem very similar to 「だらけ」 but there are some very important subtle differences.\nFirst, it's only used for actually physical objects so you can't say things like 「間違いまみれ」 like you\ncan with 「だらけ」. Plus, you can only use it for things that literally cover the object. In other words,\nyou can't use it to mean \"littered\" or \"riddled\" like we have done with 「だらけ」 So you can use it for\nthings like liquids and dust, but you can't use it for things like scratches and garbage.\n\nThe grammatical rules are the same as 「だらけ」.\n\n  Using 「まみれ」to describe a covering by sticking\n\n      • Like 「だらけ」, you attach 「まみれ」 to the noun that is doing covering.\n        Examples\n\n          1. 間違いまみれ (not a physical object)\n          2. ゴミまみれ (doesn't actually cover anything)\n\nExamples\n\n  1. 彼は油まみれになりながら、車の修理に頑張りました。\n     While becoming covered in oil, he worked hard at fixing the car.\n\n  2. たった１キロを走っただけで、汗まみれになるのは情けない。\n     It's pitiful that one gets covered in sweat from running just 1 kilometer.",
+    "pattern": "Noun + まみれ",
+    "meaning": "'Covered in X' — only for physical substances that literally coat something (liquids, dust), unlike だらけ's broader 'riddled with'.",
+    "formality": null
+  },
+  {
+    "section": "6.8.3",
+    "title": "「ずくめ」 to express entirety",
+    "vocab": [
+      {
+        "raw": "黑【くろ】- black",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "白 → 白ずくめ",
+        "en": null
+      },
+      {
+        "jp": "いいこと → いいことずくめ",
+        "en": null
+      }
+    ],
+    "note": null,
+    "prose": "2. 白【しろ】- white\n\n  3. いい (i-adj) - good\n\n  4. こと - event, matter\n\n  5. 団体【だん・たい】- group\n\n  6. 去年【きょ・ねん】- last year\n\n  7. ニュース - news\n\n  8. なる (u-verb) - to become\n\n  9. この - this (abbr. of これの)\n\n 10. シェーク - shake\n\n 11. おいしい (i-adj) - tasty\n\n 12. 栄養【えい・よう】- nutrition\n\n 13. たっぷり - filled with\n\n 14. 体【からだ】- body\n\nThe 「大辞林」 dictionary describes exactly what 「ずくめ」 means very well.\n\n 名詞およびそれに準ずる語句に付いて、何から何まで、そればかりであることを表す。すべて…であ\n る。\n「うそ ― の言いわけ」「いいこと ―」「黑 ― の服装」「結構 ―」\n\nIn other words, 「ずくめ」 describes something that applies to the whole thing. For instance, if we were\ntalking about the human body, the expression \"is [X] from head to toe\" might be close to what 「ずくめ」\nmeans.\n\nIn actuality, 「ずくめ」 is an expression that is rarely used and usually with a color to describe people\ncompletely dressed in that color. For example, you can see what 「黑ずくめ」 looks like via Google\nImages.\n\nGrammatically, 「ずくめ」 works in exactly the same ways as 「だらけ」 and 「まみれ」.\n\n  Using 「ずくめ」to describe something that applies to the whole thing\n\n      • Attach 「ずくめ」 to the noun that applies to the whole thing.\n\nExamples\n\n   1. 白ずくめ団体は去年ニュースになっていた。\n      The organization dressed all in white was on the news last year.\n\n   2. このシェークは、おいしいし、栄養たっぷりで体にいいですから、いいことずくめですよ。\n      This shake is tasty and filled with nutrients, it's good for (your) body so it's entirely good things.",
+    "pattern": "Noun + ずくめ",
+    "meaning": "'Entirely/all X' — something applies to the whole thing, often a color covering someone head-to-toe.",
+    "formality": "rarely used"
+  },
+  {
+    "section": "6.9",
+    "title": "Advanced proximity of actions （が早いか、や否や、そば",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "から）\n\nIn this section, we will be covering some advanced grammar that describe an action that takes place right\nafter something else has occurred. I suggest you look over this section if you are really serious about\ncompletely mastering Japanese, or if you plan to take the level 1 JLPT exam, or if you enjoy reading a\nlot of Japanese literature.",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "6.9.1",
+    "title": "Using 「が早いか」 to describe the instant something occurred",
+    "vocab": [
+      {
+        "raw": "早い【はや・い】(i-adj) - fast; early",
+        "note": null
+      },
+      {
+        "raw": "言う【い・う】(u-verb) - to say",
+        "note": null
+      },
+      {
+        "raw": "彼女【かの・じょ】- she; girlfriend",
+        "note": null
+      },
+      {
+        "raw": "教授【きょう・じゅ】- professor",
+        "note": null
+      },
+      {
+        "raw": "姿【すがた】- figure",
+        "note": null
+      },
+      {
+        "raw": "見る【み・る】(ru-verb) - to see",
+        "note": null
+      },
+      {
+        "raw": "教室【きょう・しつ】- classroom",
+        "note": null
+      },
+      {
+        "raw": "逃げ出す【に・げ・だ・す】(u-verb) - to run away",
+        "note": null
+      },
+      {
+        "raw": "食べる【た・べる】(ru-verb) - to eat",
+        "note": null
+      },
+      {
+        "raw": "口【くち】- mouth",
+        "note": null
+      },
+      {
+        "raw": "中【なか】- inside",
+        "note": null
+      },
+      {
+        "raw": "放り込む【ほう・り・こ・む】(u-verb) - to throw into",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "言う → 言うが早いか",
+        "en": "."
+      },
+      {
+        "jp": "言う → 言った → 言ったが早いか",
+        "en": "• You can only use this grammar only for events that are directly related."
+      }
+    ],
+    "note": null,
+    "prose": "The phrase 「が早いか」 is used to describe something that happened the instant something else\noccurred.\n\nWhile very similar to the「とたんに」grammar, it has a strong emphasis on how soon one thing occurred\nafter another as if it's almost simultaneous. This grammar is rarely used outside of Japanese language\ntests.\n\nTo use this grammar, you attach「が早いか」to the first verb, then you describe the event that happened\nthe next instant. While it's conventional to use the non-past tense (dictionary form) for the first verb, you\ncan also use the past tense. For example, you can say either 「言うが早いか」 or 「言ったが早いか」.\nThe curious thing about this grammar is that the 「が」 particle comes right after the verb. Remember,\nyou can do this only with this specific grammatical phrase.\n\n   Using 「が早いか」to describe what happened the instant something occurred\n\n      • Attach 「が早いか」 to the non-past or past tense of the verb that just occurred\n\nExamples\n\n   1. 彼女は、教授の姿を見るが早いか、教室から逃げ出した。\n      The instant (she) saw the professor's figure, (she) ran away from the classroom.\n\n   2. 「食べてみよう」と言うが早いか、口の中に放り込んだ。\n      The instant (he) said \"let's try eating it\", he threw (it) into his mouth.\n\n   3. 「食べてみよう」と言ったが早いか、口の中に放り込んだ。\n      The instant (he) said \"let's try eating it\", he threw (it) into his mouth.",
+    "pattern": "Verb (dictionary or past form) + が早いか",
+    "meaning": "'The instant [X] happened, [Y] happened' — emphasizes near-simultaneity; rare outside formal/test Japanese.",
+    "formality": "literary, JLPT-level"
+  },
+  {
+    "section": "6.9.2",
+    "title": "Using 「や／や否や」 to describe what happened right after",
+    "vocab": [
+      {
+        "raw": "早い【はや・い】(i-adj) - fast; early",
+        "note": null
+      },
+      {
+        "raw": "否定【ひ・てい】- denial",
+        "note": null
+      },
+      {
+        "raw": "見る【み・る】(ru-verb) - to see",
+        "note": null
+      },
+      {
+        "raw": "私【わたし】- me, myself, I",
+        "note": null
+      },
+      {
+        "raw": "顔【かお】- face",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "見る → 見るや",
+        "en": "."
+      },
+      {
+        "jp": "見る → 見るや否や",
+        "en": "• This grammar is almost always used for events that actually happened (past tense)."
+      }
+    ],
+    "note": null,
+    "prose": "6. 何【なに／なん】- what\n\n   7. 言う【い・う】(u-verb) - to say\n\n   8. する (exception) - to do\n\n   9. 搭乗【とう・じょう】- boarding\n\n  10. アナウンス - announcement\n\n  11. 聞こえる【き・こえる】(ru-verb) - to be audible\n\n  12. 皆【みんな】- everybody\n\n  13. ゲート - gate\n\n  14. 方【ほう】- direction, way\n\n  15. 走り出す【はし・り・だ・す】(u-verb) - to break into a run\n\nThe 「や」 or 「や否や」(やいなや) phrase, when appended to a verb, is used to described something\nthat happened right after that verb. Its meaning is essential the same as 「が早いか」. It is also another\ntype of grammar that is not really used in regular conversational Japanese.\n\n「否」 (read here as 「いな」) is a Kanji meaning \"no\" used in words like 「否定」. The literal meaning of\nthis grammar is \"whether the action was taken or not\". In order words, the second action is taken before\nyou even take the time to determine whether the first event really happened or not.\n\nYou can use this grammar by attaching 「や」 or 「や否や」 to the dictionary form of the first verb that\noccurred. Since this grammar is used for events that already have occurred, the second verb is usually\nin the past tense. However, you can use the dictionary tense to indicate that the events happen regularly.\n\n   Using 「や／や否や」to describe what happened right after\n\n      • Attach 「や」 or 「や否や」(やいなや) to the dictionary form of the first verb that occurred\n\nExamples\n\n   1. 私の顔を見るや、何か言おうとした。\n      (He) tried to say something as soon as he saw my face.\n\n   2. 搭乗のアナウンスが聞こえるや否や、みんながゲートの方へ走り出した。\n      As soon as the announcement to board was audible, everybody started running toward the gate.",
+    "pattern": "Verb (dictionary form) + や／や否や(やいなや)",
+    "meaning": "'As soon as [X], [Y]' — same meaning as が早いか, also rare in conversation.",
+    "formality": "literary, JLPT-level"
+  },
+  {
+    "section": "6.9.3",
+    "title": "Using「そばから」to describe an event that repeatedly occurs soon",
+    "vocab": [
+      {
+        "raw": "早い【はや・い】(i-adj) - fast; early",
+        "note": null
+      },
+      {
+        "raw": "読む【よ・む】(u-verb) - to read",
+        "note": null
+      },
+      {
+        "raw": "する (exception) - to do",
+        "note": null
+      },
+      {
+        "raw": "子供【こ・ども】- child",
+        "note": null
+      },
+      {
+        "raw": "掃除【そう・じ】- cleaning",
+        "note": null
+      },
+      {
+        "raw": "散らかす【ち・らかす】(u-verb) - to scatter around; to leave untidy",
+        "note": null
+      },
+      {
+        "raw": "もう - already",
+        "note": null
+      },
+      {
+        "raw": "あきらめる (ru-verb) - to give up",
+        "note": null
+      },
+      {
+        "raw": "なる (u-verb) - to become",
+        "note": null
+      },
+      {
+        "raw": "教科書【きょう・か・しょ】- textbook",
+        "note": null
+      },
+      {
+        "raw": "忘れる【わす・れる】(ru-verb) - to forget",
+        "note": null
+      },
+      {
+        "raw": "勉強【べん・きょう】- study",
+        "note": null
+      },
+      {
+        "raw": "出来る【で・き・る】(ru-verb) - to be able to do",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "読む → 読むそばから                                  .",
+        "en": null
+      },
+      {
+        "jp": "する → するそばから",
+        "en": "• This grammar implies that the events occur repeatedly."
+      }
+    ],
+    "note": null,
+    "prose": "after\n\n「そばから」 is yet another grammar that describes an event that happens right after another. However,\nunlike the expressions we have covered so far, 「そばから」 implies that the events are a recurring\npattern. For example, you would use this grammar to express the fact that you just clean and clean your\nroom only for it to get dirty again soon after.\n\nBesides this difference, the rules for using this expression are exactly the same as「が早いか」and「や否\nや」. Just attach「そばから」to the dictionary form of the first verb that occurred. The past tense, though\nrare, also appears to be acceptable. However, the event that immediately follows is usually expressed\nwith the non-past dictionary form because this grammar is used for repeated events and not a specific\nevent in the past.\n\n  Using 「そばから」to describe an event that repeatedly occurs soon after\n\n      • Attach 「そばから」 to the dictionary form of the first verb that occurred\n\nExamples\n\n   1. 子供が掃除するそばから散らかすから、もうあきらめたくなった。\n      The child messes up (the room) [repeatedly] as soon as I clean so I already became wanting to\n      give up.\n\n   2. 教科書を読んだそばから忘れてしまうので勉強ができない。\n      Forget [repeatedly] right after I read the textbook so I can't study.",
+    "pattern": "Verb (dictionary form) + そばから",
+    "meaning": "'No sooner than [X] than [Y] happens again' — like が早いか／や否や but implies a recurring pattern.",
+    "formality": "literary, JLPT-level"
+  },
+  {
+    "section": "6.10",
+    "title": "Others （思いきや、がてら、あげく）",
+    "vocab": [],
+    "examples": [],
+    "note": null,
+    "prose": "Hopefully, you've managed to get a good grasp of how grammar works in Japanese and how to use them\nto communicate your thoughts in the Japanese way. In this final section, we'll be covering some left-over\ngrammar that I couldn't fit into a larger category.",
+    "pattern": null,
+    "meaning": null,
+    "formality": null
+  },
+  {
+    "section": "6.10.1",
+    "title": "Using 「思いきや」 to describe something unexpected",
+    "vocab": [
+      {
+        "raw": "思う【おも・う】(u-verb) - to think",
+        "note": null
+      },
+      {
+        "raw": "ある (u-verb) - to exist (inanimate)",
+        "note": null
+      },
+      {
+        "raw": "昼間【ひる・ま】- daytime",
+        "note": null
+      },
+      {
+        "raw": "絶対【ぜっ・たい】(na-adj) - absolutely, unconditionally",
+        "note": null
+      },
+      {
+        "raw": "込む【こ・む】(u-verb) - to become crowded",
+        "note": null
+      },
+      {
+        "raw": "一人【ひとり】- 1 person; alone",
+        "note": null
+      },
+      {
+        "raw": "いる (ru-verb) - to exist (animate)",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "昼間だから絶対込んでいると思いきや、一人もいなかった。",
+        "en": "Despite having thought that it must be crowded since it was afternoon, (surprisingly) not a single"
+      },
+      {
+        "jp": "このレストランは安いと思いきや、会計は 5 千円以上だった！",
+        "en": "Thought this restaurant would be cheap but (surprisingly) the bill was over 5,000 yen!"
+      }
+    ],
+    "note": null,
+    "prose": "8. この - this (abbr. of これの)\n\n   9. レストラン - restaurant\n\n 10. 安い【やす・い】(i-adj) - cheap\n\n 11. 会計【かい・けい】- accountant; bill\n\n 12. 千円【せん・えん】- 1,000 yen\n\n 13. 以上【い・じょう】- greater or equal\n\nThis is a grammar I learned out of a book and was surprised to actually hear it used in real life on a number\nof occasions. You use this grammar when you think one thing, but much to your astonishment, things\nactually turn out to be very different. You use it in the same way as you would express any thoughts, by\nusing the quotation 「と」 and 「思う」 . The only difference is that you use 「思いきや」 instead\nof 「思う」. There is no tense in 「思いきや」, or rather, since the results already went against your\nexpectations, the original thought is implicitly understood to be past tense.\n\n   Using 「思いきや」to describe something unforeseen or unexpected\n\n      • Attach 「思いきや」 to the thought using the quotation\n                                               .         「と」.\n        Example: ある → あると → あると思いきや",
+    "pattern": "Clause + と思いきや",
+    "meaning": "'Thought that X, but (surprisingly) actually...' — reality contradicted one's expectation.",
+    "formality": null
+  },
+  {
+    "section": "6.10.2",
+    "title": "Using 「〜がてら」 to do two things at one time",
+    "vocab": [
+      {
+        "raw": "散歩【さん・ぽ】- walk, stroll",
+        "note": null
+      },
+      {
+        "raw": "作る【つく・る】(u-verb) - to make",
+        "note": null
+      },
+      {
+        "raw": "タバコ - tobacco; cigarettes",
+        "note": null
+      },
+      {
+        "raw": "買う【か・う】(u-verb) - to buy",
+        "note": null
+      },
+      {
+        "raw": "行く【い・く】(u-verb) - to go",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "散歩がてら、タバコを買いに行きました。",
+        "en": "While taking a stroll, I also used that time to buy cigarettes."
+      },
+      {
+        "jp": "博物館を見がてらに、お土産を買うつもりです。",
+        "en": "While seeing the museum, I plan to also use that time to buy souvenirs."
+      }
+    ],
+    "note": null,
+    "prose": "6. 博物館【はく・ぶつ・かん】- museum\n    7. 見る【み・る】(ru-verb) - to see\n    8. お土産【お・みやげ】- souvenir\n    9. つもり - intention, plan\n\n This rather formal and seldom-used grammar is used to indicate that two actions were done at the same\n time. The nuance is a bit difference from 「ながら」 in that some or all of the time spent on doing one\n action was also used to do another action as an aside. Remember, 「ながら」 is used to describe two\n exactly concurrent actions.\n\n The interesting thing about this grammar is that no verb is required. You can just attach it a noun, and\n the verb \"to do\" is inferred. For instance, \"while taking a stroll\" can simply be expressed as 「散歩がて\n ら」. In the case where you want to employ a different verb, you also have the option of attaching 「が\n てら」 to the stem similar to the 「ながら」 usage. In addition, the verb or noun that is accompanied by\n「がてら」 is the main action while the following action is the one done on the side.\n\n    Using 「〜がてら」to do two things at one time\n\n       • Attach 「がてら」 to the noun or verb stem of the main action. In case of a noun, the verb 「する」\n         is inferred.\n         Examples                                .\n           1. 散歩 → 散歩がてら\n           2. 作る → 作り → 作りがてら",
+    "pattern": "Noun / Verb stem + がてら",
+    "meaning": "'While doing [main action], also do [secondary action] on the side' — distinct from ながら's fully concurrent actions.",
+    "formality": "formal, seldom used"
+  },
+  {
+    "section": "6.10.3",
+    "title": "Using 「〜あげく (挙句)」 to describe a bad result",
+    "vocab": [
+      {
+        "raw": "挙句【あげ・く】- in the end (after a long process); at last",
+        "note": null
+      },
+      {
+        "raw": "喧嘩【けん・か】- quarrel",
+        "note": null
+      },
+      {
+        "raw": "考える【かんが・える】(ru-verb) - to think",
+        "note": null
+      }
+    ],
+    "examples": [
+      {
+        "jp": "事情を 2 時間かけて説明したあげく、納得してもらえなかった。",
+        "en": "(After a great deal of) explaining the circumstances for 2 hours, (in the end), couldn't receive un-"
+      },
+      {
+        "jp": "先生と相談のあげく、退学をしないことにした。",
+        "en": "(After much) consulting with teacher, (in the end), decided on not dropping out of school."
+      }
+    ],
+    "note": null,
+    "prose": "4. 事情【じ・じょう】- circumstances\n\n    5. 〜時間【〜じ・かん】- counter for span of hours\n\n    6. 掛ける【か・ける】(ru-verb) - to hang; to take (time, money)\n\n    7. 説明【せつ・めい】- explanation\n\n    8. する (exception) - to do\n\n    9. 納得【なっ・とく】- understanding; agreement\n\n   10. もらう (u-verb) - to receive\n\n   11. 先生【せん・せい】- teacher\n\n   12. 相談【そう・だん】- consultation\n\n   13. 退学【たい・がく】- dropping out of school\n\n   14. こと - event, matter\n\n 「あげく」 is a grammar used to describe a result, usually negative, that came about after a great deal\n of effort. The rule for this grammar is very simple. You modify the verb or noun that was carried out\n with 「あげく」 and then describe the final result that came about from that verb or noun. Because this\n grammar is used to describe a result from an action already completed, it is used with the past tense of\n the verb. 「あげく」 is essentially treated the same as any noun. In other words, you would need the\n「の」 particle to modify another noun.\n\n 「あげくの果て」 is another stronger version of this grammar.\n\n    Using 「〜あげく」to describe a final result\n\n       • Attach 「あげく」 to the verb or noun that created the end result (「の」 particle is required for\n         nouns)\n         Examples                                .\n           1. けんか → けんかのあげく\n           2. 考えた → 考えたあげく",
+    "pattern": "Verb past (+の for nouns) + あげく",
+    "meaning": "'After much [effort/process], in the end...' — a (usually negative/disappointing) result reached after a lot of effort.",
+    "formality": null
+  }
+]
